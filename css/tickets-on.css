@@ -1,0 +1,74 @@
+/* tickets-on.css: the ticket counter, ON state. Original work.
+   Load AFTER arcade.css, and only when config.json "tickets_enabled" is true:
+     <link rel="stylesheet" href="extras/ticket-counter/tickets-on.css">
+   arcade.css still owns the OFF state (hidden counter, "coming soon" card); this file never changes it.
+   It restyles the existing markup  .ticket-counter.is-on > .ticket-counter__body > __label + __count  and adds:
+     .ticket-counter__tear   optional empty <span aria-hidden="true"> inside .ticket-counter (the tear-off ticket)
+     .ticket-toast           "tickets earned" toast
+     .tix-note               parent note card
+     .prize-shelf            eight-slot prize shelf (shape-only labels)
+   Tickets are a fun score only. No cash value. No gambling words or imagery. All three tiny icons are inlined as data: URIs, so there are no requests.
+   Earning a ticket:  add .is-earning to .ticket-counter for ~1.6 s (remove it afterwards; to replay, remove, force a reflow, add again).
+   All motion stops under prefers-reduced-motion; the count then gets a yellow ring instead. */
+
+/* ---- counter ---- */
+.ticket-counter.is-on{position:relative;isolation:isolate;max-width:380px;margin-bottom:var(--sp-3)}
+.ticket-counter.is-on .ticket-counter__body{gap:var(--sp-3);padding-right:var(--sp-5)}
+.ticket-counter.is-on .ticket-counter__body::before{content:"";flex:none;width:26px;height:26px;background:var(--c-ink);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.ticket-counter.is-on .ticket-counter__label{margin-right:auto}
+.ticket-counter.is-on .ticket-counter__count{min-width:4.4ch;padding:.2rem .7rem .15rem;text-align:center;background:var(--c-ink);color:var(--c-mint);border-radius:var(--r-sm);box-shadow:inset 0 3px 0 rgba(0,0,0,.45),0 2px 0 rgba(255,255,255,.35);letter-spacing:.04em}
+.ticket-counter__tear{position:absolute;z-index:-1;left:50%;top:calc(100% - 38px);width:72px;height:39px;margin-left:-36px;background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI1MiIgdmlld0JveD0iMCAwIDk2IDUyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlByaXplIHRpY2tldCB3aXRoIGEgc3RhciI+PHRpdGxlPlByaXplIHRpY2tldCB3aXRoIGEgc3RhcjwvdGl0bGU+PHBhdGggZD0iTTAsMCBIODQgVjEzIEE5LDkgMCAwIDAgODQsMzEgVjQ0IEgwIFYzMSBBOSw5IDAgMCAwIDAsMTMgWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNiw0KSIgZmlsbD0iI0ZGNkI1RSIgc3Ryb2tlPSIjMTQyMTNEIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzMCIgeTE9IjEwIiB4Mj0iMzAiIHkyPSI0MiIgc3Ryb2tlPSIjMTQyMTNEIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCA0Ii8+PHBvbHlnb24gcG9pbnRzPSI2MC4wLDExLjAgNjQuMCwyMC41IDc0LjMsMjEuNCA2Ni40LDI4LjEgNjguOCwzOC4xIDYwLjAsMzIuOCA1MS4yLDM4LjEgNTMuNiwyOC4xIDQ1LjcsMjEuNCA1Ni4wLDIwLjUiIGZpbGw9IiNGRkM5M0MiIHN0cm9rZT0iIzE0MjEzRCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTciIGN5PSIyNiIgcj0iNCIgZmlsbD0iIzE0MjEzRCIvPjwvc3ZnPg==") center/contain no-repeat;opacity:0;pointer-events:none}
+.ticket-counter.is-earning .ticket-counter__tear{animation:tix-tear 1.5s cubic-bezier(.3,0,.3,1) both}
+.ticket-counter.is-earning .ticket-counter__count{animation:tix-bump .55s cubic-bezier(.2,1.4,.4,1) .45s both}
+@keyframes tix-tear{
+  0%{transform:translate(0,0) rotate(0);opacity:0}
+  10%{opacity:1}
+  30%{transform:translate(0,30px) rotate(0)}
+  40%{transform:translate(0,32px) rotate(0)}
+  52%{transform:translate(5px,38px) rotate(9deg)}
+  100%{transform:translate(22px,118px) rotate(38deg);opacity:0}
+}
+@keyframes tix-bump{0%{transform:scale(1);color:var(--c-mint)}40%{transform:scale(1.22);color:var(--c-yellow)}100%{transform:scale(1);color:var(--c-mint)}}
+
+/* ---- toast: add .is-shown to show; the app removes it after about 4 s ---- */
+.ticket-toast{position:fixed;z-index:60;left:50%;bottom:1.25rem;display:flex;align-items:center;gap:var(--sp-3);width:max-content;max-width:min(92vw,440px);padding:var(--sp-2) var(--sp-5) var(--sp-2) var(--sp-3);
+  background:var(--c-light);color:var(--c-ink);border:var(--outline) solid var(--c-ink);border-radius:var(--r-tile);box-shadow:0 var(--shadow-y-sm) 0 var(--c-coral-dark);font:700 1.125rem/1.2 var(--font-head);
+  opacity:0;visibility:hidden;transform:translate(-50%,24px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.ticket-toast.is-shown{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+.ticket-toast__icon{flex:none;width:52px;height:52px;background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkEgdGlja2V0IHdpdGggc3BhcmtsZXMiPjx0aXRsZT5BIHRpY2tldCB3aXRoIHNwYXJrbGVzPC90aXRsZT48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMiwyOCkgcm90YXRlKC0xMikiPjxwYXRoIGQ9Ik0wLDAgSDU2IFY5LjYgQTYuNCw2LjQgMCAwIDAgNTYsMjIuNCBWMzIgSDAgVjIyLjQgQTYuNCw2LjQgMCAwIDAgMCw5LjYgWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI4LC0xNikiIGZpbGw9IiNGRjZCNUUiIHN0cm9rZT0iIzE0MjEzRCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iOC45NiIgeTE9Ii0xMSIgeDI9IjguOTYiIHkyPSIxMSIgc3Ryb2tlPSIjMTQyMTNEIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCA0Ii8+PHBvbHlnb24gcG9pbnRzPSIxMC4xLC04LjYgMTIuNCwtMy4xIDE4LjMsLTIuNyAxMy44LDEuMiAxNS4yLDcuMCAxMC4xLDMuOSA1LjAsNy4wIDYuNCwxLjIgMS45LC0yLjcgNy44LC0zLjEiIGZpbGw9IiNGRkM5M0MiIHN0cm9rZT0iIzE0MjEzRCIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHBvbHlnb24gcG9pbnRzPSI1Mi4wLDUuMCA1NC40LDEwLjcgNjAuNiwxMS4yIDU1LjksMTUuMyA1Ny4zLDIxLjMgNTIuMCwxOC4xIDQ2LjcsMjEuMyA0OC4xLDE1LjMgNDMuNCwxMS4yIDQ5LjYsMTAuNyIgZmlsbD0iI0ZGQzkzQyIgc3Ryb2tlPSIjMTQyMTNEIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTIuMCw0Ni4wIDEzLjYsNDkuOCAxNy43LDUwLjEgMTQuNiw1Mi44IDE1LjUsNTYuOSAxMi4wLDU0LjcgOC41LDU2LjkgOS40LDUyLjggNi4zLDUwLjEgMTAuNCw0OS44IiBmaWxsPSIjNUVFMEI4IiBzdHJva2U9IiMxNDIxM0QiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==") center/contain no-repeat}
+.ticket-toast small{display:block;margin-top:2px;font:700 1rem/1.25 var(--font-body);color:var(--c-ink-muted)}
+.ticket-toast--inline{position:relative;left:auto;bottom:auto;transform:translateY(24px)}
+.ticket-toast--inline.is-shown{transform:none}
+
+/* ---- parent note card ---- */
+.tix-note{display:flex;gap:var(--sp-4);align-items:flex-start;max-width:640px;padding:var(--sp-4) var(--sp-5);background:var(--c-light);color:var(--c-ink);border:var(--outline) solid var(--c-ink);border-radius:var(--r-tile);box-shadow:0 var(--shadow-y-sm) 0 var(--c-mint-dark)}
+.tix-note::before{content:"";flex:none;width:56px;height:56px;margin-top:2px;background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkEgZnJpZW5kbHkgaGVhcnQiPjx0aXRsZT5BIGZyaWVuZGx5IGhlYXJ0PC90aXRsZT48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyOCIgZmlsbD0iIzVFRTBCOCIgc3Ryb2tlPSIjMTQyMTNEIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMiw0NiBDMTQsMzQgMTgsMjAgMjgsMjIgQzMxLDIzIDMyLDI2IDMyLDI2IEMzMiwyNiAzMywyMyAzNiwyMiBDNDYsMjAgNTAsMzQgMzIsNDZaIiBmaWxsPSIjRkY2QjVFIiBzdHJva2U9IiMxNDIxM0QiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+") center/contain no-repeat}
+.tix-note h2,.tix-note h3{margin:0 0 var(--sp-2);font-size:1.25rem;color:var(--c-ink)}
+.tix-note p{margin:0 0 var(--sp-2);font-size:1rem;line-height:1.5}
+.tix-note p:last-child{margin-bottom:0}
+.tix-note a{color:var(--c-blue-dark);font-weight:700}
+.tix-note a:hover{color:var(--c-ink)}
+.tix-note a:focus-visible{outline:var(--focus);outline-offset:2px}
+
+/* ---- prize shelf: <section class="prize-shelf"><h2>..</h2><ul class="prize-shelf__list"><li class="prize-slot is-locked"> ... ---- */
+.prize-shelf{padding:var(--sp-5);background:var(--c-surface);border:var(--outline) solid var(--c-ink);border-radius:var(--r-tile);box-shadow:var(--shadow-ink);color:var(--c-text)}
+.prize-shelf__list{isolation:isolate;display:grid;gap:var(--sp-7) var(--sp-4);grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0 0 var(--sp-3)}
+@media (max-width:760px){.prize-shelf__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prize-slot{position:relative;display:flex;flex-direction:column;align-items:center;gap:var(--sp-1);padding:var(--sp-3) var(--sp-2);background:#2A3F6E;border:var(--outline) solid var(--c-ink);border-radius:16px;text-align:center}
+.prize-slot::after{content:"";position:absolute;left:-8px;right:-8px;bottom:-22px;height:12px;background:var(--c-sky);border:var(--outline) solid var(--c-ink);border-radius:6px;z-index:-1}
+.prize-slot img{display:block;width:100%;max-width:120px;height:auto}
+.prize-slot__name{font:700 1.0625rem/1.2 var(--font-head);color:var(--c-text)}
+.prize-slot__cost{font:700 .9375rem/1.2 var(--font-body);color:var(--c-text)}
+/* locked: a flat dark silhouette of the toy. The name says what the shape is. */
+.prize-slot.is-locked img{filter:brightness(0);opacity:.45}
+.prize-slot.is-ready{border-color:var(--c-yellow);box-shadow:0 4px 0 var(--c-yellow-dark)}
+.prize-slot.is-owned{border-color:var(--c-mint)}
+.prize-slot .chip{margin-top:var(--sp-1)}
+
+/* ---- motion off ---- */
+@media (prefers-reduced-motion:reduce){
+  .ticket-counter.is-earning .ticket-counter__tear,.ticket-counter.is-earning .ticket-counter__count{animation:none!important}
+  .ticket-counter.is-earning .ticket-counter__count{outline:var(--outline) solid var(--c-yellow);outline-offset:2px}
+  .ticket-toast,.ticket-toast--inline{transition:none;transform:translate(-50%,0)}
+  .ticket-toast--inline{transform:none}
+}

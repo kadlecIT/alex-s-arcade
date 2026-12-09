@@ -1,0 +1,26 @@
+{
+  "slug": "whack-a-critter",
+  "title": "Whack-a-Critter",
+  "blurb": "Cute critters pop up. Give them a friendly boop!",
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "tickets": true,
+  "attribution": "Whack-a-Critter by Kadlec IT Services, GPL-3.0-or-later.",
+  "thumb": "thumb.svg",
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/whack-a-critter/SOURCE.txt",
+  "ages": "8+",
+  "min_ages": 8,
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "controls_hint": "Click the critters, or press keys 1 to 9.",
+  "controls_hint_touch": "Tap the critters."
+}

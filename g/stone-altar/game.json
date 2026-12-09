@@ -1,0 +1,40 @@
+{
+  "slug": "stone-altar",
+  "title": "Stones of the Altar",
+  "blurb": "Move the tower of stones to the third pile. Big stones never go on small ones. Plan ahead!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "strategy"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/stone-altar/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Stones of the Altar by Kadlec IT Services, MIT license. Walls of Jericho skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "jericho",
+  "theme": "Walls of Jericho",
+  "story": "God told Joshua and the people of Israel to march around the walled city of Jericho once a day for six days. On the seventh day they marched seven times, the priests blew their trumpets, everyone shouted, and the great walls fell down.",
+  "verse_ref": "Joshua 6:20 (part)",
+  "verse_text": "…the wall fell down flat, so that the people went up into the city…",
+  "verse_version": "KJV",
+  "passage": "Joshua 6",
+  "controls_hint": "Click a pile to lift its top stone, then click where it goes. Keys 1, 2 and 3 work too.",
+  "controls_hint_touch": "Tap a pile to lift its top stone, then tap where it goes.",
+  "landscape_tip": true
+}

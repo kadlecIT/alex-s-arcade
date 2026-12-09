@@ -1,0 +1,25 @@
+/* Nehemiah's Wall: layout by Kadlec IT Services. Game logic from Jake Gordon's falling-blocks game (MIT). */
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:"Trebuchet MS","Segoe UI",system-ui,Arial,sans-serif;background:#e9e9e9;color:#222;text-align:center;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+#stacker{max-width:520px;margin:0 auto;padding:8px}
+.board{display:flex;gap:12px;justify-content:center;align-items:flex-start;padding:10px;border:4px solid #000;border-radius:12px;background:#f8f8f8}
+#canvas{height:min(56vh,480px);aspect-ratio:1/2;background:#fff;border:2px solid #333;box-shadow:6px 6px 0 #999;touch-action:none}
+#menu{width:112px}
+#menu p{margin:.5em 0;font-size:15px}
+#menu b{font-size:22px;color:#c0392b}
+#rows{color:#1b5fc2!important}
+.lbl{font-weight:700}
+#upcoming{display:block;margin:0 auto;width:100px;height:100px;background:#e0e0e0;border:2px solid #333}
+.pill{font:inherit;font-weight:800;font-size:18px;min-height:52px;min-width:100px;padding:0 14px;border-radius:999px;border:3px solid #222;background:#ffc93c;color:#14213d;box-shadow:0 5px 0 #c78f00;cursor:pointer}
+.pill:active{transform:translateY(3px);box-shadow:0 2px 0 #c78f00}
+.pill:focus-visible,.pb:focus-visible{outline:4px solid #1b6dff;outline-offset:3px}
+.pill[hidden]{display:none}
+#msg{min-height:1.5em;margin:8px 0;font-weight:700}
+#msg:empty{display:none}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:380px;margin:0 auto}
+.pb{min-height:60px;font-size:28px;border-radius:16px;border:3px solid #222;background:#fff;color:#222;box-shadow:0 5px 0 #888;cursor:pointer;touch-action:manipulation}
+.pb:active{transform:translateY(3px);box-shadow:0 2px 0 #888}
+@media (max-height:640px){#canvas{height:min(46vh,480px)}}
+
+.builder{display:none}

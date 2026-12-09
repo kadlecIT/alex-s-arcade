@@ -1,0 +1,40 @@
+{
+  "slug": "doves-olives",
+  "title": "Doves and Olives",
+  "blurb": "Three in a row against the computer! Three games, and it gets cleverer each time.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "strategy"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/doves-olives/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Doves and Olives by Kadlec IT Services, MIT license. Dove and olive art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "doves-olives",
+  "theme": "Noah's Ark",
+  "story": "After the great flood, Noah wanted to know if the land was dry again. He sent out a dove, and in the evening she flew back with a fresh olive leaf in her beak. Then Noah knew that the water was going away and the earth was waking up again.",
+  "verse_ref": "Genesis 8:11",
+  "verse_text": "And the dove came in to him in the evening; and, lo, in her mouth was an olive leaf pluckt off: so Noah knew that the waters were abated from off the earth.",
+  "verse_version": "KJV",
+  "passage": "Genesis 8",
+  "controls_hint": "Click a square, or press keys 1 to 9.",
+  "controls_hint_touch": "Tap a square to place your mark.",
+  "landscape_tip": true
+}

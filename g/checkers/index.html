@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Checkers</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat p1" id="s1"><span id="n1">You (red)</span> <b id="c1">12</b></div>
+  <div class="stat p2" id="s2"><span id="n2">Computer</span> <b id="c2">12</b></div>
+  <button type="button" id="menu" class="pill alt">New game</button>
+</header>
+<main class="stage" id="stage">
+  <canvas id="board" width="480" height="480" tabindex="0" role="application" aria-label="Checkers board. Arrow keys move the square pointer, Enter or Space picks a piece or a square to move to, Escape lets go of a piece."></canvas>
+  <p class="help" id="help" role="status"></p>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2 id="mtitle">Checkers</h2>
+      <p id="mtext">Move diagonally and jump over your opponent's pieces. If you can jump, you have to! Reach the far side to get a crown and become a king.</p>
+      <p class="label">Who do you play?</p>
+      <div class="menugrid" id="modes" role="group" aria-label="Opponent"></div>
+    </div>
+  </div>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>

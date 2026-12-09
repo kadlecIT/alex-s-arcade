@@ -1,0 +1,33 @@
+{
+  "slug": "bible-words",
+  "title": "Bible Words",
+  "blurb": "Guess the secret word letter by letter. Bible names, animals, food, nature and more!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "word",
+    "puzzle"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/bible-words/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Bible Words by Kadlec IT Services, GPL-3.0-or-later. Original game and art; source shipped in the game folder.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "God's Word",
+  "story": "The Bible is full of people, places and things with fun names to spell. Guess each secret word before the rainbow fades, and learn a little about the Book as you go.",
+  "verse_ref": "Psalm 119:105",
+  "verse_text": "Thy word is a lamp unto my feet, and a light unto my path.",
+  "verse_version": "KJV",
+  "passage": "Psalm 119:97-112",
+  "controls_hint": "Type letters on your keyboard, or click the letter buttons.",
+  "controls_hint_touch": "Tap the letters to guess the hidden word."
+}

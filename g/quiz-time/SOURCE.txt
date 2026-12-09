@@ -1,0 +1,10 @@
+Quiz Time
+Copyright (C) 2026 Kadlec IT Services
+License: GPL-3.0-or-later (full text in the LICENSE file next to this one).
+
+Source: original work written for Kadlec Arcade; not based on any other project. No commit hash (not a fork).
+Public address of this source: https://games.kadlec.tech/g/quiz-time/ (the files below are the whole game, readable as served).
+Changes made: none (original code). All questions and answers are original; Bible verse questions quote the public-domain KJV.
+No outside code, fonts, images, sounds or libraries. All art is SVG or drawn by the game's own code. No network requests.
+
+Files: css/style.css, game.json, index.html, js/game.js, js/questions.js, thumb.svg

@@ -1,0 +1,40 @@
+{
+  "slug": "rainbow-spread",
+  "title": "Rainbow Spread",
+  "blurb": "Start in the corner and pick colors to spread your patch across the whole board before your moves run out.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "creative"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/rainbow-spread/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Rainbow Spread by Kadlec IT Services, MIT license. Joseph's Coat of Many Colors skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "josephs-coat",
+  "theme": "Joseph's Coat of Many Colors",
+  "story": "Joseph's father Jacob loved him very much and gave him a beautiful coat of many colors. Joseph's brothers were jealous, but God was with Joseph through hard times. Years later Joseph was able to help his whole family.",
+  "verse_ref": "Genesis 37:3 (part)",
+  "verse_text": "…and he made him a coat of many colours.",
+  "verse_version": "KJV",
+  "passage": "Genesis 37-45",
+  "controls_hint": "Click a color, or press 1 to 6.",
+  "controls_hint_touch": "Tap a color to flood your patch.",
+  "landscape_tip": true
+}

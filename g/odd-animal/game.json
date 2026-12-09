@@ -1,0 +1,40 @@
+{
+  "slug": "odd-animal",
+  "title": "Odd Animal Out",
+  "blurb": "One animal is different from all the others. Can you spot it before time runs out?",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "arcade"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/odd-animal/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Odd Animal Out by Kadlec IT Services, MIT license. Noah's Ark skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "noah-ark",
+  "theme": "Noah's Ark",
+  "story": "God told Noah to build a huge boat called an ark. Noah brought his family and two of every kind of animal inside, and they stayed safe while a great flood covered the earth. When the water went away, a rainbow shone in the sky as God's promise.",
+  "verse_ref": "Genesis 9:13",
+  "verse_text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+  "verse_version": "KJV",
+  "passage": "Genesis 6-9",
+  "controls_hint": "Click the picture that is different. Arrow keys and Space work too.",
+  "controls_hint_touch": "Tap the picture that is different.",
+  "landscape_tip": true
+}

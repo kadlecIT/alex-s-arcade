@@ -1,0 +1,33 @@
+{
+  "slug": "color-pad",
+  "title": "Color Pad",
+  "blurb": "Paint, fill and color. Pick a picture like Noah's Ark or a big fish, or draw on a blank page!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "creative"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/color-pad/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Color Pad by Kadlec IT Services, GPL-3.0-or-later. Original game and art; source shipped in the game folder.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "Very Good",
+  "story": "In the beginning, God made everything in six days: light, sky, seas and land, plants, sun and moon, birds and fish, animals and people. God saw that all of it was very good. Now you can add your own colors!",
+  "verse_ref": "Genesis 1:31",
+  "verse_text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+  "verse_version": "KJV",
+  "story_card": "creation",
+  "passage": "Genesis 1-2",
+  "controls_hint": "Pick a tool and a color, then click or drag on the picture. Arrow keys, Space and U work too.",
+  "controls_hint_touch": "Pick a tool and a color, then tap or drag on the picture."
+}

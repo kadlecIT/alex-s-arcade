@@ -1,0 +1,40 @@
+{
+  "slug": "color-code",
+  "title": "Color Code",
+  "blurb": "Crack the secret row of four colors. Each guess tells you how close you are.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "strategy"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/color-code/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Color Code by Kadlec IT Services, MIT license. Joseph's Coat of Many Colors skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "josephs-coat",
+  "theme": "Joseph's Coat of Many Colors",
+  "story": "Joseph's father Jacob loved him very much and gave him a beautiful coat of many colors. Joseph's brothers were jealous, but God was with Joseph through hard times. Years later Joseph was able to help his whole family.",
+  "verse_ref": "Genesis 37:3 (part)",
+  "verse_text": "…and he made him a coat of many colours.",
+  "verse_version": "KJV",
+  "passage": "Genesis 37-45",
+  "controls_hint": "Click colors (or press 1 to 6) to fill a guess, then click Check (Enter).",
+  "controls_hint_touch": "Tap colors to fill your guess, then tap Check.",
+  "landscape_tip": true
+}

@@ -1,0 +1,23 @@
+/* Snack Snake - GPL-3.0-or-later - Kadlec IT Services */
+:root { --navy:#14213D; --yellow:#FFC93C; --coral:#FF6B5E; --light:#F5F8FD; --font: ui-rounded,"Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; }
+body { font-family:var(--font); background:linear-gradient(#1E2F57,#14213D); color:#fff; display:flex; flex-direction:column; overflow:hidden; touch-action:none; -webkit-tap-highlight-color:transparent; user-select:none; }
+.hud { display:flex; gap:10px; align-items:center; justify-content:center; padding:8px; }
+.stat { font-weight:800; font-size:1.1rem; background:rgba(0,0,0,.35); padding:6px 14px; border-radius:999px; }
+.stat b { color:var(--yellow); font-size:1.25rem; }
+.pill { font:inherit; font-weight:800; border:3px solid var(--yellow); background:var(--yellow); color:var(--navy); border-radius:999px; padding:8px 18px; min-height:44px; cursor:pointer; }
+.pill.big { font-size:1.25rem; padding:12px 32px; min-height:52px; }
+button:focus-visible { outline:4px solid #fff; outline-offset:3px; }
+.field { position:relative; flex:1; min-height:0; display:flex; align-items:center; justify-content:center; padding:0 8px; }
+canvas { border-radius:16px; border:4px solid var(--yellow); background:#BFE8A8; display:block; }
+.msg { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:12px; }
+.msg[hidden] { display:none; }
+.msgcard { background:var(--light); color:var(--navy); border:6px solid var(--yellow); border-radius:24px; padding:18px 22px; text-align:center; max-width:340px; box-shadow:0 8px 30px rgba(0,0,0,.4); }
+.msgcard h2 { margin:0 0 .3em; font-size:1.8rem; }
+.msgcard p { margin:.2em 0 1em; font-size:1.05rem; }
+.dpad { display:grid; grid-template-columns:repeat(3, 76px); grid-template-rows:repeat(2, 64px); gap:6px; justify-content:center; padding:8px 8px 14px; grid-template-areas:". up ." "left down right"; }
+.dpad button { font-size:1.8rem; border:4px solid var(--yellow); background:var(--navy); color:var(--yellow); border-radius:18px; cursor:pointer; touch-action:manipulation; }
+.dpad button:active { background:var(--yellow); color:var(--navy); }
+.up { grid-area:up; } .left { grid-area:left; } .down { grid-area:down; } .right { grid-area:right; }
+@media (min-width:900px) and (min-height:600px) { .dpad { grid-template-columns:repeat(3, 64px); grid-template-rows:repeat(2, 54px); } }

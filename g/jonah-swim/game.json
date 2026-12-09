@@ -1,0 +1,38 @@
+{
+  "slug": "jonah-swim",
+  "title": "Swim and Dodge",
+  "blurb": "Swim past silly sea creatures and grab treasure bubbles.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/jonah-swim/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Swim and Dodge by Kadlec IT Services, MIT license. Jonah skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "theme": "Jonah and the Big Fish",
+  "story": "God asked Jonah to take a message to the big city of Nineveh, but Jonah sailed the other way. A huge storm came, and a great fish swallowed him. Jonah prayed inside the fish, and after three days it carried him safely back to dry land.",
+  "verse_ref": "Jonah 1:17",
+  "verse_version": "KJV",
+  "verse_text": "Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.",
+  "passage": "Jonah 1-3",
+  "controls_hint": "Arrow keys or W A S D to swim.",
+  "controls_hint_touch": "Drag your finger to swim."
+}

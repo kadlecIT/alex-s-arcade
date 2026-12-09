@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Sudoku</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat">Time <b id="time">0:00</b></div>
+  <div class="stat">Hints <b id="hints">0</b></div>
+  <button type="button" id="hint" class="pill alt">Hint</button>
+  <button type="button" id="menu" class="pill alt">New puzzle</button>
+</header>
+<main class="stage" id="stage">
+  <div class="wrap">
+    <div class="board n9" id="board" role="grid" aria-label="Sudoku board"></div>
+    <div class="side">
+      <div class="pad" id="pad" role="group" aria-label="Number pad"></div>
+      <p class="help" id="help" role="status"></p>
+    </div>
+  </div>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2 id="mtitle">Sudoku</h2>
+      <p id="mtext">Fill the grid so every row, column and box has each number once. Use the arrow keys and number keys, or tap.</p>
+      <div class="cats" id="cats" role="group" aria-label="Choose a puzzle"></div>
+    </div>
+  </div>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>

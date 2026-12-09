@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Memory Match</title>
+<link rel="stylesheet" href="game.css">
+<script src="kg.js" data-slug="memory-match" data-default="bible"></script>
+</head>
+<body>
+<main class="wrap">
+  <h1 id="title">Memory Match</h1>
+  <p class="sub" id="sub">Flip two cards. Find all the pairs!</p>
+  <div class="stats" aria-live="polite">
+    <span><span id="l-moves">Moves</span>: <b id="moves">0</b></span>
+    <span><span id="l-time">Time</span>: <b id="time">0</b>s</span>
+    <span><span id="l-pairs">Pairs</span>: <b id="pairs">0</b>/<b id="total">8</b></span>
+  </div>
+  <div id="board" class="board" role="group" aria-label="Cards"></div>
+  <div id="done" class="done" hidden>
+    <p id="done-msg">You found them all!</p>
+    <p>Score: <b id="score">0</b></p>
+    <button id="again" type="button" class="btn">Play again</button>
+  </div>
+  <button id="restart" type="button" class="btn small">New game</button>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

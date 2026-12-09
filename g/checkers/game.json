@@ -1,0 +1,33 @@
+{
+  "slug": "checkers",
+  "title": "Checkers",
+  "blurb": "Jump, crown your kings, and outsmart the computer in classic checkers. Or play a friend!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "strategy",
+    "puzzle"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/checkers/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Checkers by Kadlec IT Services, GPL-3.0-or-later. Original game and art; source shipped in the game folder.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "Humble Winners",
+  "story": "A good game is about more than who comes out on top. Cheer when your friend makes a clever jump, and stay kind and friendly from the first move to the last.",
+  "verse_ref": "Philippians 2:3",
+  "verse_text": "Let nothing be done through strife or vainglory; but in lowliness of mind let each esteem other better than themselves.",
+  "verse_version": "KJV",
+  "passage": "Philippians 2:1-8",
+  "controls_hint": "Click a piece, then click where it goes. Arrow keys and Enter work too.",
+  "controls_hint_touch": "Tap a piece, then tap a square to move it."
+}

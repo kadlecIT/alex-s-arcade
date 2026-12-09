@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Play a free game.">
+<title>Play - Alex&#39;s Arcade</title>
+<link rel="apple-touch-icon" href="../img/favicon-180.png?v=20261030">
+<link rel="icon" href="../favicon.svg?v=20261030" type="image/svg+xml">
+<link rel="preload" href="../fonts/Fredoka-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/Nunito-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/arcade.css">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="play-page" data-root="../" data-page="play">
+<a class="skip-link" href="#main">Skip to the content</a>
+<header id="site-header" class="site-header">
+<div class="stripe" aria-hidden="true"></div>
+<div class="wrap"><a class="brand" href="../"><img src="../img/logo-horizontal.svg?v=20261030" alt="Alex's Arcade home" width="224" height="50"></a><nav aria-label="Main"><ul class="site-nav"><li><a href="../" aria-current="page">Games</a></li><li><a href="../parents/">For parents</a></li><li><a href="../credits/">Credits</a></li></ul></nav><div class="skin-toggle" role="group" aria-label="Game look"><button type="button" data-skin="bible" aria-pressed="true" aria-label="Bible skin">Bible<span class="vh"> skin</span></button><button type="button" data-skin="classic" aria-pressed="false" aria-label="Classic skin">Classic<span class="vh"> skin</span></button></div><span id="ticket-slot" class="ticket-counter" role="status" aria-label="Your tickets" hidden><span class="ticket-counter__body"><span class="ticket-counter__label">Tickets</span><span id="ticket-count" class="ticket-counter__count">0</span></span></span></div>
+</header>
+<main id="main" class="page" tabindex="-1">
+<div class="wrap">
+  <div class="playbar">
+    <a class="btn-secondary btn-sm" href="../">&larr; Back to games</a>
+    <h1 id="title">Loading...</h1>
+    <button class="btn btn-sm" id="fs" type="button" aria-pressed="false">Full screen</button>
+  </div>
+  <p class="play-hint" id="hint" hidden></p>
+  <div class="stage" id="stage"><iframe id="frame" title="Game" sandbox="allow-scripts allow-pointer-lock" allow="fullscreen" referrerpolicy="no-referrer"></iframe></div>
+  <p class="licline" id="licline"></p>
+  <section class="storycard" id="story" hidden></section>
+  <noscript><p class="panel noscript-note">This page needs JavaScript turned on to open the game.</p></noscript>
+  <p id="err" class="panel" hidden role="alert">We could not find that game. <a href="../">Go back to all the games.</a></p>
+</div>
+</main>
+<footer id="site-footer" class="site-footer">
+<div class="wrap"><p>★ Alex's Arcade is free to play. Our pages and games have no ads, accounts, trackers or analytics. Built in Texas by Kadlec IT Services.</p><nav aria-label="Footer"><ul><li><a href="../credits/">Credits</a></li><li><a href="../parents/">For parents</a></li></ul></nav></div>
+</footer>
+<script src="../js/common.js" defer></script>
+<script src="../js/play.js" defer></script>
+</body>
+</html>

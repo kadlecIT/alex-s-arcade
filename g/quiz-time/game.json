@@ -1,0 +1,33 @@
+{
+  "slug": "quiz-time",
+  "title": "Quiz Time",
+  "blurb": "Test your brain! Bible, nature, USA, math and word questions. Pick a topic and go for a streak.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "word"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/quiz-time/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Quiz Time by Kadlec IT Services, GPL-3.0-or-later. Original game and art; source shipped in the game folder.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "Wisdom",
+  "story": "Learning is a gift. Some questions are about the Bible and some are about the world God made. Answer ten and see how much you know, then try another topic.",
+  "verse_ref": "Proverbs 4:7",
+  "verse_text": "Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.",
+  "verse_version": "KJV",
+  "passage": "Proverbs 4:1-13",
+  "controls_hint": "Click an answer, or press 1 to 4 (or A to D).",
+  "controls_hint_touch": "Tap an answer."
+}

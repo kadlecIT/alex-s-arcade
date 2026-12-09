@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- Scene Spotter. Copyright (c) 2026 Kadlec IT Services. MIT License (see LICENSE). -->
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Scene Spotter</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main class="wrap">
+  <h1 class="sr-only">Scene Spotter</h1>
+  <div class="bar">
+    <div class="group" id="scenes" role="group" aria-label="Pick a scene"></div>
+    <div class="group" id="levels" role="group" aria-label="Pick a level">
+      <button type="button" class="btn lvl" id="lv-easy" aria-pressed="true">Easy</button>
+      <button type="button" class="btn lvl" id="lv-medium" aria-pressed="false">Medium</button>
+    </div>
+  </div>
+  <p class="progress" id="progress" aria-live="polite"></p>
+  <div class="panels">
+    <figure class="panel"><canvas id="left" width="960" height="720" tabindex="0" role="application" aria-label="Left picture. Press the arrow keys to move the pointer, then Enter or Space to choose a spot."></canvas><figcaption>Picture 1</figcaption></figure>
+    <figure class="panel"><canvas id="right" width="960" height="720" tabindex="0" role="application" aria-label="Right picture. Press the arrow keys to move the pointer, then Enter or Space to choose a spot."></canvas><figcaption>Picture 2: tap here or in picture 1</figcaption></figure>
+  </div>
+  <div class="tools">
+    <button type="button" class="btn" id="hint">Hint</button>
+    <button type="button" class="btn" id="again">Start again</button>
+    <button type="button" class="btn primary" id="next" hidden>Next picture</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite">Look for the differences between the two pictures. Tap a spot when you find one. Take your time.</p>
+  <p class="verse" id="verse"></p>
+</main>
+<script src="scenes.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

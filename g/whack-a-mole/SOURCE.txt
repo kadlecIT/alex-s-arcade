@@ -1,0 +1,18 @@
+Whack-A-Mole (Chris H's Whack-A-Mole v0.1)
+Upstream:  https://github.com/christopherscott/whackamole
+Commit:    259d441 (branch master)
+License:   MIT, Copyright (c) 2010 Christopher Scott Hernandez (file LICENSE, unchanged). The upstream README states the
+           design/image assets are provided under the same MIT license.
+
+Changes made by Kadlec IT Services (Oct 27 2026), still under MIT:
+- index.html rewritten: no inline script/style, scoreboard moved into a header, relative paths, kg.js skin loader.
+- whackamole.js: kept the original step/mode controller; added touch/pointer + keyboard (Space/Enter) whacking, 15 pops that speed up
+  a little, per-animal sprite classes, overlays built in JS instead of start/end PNGs, score hook (KG.score / KG.gameover),
+  no outbound links and no author footer links.
+- style.css replaced by css/style.css (responsive stage, big tap targets); classic art moved to skins/classic/art/
+  (mole4.png and mole-dead8.png from upstream images/, unchanged). The unused upstream images, PSD and AI design files, README and
+  screenshot are not shipped.
+- Bible skin "Noah's Ark": animals peek out near the ark, tap to welcome them aboard. Original SVG art by Kadlec IT Services
+  (skins/bible/art/). No depiction of Jesus or God. No violence: the animal hops up with a heart instead of the dazed mole.
+- thumb.svg / thumb-bible.svg: original composition (thumb.svg embeds the upstream mole4.png).
+Verse (KJV, public domain): Genesis 9:13.

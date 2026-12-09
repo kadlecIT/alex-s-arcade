@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Puzzle, memory, word and math games for kids K-8. Pick a game and play!">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alex's Arcade">
+<meta property="og:title" content="Alex's Arcade - games for kids">
+<meta property="og:description" content="Puzzle, memory, word and math games for kids K-8. Pick a game and play!">
+<meta property="og:url" content="https://games.kadlec.tech/">
+<meta property="og:image" content="https://games.kadlec.tech/img/og-arcade-1200x630.png">
+<meta property="og:image:secure_url" content="https://games.kadlec.tech/img/og-arcade-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kadlec Arcade logo with Bleep the robot and colorful game tiles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alex's Arcade - games for kids">
+<meta name="twitter:description" content="Puzzle, memory, word and math games for kids K-8. Pick a game and play!">
+<meta name="twitter:image" content="https://games.kadlec.tech/img/og-arcade-1200x630.png">
+<meta name="twitter:image:alt" content="Kadlec Arcade logo with Bleep the robot and colorful game tiles">
+<title>Alex&#39;s Arcade - games for kids</title>
+<link rel="apple-touch-icon" href="img/favicon-180.png?v=20261030">
+<link rel="icon" href="favicon.svg?v=20261030" type="image/svg+xml">
+<link rel="preload" href="fonts/Fredoka-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Nunito-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/arcade.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-root="" data-page="games">
+<a class="skip-link" href="#main">Skip to the content</a>
+<header id="site-header" class="site-header">
+<div class="stripe" aria-hidden="true"></div>
+<div class="wrap"><a class="brand" href="./"><img src="img/logo-horizontal.svg?v=20261030" alt="Alex's Arcade home" width="224" height="50"></a><nav aria-label="Main"><ul class="site-nav"><li><a href="./" aria-current="page">Games</a></li><li><a href="parents/">For parents</a></li><li><a href="credits/">Credits</a></li></ul></nav><div class="skin-toggle" role="group" aria-label="Game look"><button type="button" data-skin="bible" aria-pressed="true" aria-label="Bible skin">Bible<span class="vh"> skin</span></button><button type="button" data-skin="classic" aria-pressed="false" aria-label="Classic skin">Classic<span class="vh"> skin</span></button></div><span id="ticket-slot" class="ticket-counter" role="status" aria-label="Your tickets" hidden><span class="ticket-counter__body"><span class="ticket-counter__label">Tickets</span><span id="ticket-count" class="ticket-counter__count">0</span></span></span></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <h1 id="hero-title">Free games for kids!</h1>
+    <p>No ads. No sign-ups. Just fun. Pick a game and play.</p>
+    <a class="btn" href="#games">Let&#39;s play</a>
+  </div>
+</section>
+<div class="wrap">
+  <div class="ribbon-row"><span class="ribbon">Built in Texas by Kadlec IT Services</span></div>
+  <section class="featured" id="featured" aria-labelledby="feat-title" hidden>
+    <h2 class="section-title" id="feat-title">Featured games</h2>
+    <ul class="grid grid-featured" id="fgrid" aria-label="Featured games"></ul>
+  </section>
+  <h2 class="section-title" id="games" tabindex="-1">All games</h2>
+  <noscript><div class="panel">This site needs JavaScript turned on to show and play the games.</div></noscript>
+  <section class="filters" aria-label="Find a game">
+    <div class="frow">
+      <div class="field"><label for="q">Search games</label><input id="q" type="search" placeholder="Try &quot;memory&quot; or &quot;snake&quot;" autocomplete="off"></div>
+      <div class="field"><label for="age">My age</label>
+        <select id="age"><option value="99">Any age</option><option value="8">8</option><option value="10">10</option><option value="12">12 and up</option></select></div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Game types"></div>
+    <div class="count" id="count" role="status" aria-live="polite"></div>
+  </section>
+  <ul class="grid" id="grid" aria-label="Games"></ul>
+  <p class="empty" id="empty" hidden>No games match. Try clearing the search or picking &quot;All&quot;.</p>
+</div>
+</main>
+<footer id="site-footer" class="site-footer">
+<div class="wrap"><p>★ Alex's Arcade is free to play. Our pages and games have no ads, accounts, trackers or analytics. Built in Texas by Kadlec IT Services.</p><nav aria-label="Footer"><ul><li><a href="credits/">Credits</a></li><li><a href="parents/">For parents</a></li></ul></nav></div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

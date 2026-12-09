@@ -1,0 +1,40 @@
+{
+  "slug": "light-and-dark",
+  "title": "Light and Dark",
+  "blurb": "Trap the computer's pieces between yours to flip them. Whoever holds more pieces at the end wins!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "strategy",
+    "puzzle"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/light-and-dark/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Light and Dark by Kadlec IT Services, MIT license. Creation skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "creation",
+  "theme": "Creation",
+  "story": "In the beginning, God made everything in six days: light, sky, seas and land, plants, sun and moon, birds and fish, animals and people. God saw that all of it was very good.",
+  "verse_ref": "Genesis 1:31",
+  "verse_text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+  "verse_version": "KJV",
+  "passage": "Genesis 1-2",
+  "controls_hint": "Click a dotted square, or use the arrow keys and Space.",
+  "controls_hint_touch": "Tap a dotted square to place your piece.",
+  "landscape_tip": true
+}

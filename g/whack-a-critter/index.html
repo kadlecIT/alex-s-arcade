@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Whack-a-Critter</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat">Score <b id="score">0</b></div>
+  <div class="stat">Time <b id="time">30</b></div>
+  <div class="stat">Best <b id="best">0</b></div>
+</header>
+<p class="hint" id="hint" role="status" aria-live="polite">Boop the critters when they pop up!</p>
+<main class="boardwrap"><div class="board" id="board" role="group" aria-label="Critter holes"></div></main>
+<div class="msg" id="msg" role="dialog" aria-labelledby="mtitle"><div class="msgcard">
+  <h2 id="mtitle">Whack-a-Critter</h2>
+  <p id="mtext">Cute critters pop out of the holes. Tap, click or press the keys 1 to 9 to give them a friendly boop. You have 30 seconds. The golden star is worth extra!</p>
+  <button type="button" id="go" class="pill big">Start</button>
+</div></div>
+<script src="js/game.js"></script>
+</body>
+</html>

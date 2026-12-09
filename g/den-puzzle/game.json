@@ -1,0 +1,39 @@
+{
+  "slug": "den-puzzle",
+  "title": "Den Puzzle",
+  "blurb": "Slide the tiles into order. Three puzzles per game: fewer moves earn more points!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/den-puzzle/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Den Puzzle by Kadlec IT Services, MIT license. Daniel and the Lions skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "daniel-lions",
+  "theme": "Daniel and the Lions",
+  "story": "Daniel prayed to God every day, even when the king made a rule against it. Daniel was put in a den with lions, but God sent an angel to keep him safe. In the morning Daniel was just fine, and the king was very glad.",
+  "verse_ref": "Daniel 6:22 (part)",
+  "verse_text": "My God hath sent his angel, and hath shut the lions' mouths, that they have not hurt me…",
+  "verse_version": "KJV",
+  "passage": "Daniel 6",
+  "controls_hint": "Click a tile next to the gap to slide it, or use the arrow keys.",
+  "controls_hint_touch": "Tap a tile next to the gap to slide it.",
+  "landscape_tip": true
+}

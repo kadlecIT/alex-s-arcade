@@ -1,0 +1,45 @@
+/* Bible Coloring Pad. Copyright (c) 2026 Kadlec IT Services. MIT License (see LICENSE). */
+:root { --ink: #14213d; --bg: #fff8e7; --accent: #1e5fd8; --focus: #ff8f00; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, "Segoe UI", Arial, sans-serif; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[hidden] { display: none !important; }
+.pics { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.pic { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 84px; min-height: 48px; padding: 4px 6px; font: inherit; font-size: .85rem; font-weight: 700; color: var(--ink); background: #fff; border: 3px solid var(--ink); border-radius: 12px; cursor: pointer; }
+.pic canvas { width: 72px; height: 54px; display: block; border-radius: 6px; }
+.pic[aria-pressed="true"] { background: #ffe9a8; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent); }
+.board { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; }
+#cv { flex: 1 1 420px; width: 100%; max-width: 720px; height: auto; display: block; border: 4px solid var(--ink); border-radius: 14px; background: #fff; touch-action: manipulation; cursor: pointer; }
+#cv:focus-visible, .btn:focus-visible, .pic:focus-visible, .sw:focus-visible { outline: 4px solid var(--focus); outline-offset: 2px; }
+.side { flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; }
+.palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 8px; }
+.sw { min-width: 52px; min-height: 52px; border: 3px solid var(--ink); border-radius: 50%; cursor: pointer; padding: 0; font: inherit; font-weight: 900; font-size: 1.4rem; line-height: 1; }
+.sw[aria-pressed="true"] { box-shadow: 0 0 0 4px #fff, 0 0 0 8px var(--ink); }
+.sw[aria-pressed="true"]::after { content: "\2713"; color: #fff; text-shadow: 0 0 3px #000, 0 0 3px #000; }
+.sw.light[aria-pressed="true"]::after { color: #14213d; text-shadow: none; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { display: inline-block; font: inherit; font-weight: 800; min-height: 52px; min-width: 52px; padding: 10px 18px; border: 3px solid var(--ink); border-radius: 14px; background: #fff; color: var(--ink); cursor: pointer; text-decoration: none; text-align: center; }
+.btn.primary { background: var(--accent); color: #fff; }
+.btn:disabled { opacity: .45; cursor: default; }
+.status { min-height: 1.6em; margin: 8px 2px 2px; font-size: 1.05rem; font-weight: 700; }
+.verse { margin: 0 2px 8px; font-size: .95rem; }
+.saved { margin: 8px 0; padding: 12px; background: #fff; border: 3px solid var(--ink); border-radius: 14px; text-align: center; }
+.saved h2 { margin: 0 0 8px; }
+.saved img { max-width: 100%; height: auto; border: 3px solid var(--ink); border-radius: 10px; }
+.note { font-size: .9rem; }
+/* phone: compact picture row and tools so the whole page fits the frame without scrolling inside it (playtest 2026-10-28) */
+@media (max-width: 520px) {
+  .wrap { padding: 6px; }
+  .pics { gap: 4px; margin-bottom: 6px; }
+  .pic { min-width: 60px; min-height: 44px; padding: 2px 3px; font-size: .7rem; border-width: 2px; border-radius: 10px; gap: 1px; }
+  .pic canvas { width: 54px; height: 40px; }
+  .board { gap: 6px; }
+  .side { gap: 6px; }
+  .palette { grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
+  .sw { min-width: 46px; min-height: 46px; }
+  .btn { min-height: 46px; padding: 6px 12px; }
+  .status { margin: 4px 2px 0; font-size: .95rem; }
+  .verse { margin: 0 2px 4px; font-size: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

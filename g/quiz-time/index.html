@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Quiz Time</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat">Question <b id="qno">1</b>/<span id="qtotal">10</span></div>
+  <div class="stat">Score <b id="score">0</b></div>
+  <div class="stat">Streak <b id="streak">0</b></div>
+  <button type="button" id="menu" class="pill alt">New quiz</button>
+</header>
+<main class="stage" id="stage">
+  <section class="quiz" aria-label="Quiz question">
+    <div class="qcard">
+      <span class="qcat" id="qcat"></span>
+      <p class="qtext" id="qtext" aria-live="polite"></p>
+    </div>
+    <div class="answers" id="answers" role="group" aria-label="Answers"></div>
+    <p class="fb" id="fb" role="status"></p>
+    <div class="nextrow"><button type="button" id="next" class="pill big" hidden>Next</button></div>
+  </section>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2 id="mtitle">Quiz Time</h2>
+      <p id="mtext">Ten questions. Pick a topic! Press 1 to 4 or A to D to answer.</p>
+      <div class="cats" id="cats" role="group" aria-label="Choose a topic"></div>
+    </div>
+  </div>
+</main>
+<script src="js/questions.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+html[data-skin="bible"] body{background:#2a1a4a url("art/bg-scene.svg") center bottom/cover no-repeat fixed;color:#fff}
+html[data-skin="bible"] .hero{background-image:url("art/player.svg")}
+html[data-skin="bible"] h1,html[data-skin="bible"] h2{text-shadow:0 2px 0 #14213d}
+html[data-skin="bible"] .stat{background:#1b1138;border-color:#14213d;color:#fff}
+html[data-skin="bible"] .btn{border-color:#14213d;color:rgba(20,33,61,.7);border-radius:18px}
+html[data-skin="bible"] .red{background-color:#ff6b5e}
+html[data-skin="bible"] .yellow{background-color:#ffc93c}
+html[data-skin="bible"] .green{background-color:#5bbf7a}
+html[data-skin="bible"] .purple{background-color:#8a5cf6;color:rgba(255,255,255,.8)}
+html[data-skin="bible"] .flash{background-color:#fff!important;box-shadow:0 0 0 6px #ffc93c}
+html[data-skin="bible"] .userflash{background-color:#fff7cf!important;box-shadow:0 0 0 6px #5ee0b8}

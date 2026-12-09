@@ -1,0 +1,44 @@
+# Server / hosting config (Apache/LiteSpeed .htaccess, PHP ini) - never commit
+.htaccess
+.htaccess.*
+**/.htaccess
+.user.ini
+php.ini
+
+# Environment files and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Deploy kits, backups and restore scripts
+golive*/
+staging/
+live-*/
+RESTORE*.sh
+*-deploy*
+deploy/
+backups/
+*.bak
+*.zip
+*.tgz
+*.tar.gz
+
+# Private contact lists (school pilot lists, mailing lists, exports)
+*contact-list*
+*contact_list*
+*contacts*.csv
+*pilot-list*
+*pilot_list*
+*pilot-schools*
+*school-list*
+*schools*.csv
+*mailing-list*
+*.vcf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

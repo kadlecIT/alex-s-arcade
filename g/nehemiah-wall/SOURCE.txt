@@ -1,0 +1,14 @@
+Nehemiah's Wall (a falling-blocks game)
+Upstream:  https://github.com/jakesgordon/javascript-tetris
+Commit:    e5c0c42
+License:   MIT, Copyright (c) 2011-2016 Jake Gordon and contributors (file LICENSE, unchanged).
+
+Changes made by Kadlec IT Services (Oct 27 2026), still under MIT:
+- Titled "Nehemiah's Wall" (Nehemiah 4: rebuilding the wall of Jerusalem); the classic skin is titled "Block Stacker".
+- Game logic (pieces, rotation, bag randomizer, scoring, speed) kept as upstream, moved into js/game.js.
+- Removed stats.js (the FPS counter; it used inline styles) and texture.jpg (the board texture is now a CSS/SVG tile).
+- Removed the javascript: link and all inline script and style. Start button, touch buttons (hold to repeat), tap board to turn.
+- Skins: "bible" (stones drawn in code with Jericho-kit colors, sandstone tile art from Kadlec IT Services) and "classic" (original flat colors).
+- Score hook: KG.score during play, KG.gameover(score) when the stack reaches the top (kg.js).
+- No external requests, no fonts, no sounds.
+Verse: Nehemiah 4:6 (KJV, public domain; checked against kjv.txt).

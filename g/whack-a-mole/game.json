@@ -1,0 +1,39 @@
+{
+  "slug": "whack-a-mole",
+  "title": "Pop-Up Pals",
+  "blurb": "Animals peek out near the ark. Tap them fast to score big!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Christopher Scott Hernandez; Bible skin and changes by Kadlec IT Services",
+  "source_url": "https://github.com/christopherscott/whackamole",
+  "attribution": "Pop-Up Pals by Christopher Scott Hernandez, MIT License. Adapted by Kadlec IT Services (Noah's Ark skin, touch and keyboard play).",
+  "thumb": "thumb.svg",
+  "thumb_bible": "thumb-bible.png",
+  "skins": [
+    "classic",
+    "bible"
+  ],
+  "default_skin": "bible",
+  "theme": "Noah's Ark",
+  "story": "God told Noah to build a huge boat called an ark. Noah brought his family and two of every kind of animal inside, and they stayed safe while a great flood covered the earth. When the water went away, a rainbow shone in the sky as God's promise.",
+  "verse_ref": "Genesis 9:13",
+  "verse_text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+  "verse_version": "KJV",
+  "commercial_use": "yes",
+  "source_license_file": "LICENSE",
+  "changes": "Responsive layout, touch and keyboard play, skins (original Noah's Ark SVG art by Kadlec IT Services: animals peeking from nine ark windows, a star boop when tapped), fifteen quicker pops, no inline code, score hook; kept original mole art in the Classic skin.",
+  "passage": "Genesis 6-9",
+  "controls_hint": "Click each mole as it pops up. Space works too.",
+  "controls_hint_touch": "Tap each mole as it pops up."
+}

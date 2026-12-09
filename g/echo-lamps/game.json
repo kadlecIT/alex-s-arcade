@@ -1,0 +1,40 @@
+{
+  "slug": "echo-lamps",
+  "title": "Echo Lamps",
+  "blurb": "Watch the lamps light up, then copy the pattern. Each round adds one more!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "memory",
+    "puzzle"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/echo-lamps/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Echo Lamps by Kadlec IT Services, MIT license. Creation skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "creation",
+  "theme": "Creation",
+  "story": "In the beginning, God made everything in six days: light, sky, seas and land, plants, sun and moon, birds and fish, animals and people. God saw that all of it was very good.",
+  "verse_ref": "Genesis 1:31",
+  "verse_text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+  "verse_version": "KJV",
+  "passage": "Genesis 1-2",
+  "controls_hint": "Watch the lamps, then click them in order. Keys Q W A S or 1 2 3 4 work too.",
+  "controls_hint_touch": "Watch the lamps, then tap them in the same order.",
+  "landscape_tip": true
+}

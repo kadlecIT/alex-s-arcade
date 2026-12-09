@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Slide Puzzle</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat">Moves <b id="moves">0</b></div>
+  <div class="stat">Time <b id="time">0:00</b></div>
+  <button type="button" id="peek" class="pill alt" aria-pressed="false">Peek</button>
+  <button type="button" id="menu" class="pill alt">New puzzle</button>
+</header>
+<main class="stage" id="stage">
+  <canvas id="board" width="480" height="480" tabindex="0" role="application" aria-label="Slide puzzle. Use the arrow keys to slide a tile into the empty space, or tap a tile."></canvas>
+  <p class="help" id="help" role="status"></p>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2 id="mtitle">Slide Puzzle</h2>
+      <p id="mtext">Slide the tiles until the picture is back together. Tap a tile or use the arrow keys.</p>
+      <p class="label">Size</p>
+      <div class="choices" id="sizes" role="group" aria-label="Board size">
+        <button type="button" class="pill" data-n="3" aria-pressed="true">3 x 3</button>
+        <button type="button" class="pill" data-n="4" aria-pressed="false">4 x 4</button>
+      </div>
+      <p class="label">Pick a picture</p>
+      <div class="menugrid" id="pics" role="group" aria-label="Picture"></div>
+    </div>
+  </div>
+</main>
+<script src="js/scenes.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

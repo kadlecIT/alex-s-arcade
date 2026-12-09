@@ -1,0 +1,39 @@
+{
+  "slug": "colors-of-joseph",
+  "title": "Colors of Joseph",
+  "blurb": "Watch the colors light up, then repeat the pattern. How long can you go?",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "memory",
+    "puzzle"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Gaurav Jadhav; Bible skin and changes by Kadlec IT Services",
+  "source_url": "https://github.com/GgauravJ05/Simon-Says",
+  "attribution": "Simon Says by Gaurav Jadhav, MIT License. Adapted as Colors of Joseph by Kadlec IT Services.",
+  "thumb": "thumb.svg",
+  "thumb_bible": "thumb-bible.png",
+  "skins": [
+    "classic",
+    "bible"
+  ],
+  "default_skin": "bible",
+  "theme": "Joseph's Coat of Many Colors",
+  "story": "Joseph's father Jacob loved him very much and gave him a beautiful coat of many colors. Joseph's brothers were jealous, but God was with Joseph through hard times. Years later Joseph was able to help his whole family.",
+  "verse_ref": "Genesis 37:3 (part)",
+  "verse_text": "…and he made him a coat of many colours.",
+  "verse_version": "KJV",
+  "commercial_use": "yes",
+  "source_license_file": "LICENSE",
+  "changes": "Start by tap, click or key; all four colors in the pick; full sequence replay each level; Web Audio tones; skins; touch layout; score hook.",
+  "passage": "Genesis 37-45",
+  "controls_hint": "Click Start, watch the colors, then click them in the same order.",
+  "controls_hint_touch": "Tap Start, watch the colors, then tap them in the same order."
+}

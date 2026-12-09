@@ -1,0 +1,1171 @@
+{
+ "daily_cap_total": 60,
+ "defaults": {
+  "per_play_cap": 5,
+  "per_game_daily_cap": 20,
+  "min_seconds": 10
+ },
+ "games": {
+  "snack-snake": {
+   "label": "Snack Snake",
+   "how": "Reach 50 points for 1 ticket, up to 800 points for 5 tickets.",
+   "min_seconds": 15,
+   "tiers": [
+    {
+     "min_score": 50,
+     "tickets": 1
+    },
+    {
+     "min_score": 150,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 500,
+     "tickets": 4
+    },
+    {
+     "min_score": 800,
+     "tickets": 5
+    }
+   ]
+  },
+  "whack-a-critter": {
+   "label": "Whack-a-Critter",
+   "how": "Reach 60 points for 1 ticket, up to 360 points for 5 tickets.",
+   "min_seconds": 25,
+   "tiers": [
+    {
+     "min_score": 60,
+     "tickets": 1
+    },
+    {
+     "min_score": 120,
+     "tickets": 2
+    },
+    {
+     "min_score": 200,
+     "tickets": 3
+    },
+    {
+     "min_score": 280,
+     "tickets": 4
+    },
+    {
+     "min_score": 360,
+     "tickets": 5
+    }
+   ]
+  },
+  "whack-a-mole": {
+   "label": "Pop-Up Pals",
+   "how": "Reach 800 points for 1 ticket, up to 8000 points for 5 tickets.",
+   "min_seconds": 12,
+   "tiers": [
+    {
+     "min_score": 800,
+     "tickets": 1
+    },
+    {
+     "min_score": 2000,
+     "tickets": 2
+    },
+    {
+     "min_score": 4000,
+     "tickets": 3
+    },
+    {
+     "min_score": 6000,
+     "tickets": 4
+    },
+    {
+     "min_score": 8000,
+     "tickets": 5
+    }
+   ]
+  },
+  "jonah-swim": {
+   "label": "Swim and Dodge",
+   "how": "Reach 100 points for 1 ticket, up to 1000 points for 5 tickets.",
+   "min_seconds": 15,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 450,
+     "tickets": 3
+    },
+    {
+     "min_score": 700,
+     "tickets": 4
+    },
+    {
+     "min_score": 1000,
+     "tickets": 5
+    }
+   ]
+  },
+  "memory-match": {
+   "label": "Memory Match",
+   "how": "Reach 300 points for 1 ticket, up to 900 points for 5 tickets.",
+   "min_seconds": 15,
+   "tiers": [
+    {
+     "min_score": 300,
+     "tickets": 1
+    },
+    {
+     "min_score": 500,
+     "tickets": 2
+    },
+    {
+     "min_score": 650,
+     "tickets": 3
+    },
+    {
+     "min_score": 800,
+     "tickets": 4
+    },
+    {
+     "min_score": 900,
+     "tickets": 5
+    }
+   ]
+  },
+  "colors-of-joseph": {
+   "label": "Colors of Joseph",
+   "how": "Reach 3 rounds for 1 ticket, up to 14 rounds for 5 tickets.",
+   "min_seconds": 15,
+   "tiers": [
+    {
+     "min_score": 3,
+     "tickets": 1
+    },
+    {
+     "min_score": 5,
+     "tickets": 2
+    },
+    {
+     "min_score": 8,
+     "tickets": 3
+    },
+    {
+     "min_score": 11,
+     "tickets": 4
+    },
+    {
+     "min_score": 14,
+     "tickets": 5
+    }
+   ]
+  },
+  "nehemiah-wall": {
+   "label": "Nehemiah's Wall",
+   "how": "Reach 200 points for 1 ticket, up to 4000 points for 5 tickets.",
+   "min_seconds": 20,
+   "tiers": [
+    {
+     "min_score": 200,
+     "tickets": 1
+    },
+    {
+     "min_score": 600,
+     "tickets": 2
+    },
+    {
+     "min_score": 1200,
+     "tickets": 3
+    },
+    {
+     "min_score": 2500,
+     "tickets": 4
+    },
+    {
+     "min_score": 4000,
+     "tickets": 5
+    }
+   ]
+  },
+  "seven-days": {
+   "label": "Seven Days",
+   "how": "Reach 300 points for 1 ticket, up to 10000 points for 5 tickets.",
+   "min_seconds": 20,
+   "tiers": [
+    {
+     "min_score": 300,
+     "tickets": 1
+    },
+    {
+     "min_score": 1000,
+     "tickets": 2
+    },
+    {
+     "min_score": 2500,
+     "tickets": 3
+    },
+    {
+     "min_score": 5000,
+     "tickets": 4
+    },
+    {
+     "min_score": 10000,
+     "tickets": 5
+    }
+   ]
+  },
+  "loaves-catch": {
+   "label": "Catch the Lunch",
+   "how": "Reach 100 points for 1 ticket, up to 1000 points for 5 tickets.",
+   "min_seconds": 20,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 450,
+     "tickets": 3
+    },
+    {
+     "min_score": 700,
+     "tickets": 4
+    },
+    {
+     "min_score": 1000,
+     "tickets": 5
+    }
+   ]
+  },
+  "stone-toss": {
+   "label": "Stone Toss",
+   "how": "Reach 100 points for 1 ticket, up to 600 points for 5 tickets.",
+   "min_seconds": 50,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 320,
+     "tickets": 3
+    },
+    {
+     "min_score": 450,
+     "tickets": 4
+    },
+    {
+     "min_score": 600,
+     "tickets": 5
+    }
+   ]
+  },
+  "sea-path": {
+   "label": "Sea Path",
+   "how": "Reach 100 points for 1 ticket, up to 1000 points for 5 tickets.",
+   "min_seconds": 25,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 450,
+     "tickets": 3
+    },
+    {
+     "min_score": 700,
+     "tickets": 4
+    },
+    {
+     "min_score": 1000,
+     "tickets": 5
+    }
+   ]
+  },
+  "tree-climb": {
+   "label": "Tree Climb",
+   "how": "Reach 100 points for 1 ticket, up to 1000 points for 5 tickets.",
+   "min_seconds": 25,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 450,
+     "tickets": 3
+    },
+    {
+     "min_score": 700,
+     "tickets": 4
+    },
+    {
+     "min_score": 1000,
+     "tickets": 5
+    }
+   ]
+  },
+  "den-puzzle": {
+   "label": "Den Puzzle",
+   "how": "Reach 100 points for 1 ticket, up to 450 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 380,
+     "tickets": 4
+    },
+    {
+     "min_score": 450,
+     "tickets": 5
+    }
+   ]
+  },
+  "day-by-day": {
+   "label": "Day by Day",
+   "how": "Reach 100 points for 1 ticket, up to 440 points for 5 tickets.",
+   "min_seconds": 35,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 380,
+     "tickets": 4
+    },
+    {
+     "min_score": 440,
+     "tickets": 5
+    }
+   ]
+  },
+  "ark-math": {
+   "label": "Ark Math",
+   "how": "Reach 100 points for 1 ticket, up to 700 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 350,
+     "tickets": 3
+    },
+    {
+     "min_score": 500,
+     "tickets": 4
+    },
+    {
+     "min_score": 700,
+     "tickets": 5
+    }
+   ]
+  },
+  "stone-altar": {
+   "label": "Stones of the Altar",
+   "how": "Reach 100 points for 1 ticket, up to 350 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 180,
+     "tickets": 2
+    },
+    {
+     "min_score": 240,
+     "tickets": 3
+    },
+    {
+     "min_score": 300,
+     "tickets": 4
+    },
+    {
+     "min_score": 350,
+     "tickets": 5
+    }
+   ]
+  },
+  "let-there-be-light": {
+   "label": "Let There Be Light",
+   "how": "Reach 100 points for 1 ticket, up to 450 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 380,
+     "tickets": 4
+    },
+    {
+     "min_score": 450,
+     "tickets": 5
+    }
+   ]
+  },
+  "stack-the-wall": {
+   "label": "Stack the Wall",
+   "how": "Reach 60 points for 1 ticket, up to 420 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 60,
+     "tickets": 1
+    },
+    {
+     "min_score": 120,
+     "tickets": 2
+    },
+    {
+     "min_score": 200,
+     "tickets": 3
+    },
+    {
+     "min_score": 300,
+     "tickets": 4
+    },
+    {
+     "min_score": 420,
+     "tickets": 5
+    }
+   ]
+  },
+  "light-and-dark": {
+   "label": "Light and Dark",
+   "how": "Reach 20 points for 1 ticket, up to 80 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 20,
+     "tickets": 1
+    },
+    {
+     "min_score": 30,
+     "tickets": 2
+    },
+    {
+     "min_score": 45,
+     "tickets": 3
+    },
+    {
+     "min_score": 60,
+     "tickets": 4
+    },
+    {
+     "min_score": 80,
+     "tickets": 5
+    }
+   ]
+  },
+  "smooth-stones": {
+   "label": "Smooth Stones",
+   "how": "Reach 40 points for 1 ticket, up to 255 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 40,
+     "tickets": 1
+    },
+    {
+     "min_score": 80,
+     "tickets": 2
+    },
+    {
+     "min_score": 110,
+     "tickets": 3
+    },
+    {
+     "min_score": 145,
+     "tickets": 4
+    },
+    {
+     "min_score": 255,
+     "tickets": 5
+    }
+   ]
+  },
+  "desert-dash": {
+   "label": "Desert Dash",
+   "how": "Reach 60 points for 1 ticket, up to 340 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 60,
+     "tickets": 1
+    },
+    {
+     "min_score": 120,
+     "tickets": 2
+    },
+    {
+     "min_score": 200,
+     "tickets": 3
+    },
+    {
+     "min_score": 260,
+     "tickets": 4
+    },
+    {
+     "min_score": 340,
+     "tickets": 5
+    }
+   ]
+  },
+  "pebble-putt": {
+   "label": "Pebble Putt",
+   "how": "Reach 100 points for 1 ticket, up to 400 points for 5 tickets.",
+   "min_seconds": 60,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 180,
+     "tickets": 2
+    },
+    {
+     "min_score": 260,
+     "tickets": 3
+    },
+    {
+     "min_score": 330,
+     "tickets": 4
+    },
+    {
+     "min_score": 400,
+     "tickets": 5
+    }
+   ]
+  },
+  "doves-olives": {
+   "label": "Doves and Olives",
+   "how": "Reach 100 points for 1 ticket, up to 300 points for 5 tickets.",
+   "min_seconds": 15,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 160,
+     "tickets": 2
+    },
+    {
+     "min_score": 220,
+     "tickets": 3
+    },
+    {
+     "min_score": 260,
+     "tickets": 4
+    },
+    {
+     "min_score": 300,
+     "tickets": 5
+    }
+   ]
+  },
+  "rainbow-spread": {
+   "label": "Rainbow Spread",
+   "how": "Reach 150 points for 1 ticket, up to 540 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 150,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 350,
+     "tickets": 3
+    },
+    {
+     "min_score": 450,
+     "tickets": 4
+    },
+    {
+     "min_score": 540,
+     "tickets": 5
+    }
+   ]
+  },
+  "sand-maze": {
+   "label": "Sand Maze",
+   "how": "Reach 200 points for 1 ticket, up to 600 points for 5 tickets.",
+   "min_seconds": 25,
+   "tiers": [
+    {
+     "min_score": 200,
+     "tickets": 1
+    },
+    {
+     "min_score": 300,
+     "tickets": 2
+    },
+    {
+     "min_score": 400,
+     "tickets": 3
+    },
+    {
+     "min_score": 500,
+     "tickets": 4
+    },
+    {
+     "min_score": 600,
+     "tickets": 5
+    }
+   ]
+  },
+  "word-garden": {
+   "label": "Word Garden",
+   "how": "Reach 100 points for 1 ticket, up to 420 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 180,
+     "tickets": 2
+    },
+    {
+     "min_score": 260,
+     "tickets": 3
+    },
+    {
+     "min_score": 340,
+     "tickets": 4
+    },
+    {
+     "min_score": 420,
+     "tickets": 5
+    }
+   ]
+  },
+  "dove-glide": {
+   "label": "Dove Glide",
+   "how": "Reach 40 points for 1 ticket, up to 300 points for 5 tickets.",
+   "min_seconds": 25,
+   "tiers": [
+    {
+     "min_score": 40,
+     "tickets": 1
+    },
+    {
+     "min_score": 90,
+     "tickets": 2
+    },
+    {
+     "min_score": 150,
+     "tickets": 3
+    },
+    {
+     "min_score": 220,
+     "tickets": 4
+    },
+    {
+     "min_score": 300,
+     "tickets": 5
+    }
+   ]
+  },
+  "echo-lamps": {
+   "label": "Echo Lamps",
+   "how": "Reach 100 points for 1 ticket, up to 700 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 400,
+     "tickets": 3
+    },
+    {
+     "min_score": 550,
+     "tickets": 4
+    },
+    {
+     "min_score": 700,
+     "tickets": 5
+    }
+   ]
+  },
+  "number-merge": {
+   "label": "Number Merge",
+   "how": "Reach 200 points for 1 ticket, up to 6000 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 200,
+     "tickets": 1
+    },
+    {
+     "min_score": 700,
+     "tickets": 2
+    },
+    {
+     "min_score": 1800,
+     "tickets": 3
+    },
+    {
+     "min_score": 3500,
+     "tickets": 4
+    },
+    {
+     "min_score": 6000,
+     "tickets": 5
+    }
+   ]
+  },
+  "pit-finder": {
+   "label": "Pit Finder",
+   "how": "Reach 150 points for 1 ticket, up to 2800 points for 5 tickets.",
+   "min_seconds": 45,
+   "tiers": [
+    {
+     "min_score": 150,
+     "tickets": 1
+    },
+    {
+     "min_score": 500,
+     "tickets": 2
+    },
+    {
+     "min_score": 1000,
+     "tickets": 3
+    },
+    {
+     "min_score": 1800,
+     "tickets": 4
+    },
+    {
+     "min_score": 2800,
+     "tickets": 5
+    }
+   ]
+  },
+  "rain-dodge": {
+   "label": "Rain Dodge",
+   "how": "Reach 60 points for 1 ticket, up to 400 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 60,
+     "tickets": 1
+    },
+    {
+     "min_score": 130,
+     "tickets": 2
+    },
+    {
+     "min_score": 200,
+     "tickets": 3
+    },
+    {
+     "min_score": 300,
+     "tickets": 4
+    },
+    {
+     "min_score": 400,
+     "tickets": 5
+    }
+   ]
+  },
+  "bread-bounce": {
+   "label": "Bread Bounce",
+   "how": "Reach 50 points for 1 ticket, up to 250 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 50,
+     "tickets": 1
+    },
+    {
+     "min_score": 100,
+     "tickets": 2
+    },
+    {
+     "min_score": 150,
+     "tickets": 3
+    },
+    {
+     "min_score": 200,
+     "tickets": 4
+    },
+    {
+     "min_score": 250,
+     "tickets": 5
+    }
+   ]
+  },
+  "row-of-five": {
+   "label": "Row of Five",
+   "how": "Reach 100 points for 1 ticket, up to 300 points for 5 tickets.",
+   "min_seconds": 20,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 160,
+     "tickets": 2
+    },
+    {
+     "min_score": 220,
+     "tickets": 3
+    },
+    {
+     "min_score": 260,
+     "tickets": 4
+    },
+    {
+     "min_score": 300,
+     "tickets": 5
+    }
+   ]
+  },
+  "times-climb": {
+   "label": "Times Table Climb",
+   "how": "Reach 100 points for 1 ticket, up to 420 points for 5 tickets.",
+   "min_seconds": 50,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 180,
+     "tickets": 2
+    },
+    {
+     "min_score": 260,
+     "tickets": 3
+    },
+    {
+     "min_score": 340,
+     "tickets": 4
+    },
+    {
+     "min_score": 420,
+     "tickets": 5
+    }
+   ]
+  },
+  "day-match": {
+   "label": "Day Match",
+   "how": "Reach 300 points for 1 ticket, up to 1100 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 300,
+     "tickets": 1
+    },
+    {
+     "min_score": 500,
+     "tickets": 2
+    },
+    {
+     "min_score": 700,
+     "tickets": 3
+    },
+    {
+     "min_score": 900,
+     "tickets": 4
+    },
+    {
+     "min_score": 1100,
+     "tickets": 5
+    }
+   ]
+  },
+  "color-jars": {
+   "label": "Color Jars",
+   "how": "Reach 150 points for 1 ticket, up to 440 points for 5 tickets.",
+   "min_seconds": 45,
+   "tiers": [
+    {
+     "min_score": 150,
+     "tickets": 1
+    },
+    {
+     "min_score": 220,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 380,
+     "tickets": 4
+    },
+    {
+     "min_score": 440,
+     "tickets": 5
+    }
+   ]
+  },
+  "sheep-crossing": {
+   "label": "Sheep Crossing",
+   "how": "Reach 100 points for 1 ticket, up to 700 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 350,
+     "tickets": 3
+    },
+    {
+     "min_score": 500,
+     "tickets": 4
+    },
+    {
+     "min_score": 700,
+     "tickets": 5
+    }
+   ]
+  },
+  "seed-pits": {
+   "label": "Seed Pits",
+   "how": "Reach 200 points for 1 ticket, up to 410 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 200,
+     "tickets": 1
+    },
+    {
+     "min_score": 260,
+     "tickets": 2
+    },
+    {
+     "min_score": 310,
+     "tickets": 3
+    },
+    {
+     "min_score": 360,
+     "tickets": 4
+    },
+    {
+     "min_score": 410,
+     "tickets": 5
+    }
+   ]
+  },
+  "color-code": {
+   "label": "Color Code",
+   "how": "Reach 150 points for 1 ticket, up to 470 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 150,
+     "tickets": 1
+    },
+    {
+     "min_score": 250,
+     "tickets": 2
+    },
+    {
+     "min_score": 330,
+     "tickets": 3
+    },
+    {
+     "min_score": 400,
+     "tickets": 4
+    },
+    {
+     "min_score": 470,
+     "tickets": 5
+    }
+   ]
+  },
+  "number-bubbles": {
+   "label": "Number Bubbles",
+   "how": "Reach 100 points for 1 ticket, up to 520 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 400,
+     "tickets": 4
+    },
+    {
+     "min_score": 520,
+     "tickets": 5
+    }
+   ]
+  },
+  "shofar-bricks": {
+   "label": "Shofar Bricks",
+   "how": "Reach 200 points for 1 ticket, up to 1000 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 200,
+     "tickets": 1
+    },
+    {
+     "min_score": 400,
+     "tickets": 2
+    },
+    {
+     "min_score": 600,
+     "tickets": 3
+    },
+    {
+     "min_score": 800,
+     "tickets": 4
+    },
+    {
+     "min_score": 1000,
+     "tickets": 5
+    }
+   ]
+  },
+  "den-swap": {
+   "label": "Den Swap",
+   "how": "Reach 400 points for 1 ticket, up to 2000 points for 5 tickets.",
+   "min_seconds": 40,
+   "tiers": [
+    {
+     "min_score": 400,
+     "tickets": 1
+    },
+    {
+     "min_score": 800,
+     "tickets": 2
+    },
+    {
+     "min_score": 1200,
+     "tickets": 3
+    },
+    {
+     "min_score": 1600,
+     "tickets": 4
+    },
+    {
+     "min_score": 2000,
+     "tickets": 5
+    }
+   ]
+  },
+  "odd-animal": {
+   "label": "Odd Animal Out",
+   "how": "Reach 100 points for 1 ticket, up to 500 points for 5 tickets.",
+   "min_seconds": 30,
+   "tiers": [
+    {
+     "min_score": 100,
+     "tickets": 1
+    },
+    {
+     "min_score": 200,
+     "tickets": 2
+    },
+    {
+     "min_score": 300,
+     "tickets": 3
+    },
+    {
+     "min_score": 400,
+     "tickets": 4
+    },
+    {
+     "min_score": 500,
+     "tickets": 5
+    }
+   ]
+  }
+ }
+}

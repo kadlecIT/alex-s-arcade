@@ -1,0 +1,40 @@
+{
+  "slug": "sea-path",
+  "title": "Sea Path",
+  "blurb": "Walk the dry path between the tall water walls. Dodge rocks and gather shells and fish.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "racing"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/sea-path/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Sea Path by Kadlec IT Services, MIT license. Moses and the Sea skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "moses-sea",
+  "theme": "Moses and the Sea",
+  "story": "The people of Israel were stuck between a big army and the sea. God told Moses to stretch out his hand over the water, and a strong wind pushed the sea back. The people walked across on dry ground and were safe.",
+  "verse_ref": "Exodus 14:21",
+  "verse_text": "And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided.",
+  "verse_version": "KJV",
+  "passage": "Exodus 14",
+  "controls_hint": "Left and Right arrow keys, or drag with the mouse.",
+  "controls_hint_touch": "Drag your finger left and right.",
+  "landscape_tip": true
+}

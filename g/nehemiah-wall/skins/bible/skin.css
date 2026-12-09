@@ -1,0 +1,10 @@
+html[data-skin="bible"] body{background:#d9a066 url("art/bg-tile.svg") repeat;background-size:128px 128px}
+html[data-skin="bible"] .board{background:#f3dcb6;border-color:#14213d}
+html[data-skin="bible"] #canvas{background:#2b3a67;border-color:#14213d;box-shadow:6px 6px 0 #7a4a26}
+html[data-skin="bible"] #upcoming{background:#2b3a67;border-color:#14213d}
+html[data-skin="bible"] #menu b{color:#7a2e1a}
+html[data-skin="bible"] #rows{color:#14213d!important}
+html[data-skin="bible"] #msg{color:#14213d;background:#f3dcb6;border:3px solid #14213d;border-radius:999px;padding:6px 14px;display:inline-block;min-height:0}
+html[data-skin="bible"] .board,html[data-skin="bible"] .pb{border-color:#14213d}
+html[data-skin="bible"] .pb{background:#fff3d6;box-shadow:0 5px 0 #7a4a26}
+html[data-skin="bible"] .builder{display:block;width:80px;height:80px;margin:0 auto;background:url("art/player.svg") center/contain no-repeat}

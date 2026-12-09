@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Color Pad</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <button type="button" class="pill" id="t-brush" aria-pressed="true">Brush</button>
+  <button type="button" class="pill" id="t-fill" aria-pressed="false">Fill</button>
+  <button type="button" class="pill" id="t-erase" aria-pressed="false">Eraser</button>
+  <button type="button" class="pill alt" id="undo">Undo</button>
+  <button type="button" class="pill alt" id="clear">Clear</button>
+  <button type="button" class="pill alt" id="menu">Pictures</button>
+</header>
+<main class="stage" id="stage">
+  <div class="stack" id="stack">
+    <canvas id="paint" width="640" height="640"></canvas>
+    <canvas id="lines" width="640" height="640"></canvas>
+    <canvas id="cur" width="640" height="640" tabindex="0" role="application" aria-label="Drawing area. Arrow keys move the pointer. Space puts the pen down or lifts it. With the Fill tool, Space fills the spot. Press U to undo."></canvas>
+  </div>
+  <div class="side">
+    <div class="palette" id="palette" role="group" aria-label="Colors"></div>
+    <div class="sizes" id="sizes" role="group" aria-label="Brush size">
+      <button type="button" class="pill" data-s="6" aria-pressed="false">S</button>
+      <button type="button" class="pill" data-s="14" aria-pressed="true">M</button>
+      <button type="button" class="pill" data-s="28" aria-pressed="false">L</button>
+    </div>
+  </div>
+  <p class="help" id="help" role="status"></p>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2>Color Pad</h2>
+      <p>Pick a picture to color, or start with a blank page. God made a colorful world!</p>
+      <div class="choices" id="pics" role="group" aria-label="Pictures"></div>
+    </div>
+  </div>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>

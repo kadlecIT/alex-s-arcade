@@ -1,0 +1,1 @@
+:root { --bg: #e7f6d8; --ink: #1d3a12; --accent: #2d6a4f; } body::before { content: ""; display: block; height: 10px; background: linear-gradient(90deg, #bf0a30 0 33%, #fff 33% 66%, #002868 66%); }

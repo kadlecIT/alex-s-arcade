@@ -1,0 +1,27 @@
+<!-- Bible Coloring Pad thumbnail. Copyright (c) 2026 Kadlec IT Services. MIT License. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="480" height="360" role="img" aria-label="A colored picture of Noah's ark"><title>Bible Coloring Pad</title>
+<g stroke="#14213D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 0H800V600H0Z" fill="#bfe8ff"/>
+<path d="M638 100A52 52 0 1 1 742 100A52 52 0 1 1 638 100Z" fill="#fdd835"/>
+<path d="M487.4 138.8A30.800000000000004 30.800000000000004 0 1 1 549 138.8A30.800000000000004 30.800000000000004 0 1 1 487.4 138.8ZM518.2 121.2A41.800000000000004 41.800000000000004 0 1 1 601.8 121.2A41.800000000000004 41.800000000000004 0 1 1 518.2 121.2ZM573.2 136.6A33 33 0 1 1 639.2 136.6A33 33 0 1 1 573.2 136.6ZM518.2 138.8H606.2V171.8H518.2Z" fill="#ffffff"/>
+<path d="M10 440A205 205 0 0 1 420 440L390 440A175 175 0 0 0 40 440Z" fill="#e53935"/>
+<path d="M40 440A175 175 0 0 1 390 440L360 440A145 145 0 0 0 70 440Z" fill="#fb8c00"/>
+<path d="M70 440A145 145 0 0 1 360 440L330 440A115 115 0 0 0 100 440Z" fill="#9ccc65"/>
+<path d="M150 370L670 370L610 490L400 520L210 490Z" fill="#8d6e63"/>
+<path d="M190 420H630" fill="none" stroke-width="3"/>
+<path d="M230 465H590" fill="none" stroke-width="3"/>
+<path d="M290 275H520V375H290Z" fill="#e6c79c"/>
+<path d="M265 280L405 195L545 280Z" fill="#e53935"/>
+<path d="M385 310H435V375H385Z" fill="#8d6e63"/>
+<path d="M310 322A20 20 0 1 1 350 322A20 20 0 1 1 310 322Z" fill="#4fc3f7"/>
+<path d="M460 322A20 20 0 1 1 500 322A20 20 0 1 1 460 322Z" fill="#4fc3f7"/>
+<path d="M0 480Q40 466 80 480Q120 494 160 480Q200 466 240 480Q280 494 320 480Q360 466 400 480Q440 494 480 480Q520 466 560 480Q600 494 640 480Q680 466 720 480Q760 494 800 480V600H0Z" fill="#1e5fd8"/>
+</g>
+<rect x="190" y="520" width="420" height="64" rx="32" fill="#14213D"/>
+<circle cx="240" cy="552" r="20" fill="#e53935" stroke="#fff" stroke-width="4"/>
+<circle cx="304" cy="552" r="20" fill="#fb8c00" stroke="#fff" stroke-width="4"/>
+<circle cx="368" cy="552" r="20" fill="#fdd835" stroke="#fff" stroke-width="4"/>
+<circle cx="432" cy="552" r="20" fill="#9ccc65" stroke="#fff" stroke-width="4"/>
+<circle cx="496" cy="552" r="20" fill="#4fc3f7" stroke="#fff" stroke-width="4"/>
+<circle cx="560" cy="552" r="20" fill="#8e24aa" stroke="#fff" stroke-width="4"/>
+</svg>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Bible Words</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat">Word <b id="wordno">1</b>/<span id="wordtotal">5</span></div>
+  <div class="stat">Score <b id="score">0</b></div>
+  <button type="button" id="hint" class="pill alt">Hint</button>
+  <button type="button" id="menu" class="pill alt">New game</button>
+</header>
+<main class="stage" id="stage">
+  <section class="play" aria-label="Word game">
+    <div class="rainbow" id="rainbow" role="img" aria-label="Rainbow bands left"></div>
+    <p class="clue" id="clue" aria-live="polite"></p>
+    <div class="word" id="word" aria-live="polite"></div>
+    <p class="status" id="status" role="status"></p>
+    <div class="keys" id="keys" role="group" aria-label="Letters"></div>
+  </section>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2 id="mtitle">Bible Words</h2>
+      <p id="mtext">Guess the secret word one letter at a time. Each wrong letter fades a rainbow band. Keep at least one band!</p>
+      <div class="choices" id="cats" role="group" aria-label="Choose a word set"></div>
+    </div>
+  </div>
+</main>
+<script src="js/words.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* Shell-specific styles. Built on the variables in arcade.css (Betsy's theme). Min text size 18px. */
+.stripe { height: 10px; background: repeating-linear-gradient(90deg, #D7263D 0 28px, #fff 28px 56px); }
+.site-header .wrap { padding-block: var(--sp-2); }
+
+.site-nav a { font-size: 1.125rem; }
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.skin-toggle { display: inline-flex; background: var(--c-surface); border: 2px solid var(--c-sky-dark); border-radius: var(--r-pill); padding: 3px; gap: 3px; }
+.skin-toggle button { font: 700 1.125rem var(--font-body); border: 0; background: transparent; color: var(--c-text); padding: 0 var(--sp-4); border-radius: var(--r-pill); cursor: pointer; min-height: 48px; min-width: 48px; }
+.skin-toggle button:hover { background: var(--c-surface-dark); }
+.skin-toggle button[aria-pressed="true"] { background: var(--c-yellow); color: var(--c-ink); }
+.ticket-counter { text-decoration: none; }
+.ticket-counter__label { font-size: 1.125rem; }
+.ticket-counter__body { min-height: 48px; padding-block: 2px; }
+
+/* text sizes: nothing under 18px */
+.chip, button.chip, a.chip { font-size: 1.125rem; }
+.tile__blurb { font-size: 1.125rem; }
+.btn-sm { font-size: 1.125rem; }
+.site-footer { font-size: 1.125rem; }
+.ticket-coming-soon small { font-size: 1.125rem; }
+.star-badge span { font-size: 1.125rem; }
+
+.hero p.sub { max-width: 34ch; }
+.ribbon-row { text-align: center; margin: var(--sp-6) 0 var(--sp-2); }
+.hero { padding-bottom: max(210px, 58vw); }
+
+/* filters */
+.filters { background: var(--c-surface); border: var(--outline) solid var(--c-surface-dark); border-radius: var(--r-tile); padding: var(--sp-4); display: grid; gap: var(--sp-4); margin-bottom: var(--sp-5); }
+.frow { display: flex; flex-wrap: wrap; gap: var(--sp-4); }
+.field { display: grid; gap: var(--sp-1); flex: 1 1 220px; }
+.field label { font-weight: 800; color: var(--c-text-muted); }
+.field input, .field select { font: 600 1.125rem var(--font-body); min-height: var(--btn-h); border-radius: var(--r-md); border: var(--outline) solid var(--c-sky); background: var(--c-light); color: var(--c-ink); padding: 6px 14px; width: 100%; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.chip-bible { background: var(--c-blue-dark); border-color: var(--c-yellow); }
+.count { color: var(--c-text-muted); font-weight: 700; }
+.empty { text-align: center; padding: var(--sp-6) var(--sp-2); color: var(--c-text-muted); }
+.chip-story { background: var(--c-yellow); color: var(--c-ink); }
+
+/* content pages */
+.page { padding-top: var(--sp-6); }
+.panel { background: var(--c-surface); border: var(--outline) solid var(--c-surface-dark); border-radius: var(--r-tile); padding: var(--sp-5); margin: var(--sp-4) 0; }
+.panel.on-light { background: var(--c-light); border-color: var(--c-ink); }
+.panel h2 { font-size: 1.6rem; }
+.panel ul { padding-left: 1.2em; margin: 0; }
+.panel li { margin: .4em 0; }
+.big-url { font-family: ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; background: var(--c-ink); color: var(--c-yellow); border-radius: var(--r-md); padding: var(--sp-3); font-size: 1.125rem; }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--sp-4); margin-top: var(--sp-4); }
+.credit { border-top: 3px dashed var(--c-surface-dark); padding: var(--sp-4) 0; }
+.credit:first-child { border-top: 0; padding-top: 0; }
+.credit h3 { margin-bottom: var(--sp-2); }
+.credit dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0; }
+.credit dt { color: var(--c-text-muted); font-weight: 800; }
+.credit dd { margin: 0; overflow-wrap: anywhere; }
+.verse { border-left: 6px solid var(--c-yellow); padding: 2px 0 2px 14px; margin: var(--sp-3) 0 0; font-style: italic; }
+.verse cite { display: block; font-style: normal; font-weight: 800; color: var(--c-yellow); }
+.mascot { display: block; margin: var(--sp-4) auto; max-width: 220px; }
+
+/* play page */
+.playbar { display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center; padding: var(--sp-4) 0; }
+.playbar h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0; flex: 1 1 220px; }
+.stage { background: #000; border: var(--outline) solid var(--c-yellow); border-radius: var(--r-tile); overflow: hidden; width: 100%; height: var(--stage-h, min(78vh, 760px)); min-height: 300px; box-shadow: var(--shadow-yellow); position: relative; }
+.stage iframe { width: 100%; height: 100%; border: 0; display: block; background: #fff; }
+.stage:fullscreen { border: 0; border-radius: 0; height: 100vh; height: 100dvh; box-shadow: none; }
+.storycard { background: var(--c-light); color: var(--c-ink); border-radius: var(--r-tile); padding: var(--sp-4) var(--sp-5); margin: var(--sp-5) 0; border: var(--outline) solid var(--c-ink); border-left: 12px solid #D7263D; }
+.storycard h2 { color: var(--c-blue-dark); margin-bottom: var(--sp-2); font-size: 1.6rem; }
+.storycard p { margin: 0 0 var(--sp-2); }
+.storycard .verse cite { color: var(--c-blue-dark); }
+.licline { color: var(--c-text-muted); }
+
+/* tickets toast / prizes page helpers are in tickets.css (Jefferson) */
+@media (max-width: 600px) {
+  .btn, .btn-secondary { padding: 0 var(--sp-5); }
+  .site-header .brand img { height: 40px; width: auto; }
+}
+
+/* Story Corner (play page) and verse chip */
+.storycard h3 { color: var(--c-ink); font-size: 1.375rem; margin-bottom: var(--sp-2); }
+.storycard .passage { font-weight: 700; color: var(--c-ink-muted); }
+.chip-verse { background: var(--c-light); color: var(--c-ink); border-color: var(--c-blue-dark); }
+
+[hidden] { display: none !important; } /* keeps the tickets-off cards hidden (security F4) */
+
+
+/* ---- Shell polish (Paul, Oct 27 evening) ---- */
+.vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+main:focus { outline: none; }
+.site-header .brand img { width: auto; }
+/* Header: sticky only where there is room. On phones and short landscape screens it scrolls away to leave room for the game. */
+@media (max-width: 720px), (max-height: 520px) {
+  .site-header { position: static; }
+}
+@media (max-width: 600px) {
+  .site-header .wrap { gap: var(--sp-2) var(--sp-3); }
+  .site-header .brand { flex: 1 1 100%; }
+  .site-nav { gap: 0; }
+  .site-nav a { padding: 0 var(--sp-3); }
+}
+
+/* Tiles: 16:9 art (Betsy's thumbs are 640x360); size is reserved so nothing jumps while images load */
+.tile__thumb { aspect-ratio: 16 / 9; position: relative; }
+.new-ribbon { position: absolute; top: 10px; left: -4px; z-index: 2; background: var(--c-coral); color: var(--c-ink); font: 700 1.125rem/1 var(--font-head); padding: 6px 14px 6px 12px; border: 3px solid var(--c-ink); border-left-width: 0; border-radius: 0 var(--r-pill) var(--r-pill) 0; box-shadow: 0 3px 0 var(--c-coral-dark); pointer-events: none; }
+.featured { margin-bottom: var(--sp-5); }
+.featured .section-title { margin-top: var(--sp-5); }
+.grid.grid-featured { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.grid.grid-featured .tile__title { font-size: 1.75rem; }
+.tile__hint { margin: 0; color: var(--c-ink-muted); font-size: 1.125rem; }
+.filters .field input:focus-visible, .filters .field select:focus-visible { outline: var(--focus); outline-offset: 3px; }
+.sr-status { color: var(--c-text-muted); }
+.btn-clear { margin-top: var(--sp-3); }
+
+/* Play page */
+.play-page .playbar { padding: var(--sp-3) 0; gap: var(--sp-2) var(--sp-3); }
+.play-page .playbar h1 { flex: 1 1 160px; }
+.play-hint { margin: var(--sp-3) 0 0; color: var(--c-text-muted); font-weight: 700; }
+.stage:focus-within { outline: var(--focus); outline-offset: 3px; }
+.stage.is-pseudo-fs { position: fixed; inset: 0; z-index: 300; width: 100%; height: 100vh; height: 100dvh; border: 0; border-radius: 0; box-shadow: none; }
+.fs-exit { position: absolute; top: 8px; right: 8px; z-index: 5; opacity: .92; }
+html.is-playing { overflow: hidden; scrollbar-gutter: stable; }
+html.pseudo-fs { overflow: hidden; }
+.noscript-note { margin: var(--sp-4) 0; }
+@media (max-height: 520px) and (orientation: landscape) {
+  .play-page .playbar { padding: var(--sp-2) 0; }
+  .play-page .playbar h1 { font-size: 1.5rem; }
+}
+
+/* Alex's Arcade: player name and grade (stored only in this browser) */
+.player-btn { font: 700 1.0625rem var(--font-body); min-height: var(--tap); padding: 0 var(--sp-4); border-radius: var(--r-pill); border: 2px solid var(--c-yellow); background: transparent; color: #fff; cursor: pointer; max-width: 14em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.player-btn:hover { background: rgba(255,255,255,.1); }
+.player-btn:focus-visible { outline: 4px solid var(--c-yellow); outline-offset: 2px; }
+.player-dlg { border: var(--outline) solid var(--c-yellow); border-radius: var(--r-tile); background: var(--c-surface); color: var(--c-text); padding: var(--sp-5); width: min(92vw, 30rem); }
+.player-dlg::backdrop { background: rgba(10, 16, 40, .7); }
+.player-form h2 { margin: 0 0 var(--sp-3); font-size: 1.6rem; }
+.player-form label { display: block; font-weight: 700; margin: var(--sp-3) 0 var(--sp-1); }
+.player-form input, .player-form select { width: 100%; min-height: var(--tap); font: 600 1.125rem var(--font-body); padding: 0 .6em; border-radius: 12px; border: 2px solid var(--c-sky-dark); box-sizing: border-box; }
+.player-note { font-size: 1rem; margin: var(--sp-4) 0 0; font-weight: 700; }
+.player-err { color: #b91c1c; font-weight: 700; margin: var(--sp-2) 0 0; background: #fff; border-radius: 8px; padding: 4px 8px; }
+.grade-line { margin: var(--sp-2) 0; font-weight: 700; }
+.grade-line button { font: 700 1rem var(--font-body); min-height: 40px; margin-left: .5em; padding: 0 var(--sp-4); border-radius: var(--r-pill); border: 2px solid var(--c-yellow); background: transparent; color: inherit; cursor: pointer; }

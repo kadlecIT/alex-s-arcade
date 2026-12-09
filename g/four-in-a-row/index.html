@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Two-player Four in a Row</title>
+  <meta name="description" content="Play two-player Four in a Row online. To win, be the first to form a horizontal, vertical, or diagonal line with four of your discs.">
+
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+</head>
+<body>
+  <div class="keyboard-friendly">
+    <img class="keyboard-friendly-img" src="img/arrow-keys.svg" alt="Tip: you can use the arrow keys and Enter">
+  </div>
+  <section class="wrapper">
+    <div class="center">
+      <h1 class="title">Four in a Row</h1>
+      <div id="top-text" class="top-text">
+        <h2 class="primary">
+          <span id="prefix">Current player is: </span>
+          <span id="current-player" contenteditable="true">Player 1</span>
+        </h2>
+        <h3 class="secondary">
+          <span>Next up is: </span>
+          <span id="other-player" contenteditable="true">Player 2</span>
+        </h3>
+      <p id="msg" class="msg" role="status" aria-live="polite"></p>
+      <div id="play-again" class="play-again">
+        <a href="#" class="play-again-btn" id="play-again-btn">Play Again</a>
+      </div>
+    </div>
+    <table id="board" class="board">
+      <tbody>
+        <tr>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+        </tr>
+        <tr>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+        </tr>
+        <tr>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+        </tr>
+        <tr>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+        </tr>
+        <tr>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+        </tr>
+        <tr>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+          <td><button type="button"></button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <script src="kg.js" data-slug="four-in-a-row" data-default="bible"></script>
+  <script src="js/vars.js"></script>
+  <script src="js/functions.js"></script>
+  <script src="js/accessibility.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

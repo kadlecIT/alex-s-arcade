@@ -1,0 +1,16 @@
+html[data-skin="bible"] body{background:#14213d url("art/bg-tile.svg");background-size:128px 128px;color:#fff}
+html[data-skin="bible"] .title{color:#ffc93c;text-shadow:0 3px 0 #0b1324}
+html[data-skin="bible"] .primary{color:#fff}
+html[data-skin="bible"] .secondary{color:#c5d0e8}
+html[data-skin="bible"] .primary [contenteditable="true"]{border-bottom-color:#fff}
+html[data-skin="bible"] .secondary [contenteditable="true"]{border-bottom-color:#c5d0e8}
+html[data-skin="bible"] .msg{color:#ffc93c}
+html[data-skin="bible"] .keyboard-friendly{background:rgba(255,255,255,.85)}
+html[data-skin="bible"] .board{background:#1d3a8a;border-radius:18px;border:3px solid #0b1324;padding:4px}
+html[data-skin="bible"] .board button{background:#f4e9c8 url("art/item-5.svg") center/100% no-repeat;filter:none}
+html[data-skin="bible"] .board button.black{background:url("art/item-1.svg") center/100% no-repeat}
+html[data-skin="bible"] .board button.red{background:url("art/item-2.svg") center/100% no-repeat}
+html[data-skin="bible"] .board button:hover{filter:brightness(1.2)}
+html[data-skin="bible"] .primary [contenteditable="true"].black::after{background:url("art/item-1.svg") center/100% no-repeat}
+html[data-skin="bible"] .primary [contenteditable="true"].red::after{background:url("art/item-2.svg") center/100% no-repeat}
+html[data-skin="bible"] .play-again-btn{background:#ffc93c;color:#14213d;border-radius:999px;font-weight:700}

@@ -1,0 +1,11 @@
+Stone Toss
+Copyright (c) 2026 Kadlec IT Services
+License: MIT (file LICENSE next to this one).
+
+Source: original work written for Kadlec Arcade; not based on any other project. No commit hash (not a fork).
+Public address of this source: https://games.kadlec.tech/g/stone-toss/ (the files are the whole game, readable as served).
+Code: game.js (the game), lib/kl.js (tiny canvas loop), kg.js (skins and score hooks), all by Kadlec IT Services.
+Art: skins/bible/art/*.svg are original Kadlec Arcade art (Creative Director's david-slingshot kit, released under the same MIT license). The classic skin draws shapes in code.
+No outside code, fonts, images, sounds or libraries. No network requests.
+Verse: 1 Samuel 16:7 (part) (KJV, public domain).
+Files: game.css, game.js, game.json, index.html, kg.js, lib/kl.js, skins.json, skins/bible/art/bg-scene.svg, skins/bible/art/item-1.svg, skins/bible/art/item-2.svg, skins/bible/art/item-3.svg, skins/bible/art/item-4.svg, skins/bible/art/item-7.svg, skins/bible/art/player.svg, skins/bible/skin.css, skins/bible/skin.js, skins/classic/skin.css, skins/classic/skin.js, thumb-bible.svg, thumb.svg

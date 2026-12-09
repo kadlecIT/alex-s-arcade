@@ -1,0 +1,4 @@
+Memory Match - original game by Kadlec IT Services (2026), MIT license (see LICENSE).
+The complete source is the files in this folder (plain HTML/CSS/JS, no build step).
+Skins: skins/bible (Noah's Ark, animal art from the Kadlec Arcade design pack, original SVG, same MIT license) and skins/classic (text-character shapes).
+Verse: Genesis 9:13, King James Version (public domain).

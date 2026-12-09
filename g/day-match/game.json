@@ -1,0 +1,40 @@
+{
+  "slug": "day-match",
+  "title": "Day Match",
+  "blurb": "Swap neighbors to line up three or more matching pieces and pop them for points.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "arcade"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/day-match/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Day Match by Kadlec IT Services, MIT license. Creation skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "creation",
+  "theme": "Creation",
+  "story": "In the beginning, God made everything in six days: light, sky, seas and land, plants, sun and moon, birds and fish, animals and people. God saw that all of it was very good.",
+  "verse_ref": "Genesis 1:31",
+  "verse_text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+  "verse_version": "KJV",
+  "passage": "Genesis 1-2",
+  "controls_hint": "Click a piece, then click a neighbor to swap them. Arrow keys and Space work too.",
+  "controls_hint_touch": "Tap a piece, then tap a neighbor to swap them.",
+  "landscape_tip": true
+}

@@ -1,0 +1,11 @@
+Bible Coloring Pad
+Copyright (c) 2026 Kadlec IT Services
+License: MIT (file LICENSE next to this one).
+
+Source: original work written for Kadlec Arcade; not based on any other project. No commit hash (not a fork).
+Public location of this source: https://games.kadlec.tech/g/bible-coloring/ (the files are the whole game, readable as served).
+Code: game.js (the game) and pictures.js (the line art, written as shape data), by Kadlec IT Services.
+Art: all pictures are drawn in code from path data in pictures.js. No image, font or sound files.
+No outside code, fonts, images, sounds or libraries. No network requests, no cookies, no storage.
+Verses: Psalm 119:105 (KJV, public domain). Picture captions show references only: Genesis 6:14, Psalm 23:1, Genesis 8:11, Nehemiah 4:6, Jonah 1:17.
+Files: LICENSE, SOURCE.txt, game.css, game.js, game.json, index.html, pictures.js, thumb.svg

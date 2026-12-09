@@ -1,0 +1,26 @@
+{
+  "slug": "snack-snake",
+  "title": "Snack Snake",
+  "blurb": "Gobble snacks, grow long, and do not tie yourself in a knot!",
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "tickets": true,
+  "attribution": "Snack Snake by Kadlec IT Services, GPL-3.0-or-later.",
+  "thumb": "thumb.svg",
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/snack-snake/SOURCE.txt",
+  "ages": "8+",
+  "min_ages": 8,
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "controls_hint": "Arrow keys or W A S D steer the snake.",
+  "controls_hint_touch": "Swipe, or use the arrow buttons, to steer the snake."
+}

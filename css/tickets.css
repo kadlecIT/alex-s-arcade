@@ -1,0 +1,9 @@
+/* Ticket toast and prize counter bits. Loaded by tickets.js only when tickets are on. */
+.kt-toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 140%); max-width: min(92vw, 520px); padding: 14px 20px; border-radius: 16px; background: #14213d; color: #fff; font-size: 1.1rem; font-weight: 700; text-align: center; box-shadow: 0 6px 24px rgba(0,0,0,.35); border: 3px solid #fff; transition: transform .35s ease; z-index: 50; pointer-events: none; }
+.kt-toast.show { transform: translate(-50%, 0); }
+.kt-toast.good { background: #1b5e20; border-color: #ffd54f; }
+.kt-hint { margin: 8px 0; font-weight: 700; }
+.kt-big { font-size: 1.6rem; font-weight: 800; }
+.kt-list { padding-left: 1.2em; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { .kt-toast { transition: none; } }
+.kt-ico { vertical-align: middle; } .kt-stack { float: right; margin: 0 0 8px 12px; max-width: 30%; height: auto; }

@@ -1,0 +1,33 @@
+{
+  "slug": "sudoku",
+  "title": "Sudoku",
+  "blurb": "Fill the grid so every row, column and box has each number once. Easy 4x4 up to a 9x9 challenge.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "math"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/sudoku/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Sudoku by Kadlec IT Services, GPL-3.0-or-later. Original game and art; source shipped in the game folder.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "Order and Peace",
+  "story": "A good puzzle puts everything in its place, one number at a time. Take your time, look for the squares that only one number can fit, and enjoy the quiet.",
+  "verse_ref": "1 Corinthians 14:40",
+  "verse_text": "Let all things be done decently and in order.",
+  "verse_version": "KJV",
+  "passage": "1 Corinthians 14:26-40",
+  "controls_hint": "Click a square, then a number. Arrow keys and number keys work too.",
+  "controls_hint_touch": "Tap a square, then tap a number."
+}

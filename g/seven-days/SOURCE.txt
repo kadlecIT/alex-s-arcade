@@ -1,0 +1,9 @@
+Seven Days (classic skin: 2048)
+Original: https://github.com/gabrielecirulli/2048 (commit 478b6ec, branch master)
+Copyright (c) 2014 Gabriele Cirulli. License: MIT (see LICENSE).
+Changes by Kadlec IT Services (2026). The complete source is the files in this folder.
+- index.html: removed outside links, favicon, Apple startup images and touch icons; added role=button and href to the buttons; added thumb.
+- style/main.css: removed the Clear Sans @import (font was not clearly redistributable); system font stack used.
+- js/game_manager.js: once per round (game over or reaching the 2048 tile) posts {type:'kg-gameover', slug:'2048', score} to the parent page.
+- Not copied: Clear Sans fonts, scss, Rakefile, apple-touch images, favicon, polyfill-free README.
+- Skins (added for "Seven Days"): kg.js, skins.json, skins/bible (Creation art by Kadlec IT Services) and skins/classic (plain 2048); js/application.js sets the skin text; js/html_actuator.js reads the win/lose message from the skin; js/game_manager.js reports the end of a round through KG.gameover.

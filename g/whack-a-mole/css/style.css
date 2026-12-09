@@ -1,0 +1,22 @@
+/* Whack-A-Mole layout. Original game (c) 2010 Christopher Scott Hernandez, MIT. Layout rewritten by Kadlec IT Services. */
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:"Trebuchet MS","Segoe UI",system-ui,Arial,sans-serif;background:#2d4a16;color:#fff;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.wrap{max-width:640px;margin:0 auto;padding:8px}
+.hud{display:flex;gap:8px;justify-content:space-between;margin-bottom:8px}
+.stat{flex:1;background:#1f3510;border:3px solid #0f1c08;border-radius:12px;padding:6px 8px;text-align:center;font-size:15px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.stat b{display:block;font-size:22px}
+.stage{position:relative;width:100%;aspect-ratio:5/3;background:#78b73b;border:3px solid #3b5a1d;border-radius:14px;overflow:hidden;background-size:cover;background-position:center bottom}
+.help{font-size:15px;text-align:center;margin:10px 4px 0}
+.wam-pesky-mole,.wam-pesky-mole-dead{position:absolute;display:block;width:25%;aspect-ratio:125/88;background-repeat:no-repeat;background-size:100% 100%;cursor:pointer;z-index:10;touch-action:manipulation}
+.wam-pesky-mole{animation:pop .18s ease-out}
+.wam-scoreboard{display:none}
+.overlay{position:absolute;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:12px;text-align:center;background:rgba(15,28,8,.4)}
+.overlay[hidden]{display:none}
+.overlay h2{margin:0;font-size:clamp(24px,7vw,40px);text-shadow:0 3px 0 #0f1c08}
+.overlay p{margin:0;font-size:clamp(15px,4vw,19px);max-width:30em}
+.pill{font:inherit;font-weight:800;font-size:22px;min-height:52px;min-width:150px;padding:0 28px;border-radius:999px;border:3px solid #0f1c08;background:#ffc93c;color:#14213d;box-shadow:0 5px 0 #c78f00;cursor:pointer}
+.pill:active{transform:translateY(3px);box-shadow:0 2px 0 #c78f00}
+.pill:focus-visible{outline:4px solid #fff;outline-offset:3px}
+@keyframes pop{from{transform:scale(.4) translateY(30%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.wam-pesky-mole{animation:none}}

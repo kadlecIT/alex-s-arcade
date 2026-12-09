@@ -1,0 +1,33 @@
+{
+  "slug": "slide-puzzle",
+  "title": "Slide Puzzle",
+  "blurb": "Slide the tiles to put the picture back together. Three pictures, or numbers. 3x3 or 4x4.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "GPL-3.0-or-later",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/slide-puzzle/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Slide Puzzle by Kadlec IT Services, GPL-3.0-or-later. Original game and art; source shipped in the game folder.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "God's Promise",
+  "story": "After the great flood, God put a rainbow in the cloud as a promise. Slide the pieces together and watch the Ark and Rainbow picture appear.",
+  "verse_ref": "Genesis 9:13",
+  "verse_text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+  "verse_version": "KJV",
+  "story_card": "noah-ark",
+  "passage": "Genesis 9:8-17",
+  "controls_hint": "Click a tile next to the gap, or use the arrow keys.",
+  "controls_hint_touch": "Tap a tile next to the gap to slide it."
+}

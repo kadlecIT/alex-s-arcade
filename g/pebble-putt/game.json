@@ -1,0 +1,40 @@
+{
+  "slug": "pebble-putt",
+  "title": "Pebble Putt",
+  "blurb": "Roll the stone into the well in six tricky mini golf holes. Bounce off walls and stay dry!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "sports",
+    "arcade"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/pebble-putt/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Pebble Putt by Kadlec IT Services, MIT license. David's Slingshot skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "david-slingshot",
+  "theme": "David's Slingshot",
+  "story": "David was a young shepherd boy who trusted God. When a giant named Goliath scared the whole army, David stepped forward with only a sling and five smooth stones. David was brave because he believed God was with him.",
+  "verse_ref": "1 Samuel 16:7 (part)",
+  "verse_text": "…for man looketh on the outward appearance, but the LORD looketh on the heart.",
+  "verse_version": "KJV",
+  "passage": "1 Samuel 16-17",
+  "controls_hint": "Drag back from the ball and let go to roll the ball. Or use the arrow keys to aim and hold Space to power up.",
+  "controls_hint_touch": "Drag back from the ball and let go to roll it.",
+  "landscape_tip": true
+}

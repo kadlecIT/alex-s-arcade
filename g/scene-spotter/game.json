@@ -1,0 +1,32 @@
+{
+  "slug": "scene-spotter",
+  "title": "Scene Spotter",
+  "blurb": "Find the differences between two Bible pictures. Tap each spot, use the hint if you like, and take your time.",
+  "ages": "6+",
+  "min_ages": 6,
+  "categories": [
+    "puzzle"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/scene-spotter/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Scene Spotter by Kadlec IT Services, MIT license. Original code and pictures, drawn in code.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "theme": "The Dove and the Olive Leaf",
+  "story": "After the big flood, Noah sent out a dove to see if the water had gone down. In the evening the dove came back with a fresh olive leaf. Noah knew the ground was drying, and that it would soon be safe to leave the ark.",
+  "verse_ref": "Genesis 8:11",
+  "verse_version": "KJV",
+  "verse_text": "And the dove came in to him in the evening; and, lo, in her mouth was an olive leaf pluckt off: so Noah knew that the waters were abated from off the earth.",
+  "passage": "Genesis 8",
+  "controls_hint": "Click the differences between the two pictures. Arrow keys and Enter work too.",
+  "controls_hint_touch": "Tap the differences between the two pictures."
+}

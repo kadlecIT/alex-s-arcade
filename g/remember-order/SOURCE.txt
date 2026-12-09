@@ -1,0 +1,11 @@
+Remember the Order
+Copyright (c) 2026 Kadlec IT Services
+License: MIT (file LICENSE next to this one).
+
+Source: original work written for Kadlec Arcade; not based on any other project. No commit hash (not a fork).
+Public location of this source: https://games.kadlec.tech/g/remember-order/ (the files are the whole game, readable as served).
+Code: game.js (the game), logic.js (the rules) and icons.js (the pictures, written as shape data), by Kadlec IT Services.
+Art: all icons are drawn in code as SVG shapes in icons.js. No image, font or sound files. Optional soft tones are made live with WebAudio and are off by default.
+No outside code, fonts, images, sounds or libraries. No network requests, no cookies, no storage.
+Verses: Genesis 7:9 (KJV, public domain). The page shows references only: Genesis 1 and Genesis 7:9.
+Files: LICENSE, SOURCE.txt, game.css, game.js, game.json, icons.js, index.html, logic.js, thumb.svg

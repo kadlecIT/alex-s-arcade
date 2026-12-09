@@ -1,0 +1,40 @@
+{
+  "slug": "number-bubbles",
+  "title": "Number Bubbles",
+  "blurb": "Pop the floating bubbles in order, 1, 2, 3 and on. Be quick before the clock runs out!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "puzzle"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/number-bubbles/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Number Bubbles by Kadlec IT Services, MIT license. Jonah and the Big Fish skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "jonah",
+  "theme": "Jonah and the Big Fish",
+  "story": "God asked Jonah to take a message to the big city of Nineveh, but Jonah sailed the other way. A huge storm came, and a great fish swallowed him. Jonah prayed inside the fish, and after three days it carried him safely back to dry land.",
+  "verse_ref": "Jonah 1:17",
+  "verse_text": "Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.",
+  "verse_version": "KJV",
+  "passage": "Jonah 1-3",
+  "controls_hint": "Click the bubbles in order: 1, then 2, then 3, and so on.",
+  "controls_hint_touch": "Tap the bubbles in order: 1, then 2, then 3, and so on.",
+  "landscape_tip": true
+}

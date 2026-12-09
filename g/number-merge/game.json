@@ -1,0 +1,40 @@
+{
+  "slug": "number-merge",
+  "title": "Number Merge",
+  "blurb": "Slide the tiles so that matching numbers join. How big a number can you make?",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "strategy"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/number-merge/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Number Merge by Kadlec IT Services, MIT license. Loaves and Fishes skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "loaves-fishes",
+  "theme": "Loaves and Fishes",
+  "story": "A huge crowd had listened all day and everyone was hungry. A boy shared his small lunch of five loaves and two fish. Jesus thanked God for the food, and there was enough for everyone, with twelve baskets left over.",
+  "verse_ref": "John 6:9",
+  "verse_text": "There is a lad here, which hath five barley loaves, and two small fishes: but what are they among so many?",
+  "verse_version": "KJV",
+  "passage": "John 6:1-13",
+  "controls_hint": "Arrow keys or W A S D slide the tiles.",
+  "controls_hint_touch": "Swipe, or use the arrow buttons, to slide the tiles.",
+  "landscape_tip": true
+}

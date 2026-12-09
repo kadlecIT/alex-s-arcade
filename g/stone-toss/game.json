@@ -1,0 +1,40 @@
+{
+  "slug": "stone-toss",
+  "title": "Stone Toss",
+  "blurb": "Toss smooth stones at friendly cartoon targets. Aim for the star, and skip the sheep!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "sports"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/stone-toss/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Stone Toss by Kadlec IT Services, MIT license. David's Slingshot skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "david-slingshot",
+  "theme": "David's Slingshot",
+  "story": "David was a young shepherd boy who trusted God. When a giant named Goliath scared the whole army, David stepped forward with only a sling and five smooth stones. David was brave because he believed God was with him.",
+  "verse_ref": "1 Samuel 16:7 (part)",
+  "verse_text": "…for man looketh on the outward appearance, but the LORD looketh on the heart.",
+  "verse_version": "KJV",
+  "passage": "1 Samuel 16-17",
+  "controls_hint": "Click a target to toss a stone. Arrow keys aim and Space tosses.",
+  "controls_hint_touch": "Tap a target to toss a stone.",
+  "landscape_tip": true
+}

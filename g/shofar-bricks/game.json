@@ -1,0 +1,39 @@
+{
+  "slug": "shofar-bricks",
+  "title": "Shofar Bricks",
+  "blurb": "Bounce the ram's horn to make the city walls tumble down!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/shofar-bricks/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Shofar Bricks by Kadlec IT Services, MIT license. Walls of Jericho skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "jericho",
+  "theme": "Walls of Jericho",
+  "story": "God told Joshua and the people of Israel to march around the walled city of Jericho once a day for six days. On the seventh day they marched seven times, the priests blew their trumpets, everyone shouted, and the great walls fell down.",
+  "verse_ref": "Joshua 6:20 (part)",
+  "verse_text": "…the wall fell down flat, so that the people went up into the city…",
+  "verse_version": "KJV",
+  "passage": "Joshua 6",
+  "controls_hint": "Arrow keys or A and D move the beam. You can also drag with the mouse.",
+  "controls_hint_touch": "Drag your finger left and right to slide the beam.",
+  "landscape_tip": true
+}

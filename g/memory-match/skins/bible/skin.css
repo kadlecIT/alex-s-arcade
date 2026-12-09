@@ -1,0 +1,5 @@
+:root { --bg: #e8f4ff; --ink: #14213d; --card: #1d4ed8; --face: #fffdf2; --accent: #bf0a30; --done: #fff8dc; --bg-image: url("skins/bible/art/bg-scene.svg"); --bg-size: 100% auto; --back-image: url("skins/bible/art/card-back.svg"); }
+h1 { color: #002868; }
+.card { border-color: #002868; }
+.done { border-color: #bf0a30; }
+body::before { content: ""; display: block; height: 10px; background: linear-gradient(90deg, #bf0a30 0 33%, #fff 33% 66%, #002868 66%); }

@@ -1,0 +1,4 @@
+Swim and Dodge - original game by Kadlec IT Services (2026), MIT license (see LICENSE).
+Source: the files in this folder are the source (plain HTML/CSS/JS, no build step).
+Skins: skins/bible (Jonah and the Big Fish) and skins/classic. Bible skin art: original SVG artwork made for Kadlec Arcade (Betsy Ross design pack, "jonah"), released under the same MIT license.
+Verse: Jonah 1:17, King James Version (public domain).

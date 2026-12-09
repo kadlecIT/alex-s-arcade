@@ -1,0 +1,17 @@
+html[data-skin="bible"] body{background:#123b5c}
+html[data-skin="bible"] .stat{background:#0c2940;border-color:#071827}
+html[data-skin="bible"] .stage{background-color:#8cc5f5;background-image:url("art/bg-scene.svg");border-color:#14213d;cursor:url("art/player.svg") 30 4,pointer}
+html[data-skin="bible"] .holes{position:absolute;inset:5% 17%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:2%;z-index:1}
+html[data-skin="bible"] .hole{background:url("art/hole.svg") center/contain no-repeat}
+html[data-skin="bible"] .wam-pesky-mole,html[data-skin="bible"] .wam-pesky-mole-dead{width:auto;aspect-ratio:auto;background-size:contain;background-position:center;animation:none;cursor:url("art/player.svg") 30 4,pointer}
+html[data-skin="bible"] .wam-pesky-mole{animation:peek .2s ease-out}
+html[data-skin="bible"] .a1{background-image:url("art/item-1.svg")}
+html[data-skin="bible"] .a2{background-image:url("art/item-2.svg")}
+html[data-skin="bible"] .a3{background-image:url("art/item-3.svg")}
+html[data-skin="bible"] .a4{background-image:url("art/item-4.svg")}
+html[data-skin="bible"] .a5{background-image:url("art/item-5.svg")}
+html[data-skin="bible"] .a6{background-image:url("art/item-6.svg")}
+html[data-skin="bible"] .wam-pesky-mole-dead{background-image:url("art/boop.svg")!important;pointer-events:none}
+html[data-skin="bible"] .pill{background:#ffc93c}
+@keyframes peek{from{transform:translateY(25%) scale(.8);opacity:.2}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){html[data-skin="bible"] .wam-pesky-mole{animation:none}}

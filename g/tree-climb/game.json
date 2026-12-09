@@ -1,0 +1,40 @@
+{
+  "slug": "tree-climb",
+  "title": "Tree Climb",
+  "blurb": "Bounce up the branches of the big sycamore tree, grab figs, and climb as high as you can.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/tree-climb/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Tree Climb by Kadlec IT Services, MIT license. Zacchaeus skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "zacchaeus",
+  "theme": "Zacchaeus",
+  "story": "Zacchaeus was a short man who wanted to see Jesus as he walked through Jericho. The crowd was too big, so Zacchaeus ran ahead and climbed up a sycamore tree. Jesus saw him, called his name, and Zacchaeus hurried down, happy to welcome him.",
+  "verse_ref": "Luke 19:4",
+  "verse_text": "And he ran before, and climbed up into a sycomore tree to see him: for he was to pass that way.",
+  "verse_version": "KJV",
+  "passage": "Luke 19:1-10",
+  "controls_hint": "Arrow keys, or move the mouse, to go left and right.",
+  "controls_hint_touch": "Drag your finger left and right.",
+  "landscape_tip": true
+}

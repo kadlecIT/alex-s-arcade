@@ -1,0 +1,39 @@
+{
+  "slug": "let-there-be-light",
+  "title": "Let There Be Light",
+  "blurb": "Tap a lamp and its neighbors flip. Make every lamp glow with as few taps as you can.",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/let-there-be-light/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Let There Be Light by Kadlec IT Services, MIT license. Creation skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "creation",
+  "theme": "Creation",
+  "story": "In the beginning, God made everything in six days: light, sky, seas and land, plants, sun and moon, birds and fish, animals and people. God saw that all of it was very good.",
+  "verse_ref": "Genesis 1:31",
+  "verse_text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+  "verse_version": "KJV",
+  "passage": "Genesis 1-2",
+  "controls_hint": "Click a lamp to flip it and its neighbors. Arrow keys and Space work too.",
+  "controls_hint_touch": "Tap a lamp to flip it and its neighbors.",
+  "landscape_tip": true
+}

@@ -1,0 +1,26 @@
+html[data-skin="bible"],html[data-skin="bible"] body{background:#123b5c url("art/bg-tile.svg");background-size:128px 128px;color:#fff}
+html[data-skin="bible"] h1.title{color:#ffc93c;text-shadow:0 3px 0 #14213d}
+html[data-skin="bible"] a{color:#ffc93c}
+html[data-skin="bible"] hr{border-bottom-color:#2d5b84}
+html[data-skin="bible"] .score-container,html[data-skin="bible"] .best-container{background:#0c2940;border:3px solid #14213d;border-radius:12px;color:#fff}
+html[data-skin="bible"] .restart-button{background:#ffc93c;color:#14213d;border:3px solid #14213d;border-radius:999px;box-shadow:0 4px 0 #c69c2e}
+html[data-skin="bible"] .game-container{background:#0c2940;border-radius:16px;border:3px solid #14213d}
+html[data-skin="bible"] .grid-cell{background:rgba(255,255,255,.1);border-radius:14px}
+html[data-skin="bible"] .tile .tile-inner{background-color:transparent;background-repeat:no-repeat;background-position:center;background-size:contain;box-shadow:none;border-radius:0;line-height:1;display:flex;align-items:flex-end;justify-content:center;box-sizing:border-box;padding-bottom:6px;font-size:30px;color:#14213d;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 6px #fff}
+html[data-skin="bible"] .tile.tile-2 .tile-inner{background-image:url("art/item-1.svg");}
+html[data-skin="bible"] .tile.tile-4 .tile-inner{background-image:url("art/item-2.svg");}
+html[data-skin="bible"] .tile.tile-8 .tile-inner{background-image:url("art/item-3.svg");}
+html[data-skin="bible"] .tile.tile-16 .tile-inner{background-image:url("art/item-4.svg");}
+html[data-skin="bible"] .tile.tile-32 .tile-inner{background-image:url("art/item-5.svg");}
+html[data-skin="bible"] .tile.tile-64 .tile-inner{background-image:url("art/item-6.svg");}
+html[data-skin="bible"] .tile.tile-128 .tile-inner{background-image:url("art/item-7.svg");font-size:26px;}
+html[data-skin="bible"] .tile.tile-256 .tile-inner{background-image:url("art/item-7.svg");filter:drop-shadow(0 0 6px #ffc93c);font-size:26px;}
+html[data-skin="bible"] .tile.tile-512 .tile-inner{background-image:url("art/item-7.svg");filter:drop-shadow(0 0 6px #ffc93c);font-size:26px;}
+html[data-skin="bible"] .tile.tile-1024 .tile-inner{background-image:url("art/item-7.svg");filter:drop-shadow(0 0 10px #fff3b0) drop-shadow(0 0 4px #ffc93c);font-size:22px;}
+html[data-skin="bible"] .tile.tile-2048 .tile-inner{background-image:url("art/item-7.svg");filter:drop-shadow(0 0 10px #fff3b0) drop-shadow(0 0 4px #ffc93c);font-size:22px;}
+html[data-skin="bible"] .tile.tile-super .tile-inner{background-image:url("art/item-7.svg");filter:drop-shadow(0 0 10px #fff3b0) drop-shadow(0 0 4px #ffc93c);font-size:22px;}
+html[data-skin="bible"] .game-container .game-message{background:rgba(12,41,64,.85);color:#fff}
+html[data-skin="bible"] .game-container .game-message p{color:#ffc93c}
+html[data-skin="bible"] .game-container .game-message.game-won{background:rgba(12,41,64,.85)}
+html[data-skin="bible"] .game-container .game-message a{background:#ffc93c;color:#14213d;border-radius:999px}
+@media screen and (max-width:520px){html[data-skin="bible"] .tile .tile-inner{font-size:18px;padding-bottom:3px}html[data-skin="bible"] .tile.tile-1024 .tile-inner,html[data-skin="bible"] .tile.tile-2048 .tile-inner,html[data-skin="bible"] .tile.tile-super .tile-inner{font-size:14px}}

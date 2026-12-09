@@ -1,0 +1,27 @@
+{
+  "slug": "four-in-a-row",
+  "title": "Four in a Row",
+  "blurb": "Two players take turns dropping discs. Be the first to line up four!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "strategy"
+  ],
+  "controls": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "tickets": false,
+  "license": "MIT",
+  "author": "Bryan Braun",
+  "source_url": "https://github.com/bryanbraun/connect-four",
+  "version": "commit ee62db4",
+  "commercial_use": "yes",
+  "attribution": "Four in a Row is based on a game by Bryan Braun, MIT license. Changes by Kadlec IT Services.",
+  "changes": "Removed Google Fonts link, outside 'See the code' link and inline style/alert() (strict CSP, sandboxed frame); added on-page messages; thumbnail added. Bigger touch-sized discs on phones. Added a skin (star discs, art by Kadlec IT Services) and the classic look; renamed from its upstream title.",
+  "thumb": "thumb.png",
+  "players": 2,
+  "controls_hint": "Click a spot in a column to drop your disc. Arrow keys and Enter work too.",
+  "controls_hint_touch": "Tap a spot in a column to drop your disc."
+}

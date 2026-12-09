@@ -1,0 +1,38 @@
+{
+  "slug": "nehemiah-wall",
+  "title": "Nehemiah's Wall",
+  "blurb": "Stack the falling stones into solid rows to rebuild the wall of Jerusalem with Nehemiah (Nehemiah 4).",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "puzzle",
+    "arcade"
+  ],
+  "controls": [
+    "keyboard",
+    "touch"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Jake Gordon and contributors; Bible skin and changes by Kadlec IT Services",
+  "source_url": "https://github.com/jakesgordon/javascript-tetris",
+  "version": "commit e5c0c42",
+  "attribution": "Nehemiah's Wall (classic look: Block Stacker) is based on a falling-blocks game by Jake Gordon and contributors, MIT License. Bible skin and changes by Kadlec IT Services.",
+  "thumb": "thumb.png",
+  "skins": [
+    "classic",
+    "bible"
+  ],
+  "default_skin": "bible",
+  "theme": "Nehemiah and the Wall",
+  "story": "The wall around Jerusalem had been broken down for a long time. Nehemiah asked the people to help rebuild it, and families worked side by side, each fixing the part of the wall near their own home. Even when the work was hard, they kept going together until the wall was finished.",
+  "verse_ref": "Nehemiah 4:6",
+  "verse_text": "So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.",
+  "verse_version": "KJV",
+  "commercial_use": "yes",
+  "source_license_file": "LICENSE",
+  "changes": "Retitled and re-themed (Nehemiah 4); classic skin titled Block Stacker; removed the FPS counter (stats.js) and texture.jpg; no inline code or styles; Start and touch buttons; hold-to-repeat; skins (Bible: stones drawn in code, builder and sandstone art by Kadlec IT Services; Classic); score hook at the end of a round.",
+  "passage": "Nehemiah 2-4 and 6",
+  "controls_hint": "Use the arrow keys to move and turn the blocks.",
+  "controls_hint_touch": "Use the arrow buttons under the game to move and turn the blocks."
+}

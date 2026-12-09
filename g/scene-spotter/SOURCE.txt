@@ -1,0 +1,11 @@
+Scene Spotter
+Original game written for Kadlec Arcade by Kadlec IT Services.
+Copyright (c) 2026 Kadlec IT Services. MIT License (see LICENSE).
+
+All pictures are drawn in code with the browser canvas (see scenes.js). The game has no outside
+images, fonts, sounds or libraries, and makes no network requests.
+
+Scripture references used in the game (KJV): Genesis 8:11, Psalm 23:1, Nehemiah 4:6, Jonah 1:17.
+Verse shown on the game's story card: Genesis 8:11 (text checked against a fetched KJV source).
+
+Public location of this source: https://games.kadlec.tech/g/scene-spotter/ (SOURCE.txt in that folder).

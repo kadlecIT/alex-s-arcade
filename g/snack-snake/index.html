@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Snack Snake</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat">Score <b id="score">0</b></div>
+  <div class="stat">Best <b id="best">0</b></div>
+  <button type="button" id="pause" class="pill">Pause</button>
+</header>
+<main class="field" id="field">
+  <canvas id="cv" aria-label="Snack Snake game board" role="img"></canvas>
+  <div class="msg" id="msg"><div class="msgcard"><h2 id="mtitle">Snack Snake</h2><p id="mtext">Eat the snacks and grow long! Use the arrow keys, WASD, swipe, or the big arrow buttons.</p><button type="button" id="go" class="pill big">Start</button></div></div>
+</main>
+<nav class="dpad" aria-label="Direction buttons">
+  <button type="button" class="up" data-dir="up" aria-label="Up">&#9650;</button>
+  <button type="button" class="left" data-dir="left" aria-label="Left">&#9664;</button>
+  <button type="button" class="down" data-dir="down" aria-label="Down">&#9660;</button>
+  <button type="button" class="right" data-dir="right" aria-label="Right">&#9654;</button>
+</nav>
+<script src="js/game.js"></script>
+</body>
+</html>

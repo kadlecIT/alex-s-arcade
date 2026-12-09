@@ -1,0 +1,40 @@
+{
+  "slug": "stack-the-wall",
+  "title": "Stack the Wall",
+  "blurb": "Drop the sliding stones just right to build the wall. Overhangs fall off, so line them up!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/stack-the-wall/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Stack the Wall by Kadlec IT Services, MIT license. Nehemiah and the Wall skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "build-the-wall",
+  "theme": "Nehemiah and the Wall",
+  "story": "The wall around Jerusalem had been broken down for a long time. Nehemiah asked the people to help rebuild it, and families worked side by side, each fixing the part of the wall near their own home. Even when the work was hard, they kept going together until the wall was finished.",
+  "verse_ref": "Nehemiah 4:6",
+  "verse_text": "So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.",
+  "verse_version": "KJV",
+  "passage": "Nehemiah 2-4 and 6",
+  "controls_hint": "Press Space (or click the game) to drop the stone.",
+  "controls_hint_touch": "Tap the game to drop the stone.",
+  "landscape_tip": true
+}

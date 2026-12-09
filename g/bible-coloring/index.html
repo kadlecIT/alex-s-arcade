@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Bible Coloring Pad. Copyright (c) 2026 Kadlec IT Services. MIT License (see LICENSE). -->
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Bible Coloring Pad</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main class="wrap">
+  <h1 class="sr-only">Bible Coloring Pad</h1>
+  <div class="pics" id="pics" role="group" aria-label="Pick a picture"></div>
+  <div class="board">
+    <canvas id="cv" width="800" height="600" tabindex="0" role="application" aria-label="Coloring picture. Press the arrow keys to move between shapes. Press Enter or Space to color the chosen shape. Press Page Up or Page Down to change color. Press U to undo."></canvas>
+    <div class="side">
+      <div class="palette" id="palette" role="group" aria-label="Colors"></div>
+      <div class="tools">
+        <button type="button" class="btn" id="undo">Undo</button>
+        <button type="button" class="btn" id="clear">Start over</button>
+        <button type="button" class="btn primary" id="save">Save as PNG</button>
+      </div>
+    </div>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite">Pick a color, then tap a shape to fill it.</p>
+  <p class="verse" id="verse"></p>
+  <section class="saved" id="saved" hidden>
+    <h2>Well done! Your picture</h2>
+    <img id="savedimg" alt="Your colored picture" width="400" height="300">
+    <p><a id="savelink" class="btn" href="#" download="bible-coloring.png">Download picture</a></p>
+    <p class="note">If nothing downloads, press and hold the picture (or right-click it) and choose Save image.</p>
+    <button type="button" class="btn" id="closesaved">Close</button>
+  </section>
+</main>
+<script src="pictures.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

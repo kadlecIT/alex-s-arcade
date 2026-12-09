@@ -1,0 +1,17 @@
+Colors of Joseph (a Simon-style memory game)
+Upstream:  https://github.com/GgauravJ05/Simon-Says  ("Simon Says Game")
+Commit:    fb7b9eb (branch main)
+License:   MIT, Copyright (c) 2026 Gaurav Jadhav (file LICENSE, unchanged).
+
+Changes made by Kadlec IT Services (Oct 27 2026), still under MIT:
+- Renamed "Colors of Joseph" (avoid the Simon trademark).
+- Start: the original started only on a keypress. Now a Start button (tap/click) or any key starts it.
+- Bug fix: the original picked Math.floor(Math.random()*3), so the 4th color (index 3, green) was never chosen. Now all four are used.
+- The original flashed only the newest color each level; now the whole sequence is replayed (the real memory challenge).
+- Pads are real <button>s (keyboard keys 1-4, tap/click), responsive 2x2 grid, big touch targets.
+- Tones generated with the Web Audio API (no sound files). Sound on/off button.
+- All inline style changes (body background flash) replaced by CSS classes. No inline code, no external requests.
+- Score hook: KG.score during play, KG.gameover(levels repeated) at the end (kg.js).
+- Skins: "bible" (Joseph's coat; original SVG art from Kadlec IT Services, skins/bible/art) and "classic" (original pastel colors).
+  Bible skin is reverent, no depiction of Jesus or God.
+Verse (KJV, public domain): Genesis 37:3 (part).

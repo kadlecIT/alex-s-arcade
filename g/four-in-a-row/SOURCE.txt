@@ -1,0 +1,10 @@
+Four in a Row
+Original: https://github.com/bryanbraun/connect-four (commit ee62db4, branch gh-pages)
+Copyright (c) 2022 Bryan Braun. License: MIT (see LICENSE).
+Changes by Kadlec IT Services (2026), the complete source is the files in this folder:
+- index.html: removed the Google Fonts <link>, the external "See the code" link and the inline <style>; added a status message line and alt text.
+- js/accessibility.js: toggles a body class instead of writing an inline <style> element.
+- js/main.js: replaced alert() (blocked in the sandboxed frame) with an on-page message.
+- css/main.css: added the .kbd focus rule, message style and a focus ring, and a phone rule that sizes the discs to 44px (or the widest that fits the frame).
+- thumb.svg and game.json added.
+- Skins: kg.js, skins.json, skins/bible (star discs and board art by Kadlec IT Services) and skins/classic (original look). Retitled "Four in a Row".

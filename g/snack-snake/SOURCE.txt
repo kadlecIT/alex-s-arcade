@@ -1,0 +1,8 @@
+Snack Snake
+Copyright (C) 2026 Kadlec IT Services
+License: GPL-3.0-or-later (full text in the LICENSE file next to this one).
+
+This is an original game. Its complete source code is exactly the files in this
+folder (index.html, css/, js/). There is no build step and no outside code,
+fonts, images or sounds. All art is SVG or canvas drawing made for this game.
+You may copy, change and share it under the terms of the GPL.

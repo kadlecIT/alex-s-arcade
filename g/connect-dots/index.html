@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Connect the Dots</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud">
+  <div class="stat"><span id="pname">Picture</span> <b id="pstep">0/0</b></div>
+  <div class="stat">Score <b id="score">0</b></div>
+  <button type="button" id="hint" class="pill alt">Hint</button>
+  <button type="button" id="menu" class="pill alt">Pictures</button>
+</header>
+<main class="stage" id="stage">
+  <canvas id="board" width="480" height="480" tabindex="0" role="application" aria-label="Connect the dots. Tap the dots in number order. With a keyboard, use the arrow keys to move to a dot and press Enter or Space to connect it."></canvas>
+  <p class="help" id="help" role="status"></p>
+  <div class="msg" id="msg">
+    <div class="msgcard">
+      <h2 id="mtitle">Connect the Dots</h2>
+      <p id="mtext">Tap the dots in number order to draw a picture. Pick one to start!</p>
+      <div class="choices" id="pics" role="group" aria-label="Pictures"></div>
+    </div>
+  </div>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>

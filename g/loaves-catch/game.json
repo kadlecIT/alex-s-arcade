@@ -1,0 +1,40 @@
+{
+  "slug": "loaves-catch",
+  "title": "Catch the Lunch",
+  "blurb": "Slide the basket and catch the falling loaves and fish. Keep three lives and build a big streak!",
+  "ages": "8+",
+  "min_ages": 8,
+  "categories": [
+    "arcade",
+    "action"
+  ],
+  "controls": [
+    "keyboard",
+    "touch",
+    "mouse"
+  ],
+  "tickets": true,
+  "license": "MIT",
+  "author": "Kadlec IT Services",
+  "source_url": "https://games.kadlec.tech/g/loaves-catch/SOURCE.txt",
+  "version": "1.0.0",
+  "commercial_use": "yes",
+  "attribution": "Catch the Lunch by Kadlec IT Services, MIT license. Loaves and Fishes skin art original to Kadlec Arcade.",
+  "changes": "Original game written for Kadlec Arcade.",
+  "thumb": "thumb.svg",
+  "skins": [
+    "bible",
+    "classic"
+  ],
+  "default_skin": "bible",
+  "story_card": "loaves-fishes",
+  "theme": "Loaves and Fishes",
+  "story": "A huge crowd had listened all day and everyone was hungry. A boy shared his small lunch of five loaves and two fish. Jesus thanked God for the food, and there was enough for everyone, with twelve baskets left over.",
+  "verse_ref": "John 6:9",
+  "verse_text": "There is a lad here, which hath five barley loaves, and two small fishes: but what are they among so many?",
+  "verse_version": "KJV",
+  "passage": "John 6:1-13",
+  "controls_hint": "Left and Right arrow keys, or drag with the mouse.",
+  "controls_hint_touch": "Drag your finger left and right.",
+  "landscape_tip": true
+}

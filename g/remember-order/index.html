@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Remember the Order. Copyright (c) 2026 Kadlec IT Services. MIT License (see LICENSE). -->
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Remember the Order</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main class="wrap">
+  <h1 class="sr-only">Remember the Order</h1>
+  <div class="bar">
+    <div class="group" id="modes" role="group" aria-label="Pick a game">
+      <button type="button" class="btn" data-mode="creation" aria-pressed="true">Days of Creation</button>
+      <button type="button" class="btn" data-mode="ark" aria-pressed="false">Two by Two</button>
+    </div>
+    <div class="group" id="levels" role="group" aria-label="Pick a level"></div>
+    <button type="button" class="btn" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+  <p class="info" id="info"></p>
+  <ol class="places" id="places" aria-label="The order to remember"></ol>
+  <div class="tray" id="tray" role="group" aria-label="Tap the pictures in order" hidden></div>
+  <div class="tools">
+    <button type="button" class="btn primary" id="ready">I&rsquo;m ready</button>
+    <button type="button" class="btn" id="peek" hidden>Look again</button>
+    <button type="button" class="btn" id="again">New try</button>
+    <button type="button" class="btn primary" id="next" hidden>Next level</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <section class="card" id="card" aria-label="Story card">
+    <h2>Story card</h2>
+    <p id="storytext">Long ago, Noah built an ark. The animals came to him two by two, and the ark kept them safe. Before that, the Bible tells how God made the world in six days and rested on the seventh. Order matters in a good story, so see if you can remember it.</p>
+    <p class="verse" id="verse"></p>
+  </section>
+</main>
+<script src="icons.js"></script>
+<script src="logic.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
