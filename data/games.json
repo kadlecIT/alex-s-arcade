@@ -45,7 +45,9 @@
    "thumb_bible": "g/ark-math/thumb-bible.svg",
    "path": "g/ark-math/",
    "added": 26,
-   "grade_levels": true
+   "grade_levels": true,
+   "grade_min": "K",
+   "grade_max": "8"
   },
   {
    "slug": "bible-coloring",
@@ -114,7 +116,10 @@
    "controls_hint": "Type letters on your keyboard, or click the letter buttons.",
    "controls_hint_touch": "Tap the letters to guess the hidden word.",
    "path": "g/bible-words/",
-   "added": 16
+   "added": 16,
+   "grade_levels": true,
+   "grade_min": "PK",
+   "grade_max": "8"
   },
   {
    "slug": "bread-bounce",
@@ -1070,7 +1075,9 @@
    "thumb_bible": "g/number-bubbles/thumb-bible.svg",
    "path": "g/number-bubbles/",
    "added": 59,
-   "grade_levels": true
+   "grade_levels": true,
+   "grade_min": "K",
+   "grade_max": "8"
   },
   {
    "slug": "number-merge",
@@ -1324,7 +1331,10 @@
    "controls_hint": "Click an answer, or press 1 to 4 (or A to D).",
    "controls_hint_touch": "Tap an answer.",
    "path": "g/quiz-time/",
-   "added": 23
+   "added": 23,
+   "grade_levels": true,
+   "grade_min": "K",
+   "grade_max": "8"
   },
   {
    "slug": "rain-dodge",
@@ -2153,7 +2163,9 @@
    "title_by_grade": {
     "K": "Addition Climb",
     "1": "Addition Climb"
-   }
+   },
+   "grade_min": "K",
+   "grade_max": "8"
   },
   {
    "slug": "tree-climb",
@@ -2269,7 +2281,10 @@
    "story_title": "Creation",
    "thumb_bible": "g/word-garden/thumb-bible.svg",
    "path": "g/word-garden/",
-   "added": 43
+   "added": 43,
+   "grade_levels": true,
+   "grade_min": "K",
+   "grade_max": "8"
   }
  ]
 }

@@ -196,9 +196,18 @@
       return getJSON('data/tickets.json').catch(function () { return {}; }).then(function (rules) { run(rules); });
     });
 
+    // Asset cache-bust token, stamped from VERSION by scripts/release.sh. Do not edit by hand.
+    // Used when this file loads CSS; falls back to KA.assetUrl when common.js has already set it.
+    var AA_ASSET_VERSION = '0.1.3'; // stamped-by-release.sh
+    function assetUrl(url) {
+      if (win.KA && typeof win.KA.assetUrl === 'function') { return win.KA.assetUrl(url); }
+      if (!url || /(?:\?|&)v=/.test(url)) { return url; }
+      return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + encodeURIComponent(AA_ASSET_VERSION);
+    }
+
     function run(rulesJson) {
-      var link = doc.createElement('link'); link.rel = 'stylesheet'; link.href = rootPath + 'css/tickets.css'; doc.head.appendChild(link);
-      var link2 = doc.createElement('link'); link2.rel = 'stylesheet'; link2.href = rootPath + 'css/tickets-on.css'; doc.head.appendChild(link2); // counter look, only loaded when tickets are on
+      var link = doc.createElement('link'); link.rel = 'stylesheet'; link.href = assetUrl(rootPath + 'css/tickets.css'); doc.head.appendChild(link);
+      var link2 = doc.createElement('link'); link2.rel = 'stylesheet'; link2.href = assetUrl(rootPath + 'css/tickets-on.css'); doc.head.appendChild(link2); // counter look, only loaded when tickets are on
       var eng = create({ enabled: true, rules: rulesJson, storage: store() || undefined });
       win.KT.engine = eng;
 

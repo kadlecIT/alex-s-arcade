@@ -1,0 +1,14 @@
+{
+  "note": "Level settings for the graded games (Alex's Arcade). Mastery (final, Adam): at least minAnswers answers at the current grade and at least need right out of the last window, then one grade up at a natural pause (round end): 9 of the last 10 with 10 answers. Easier-grade offer (final, Adam): at least minAnswers answers and at most tricky.max right out of the last window (4 of 10) shows the optional 'This grade looks tricky' prompt once per visit; set tricky.enabled to false to switch the prompt off. topCelebration: show the 'You did it! You've mastered Grade 8' card at the top grade. Per-game entries in games override the defaults. All numbers are configurable here; no code change.",
+  "default": {
+    "window": 10,
+    "need": 9,
+    "minAnswers": 10
+  },
+  "tricky": {
+    "enabled": true,
+    "max": 4
+  },
+  "topCelebration": true,
+  "games": {}
+}

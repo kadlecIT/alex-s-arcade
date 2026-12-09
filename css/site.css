@@ -136,3 +136,44 @@ html.pseudo-fs { overflow: hidden; }
 .player-err { color: #b91c1c; font-weight: 700; margin: var(--sp-2) 0 0; background: #fff; border-radius: 8px; padding: 4px 8px; }
 .grade-line { margin: var(--sp-2) 0; font-weight: 700; }
 .grade-line button { font: 700 1rem var(--font-body); min-height: 40px; margin-left: .5em; padding: 0 var(--sp-4); border-radius: var(--r-pill); border: 2px solid var(--c-yellow); background: transparent; color: inherit; cursor: pointer; }
+
+/* Shared release version, stamped into the footer by scripts/release.sh.
+   Betsy (1:39 PM CT, Dec 4): wording stays "Version 0.1.2". Small muted
+   Nunito at 14px or larger, no gold or accent, not a link or button.
+   Sits on its own line under the "costs nothing to play" footer line.
+   Contrast of --c-text-muted (#C5D0E8) on the actual footer background
+   --c-surface-dark (#101B33): 11.06:1 (WCAG 2 AA normal-text minimum is
+   4.5:1). Same ink on page navy --c-bg (#14213D): 10.32:1. */
+.site-footer .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+.site-footer .wrap > p:first-of-type {
+  grid-column: 1;
+  grid-row: 1;
+  margin-bottom: 0;
+}
+.site-version {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0.35em 0 0;
+  font-family: var(--font-body);
+  font-size: max(14px, 0.875rem);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--c-text-muted);
+  text-decoration: none;
+  background: none;
+  border: 0;
+  cursor: default;
+}
+.site-footer nav[aria-label="Footer"] {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+}
+@media (max-width: 719px) {
+  .site-footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  .site-footer nav[aria-label="Footer"] { grid-column: 1; grid-row: 3; }
+}

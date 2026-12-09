@@ -11,7 +11,7 @@
   var errEl = document.getElementById('err');
   var hintEl = document.getElementById('hint');
   var fsBtn = document.getElementById('fs');
-  var game = null, loadedGrade = '';
+  var game = null, loadedGrade = '', lv = null, levelsCfg = {};
 
   function fail() {
     titleEl.textContent = 'Game not found';
@@ -28,7 +28,7 @@
   function load() {
     var skin = currentSkin();
     // Grade goes in the #hash only (never sent to the server), and only to games marked grade_levels.
-    var gr = game.grade_levels && KA.player ? KA.player.grade() : '';
+    var gr = game.grade_levels ? levelGrade() : '';
     loadedGrade = gr;
     var src = KA.root + 'g/' + game.slug + '/' + (skin ? '?skin=' + skin : '') + (gr ? '#grade=' + gr : '');
     var old = frame.getAttribute('src');
@@ -58,7 +58,10 @@
     if (game.passage) { story.appendChild(KA.el('p', { 'class': 'passage', text: 'Read the whole story in your Bible: ' + game.passage + '.' })); }
   }
 
-  KA.getJSON('data/games.json').then(function (d) {
+  // data/levels.json holds the level-up setting (default 9 of the last 10, 10 answers), the optional tricky prompt (on by default; set tricky.enabled to false to turn it off) and per-game overrides. If it is missing the defaults are used.
+  var levelsP = KA.getJSON('data/levels.json').catch(function () { return {}; });
+  Promise.all([KA.getJSON('data/games.json'), levelsP]).then(function (res) {
+    var d = res[0]; levelsCfg = res[1] || {};
     (d.games || []).forEach(function (g) { if (g.slug === slug) { game = g; } });
     if (!/^[a-z0-9-]+$/.test(slug) || !game) { fail(); return; }
     setTitle();
@@ -69,42 +72,38 @@
     var hint = controlsHint();
     if (hint) { hintEl.textContent = hint; hintEl.hidden = false; }
     fit();
-    gradeLine();
-    // Alex's Arcade: ask the name on arrival, and for math games make sure we know the grade first.
-    if (KA.player && ((game.grade_levels && !KA.player.grade()) || !KA.player.asked())) {
-      KA.openPlayer({ needGrade: !!game.grade_levels, then: function () { gradeLine(); load(); } });
+    // Alex's Arcade: graded games ask for an animal (once, if none is saved) and then a grade (once per game), then the game opens.
+    // Closing either question on first play goes back to the games list and asks again next time. Other games open at once.
+    if (game.grade_levels && window.AALevels) {
+      lv = window.AALevels.init({
+        slug: game.slug, game: game, title: game.title, levels: levelsCfg, root: KA.root,
+        getFrame: function () { return frame; },
+        reload: load,
+        onLevel: function () { loadedGrade = levelGrade(); setTitle(); }
+      });
+      setTitle();
+      lv.ensure(load);
     } else { load(); }
-    document.addEventListener('ka-player', function () {
-      gradeLine();
-      if (game.grade_levels && frame.getAttribute('src') && KA.player.grade() !== loadedGrade) { load(); }
-    });
     // When the visitor flips the global skin toggle, follow it.
     document.addEventListener('ka-skin', function () { if (!(game.skins && game.skins.length)) { return; } document.body.setAttribute('data-userskin', '1'); renderStory(); load(); });
   }).catch(fail);
 
-  // ---- Grade line for math games: "Problems for Grade 3 [Change grade]" ----
-  var gl = null;
+  // ---- Grade levels: the game frame reports answers (aa-answer) and round ends (kg-gameover); js/aa-levels.js decides. Only our own frame is believed. ----
+  window.addEventListener('message', function (ev) {
+    if (!lv || !frame || ev.source !== frame.contentWindow) { return; }
+    var d = ev.data;
+    if (d && d.type && (d.type === 'kg-gameover' || d.type === 'aa-answer' || d.type === 'aa-hello')) { lv.onMessage(ev); }
+  });
+
   // Alex's Arcade v1.1: a game can show another name at some grades (Times Table Climb is "Addition Climb" at K and 1).
   function shownTitle() {
-    var g = game.title_by_grade && KA.player ? KA.player.grade() : '';
+    var g = game.title_by_grade ? levelGrade() : '';
     return (g && Object.prototype.hasOwnProperty.call(game.title_by_grade, g)) ? game.title_by_grade[g] : game.title;
   }
   function setTitle() { var t = shownTitle(); document.title = t + " - Alex's Arcade"; titleEl.textContent = t; }
 
-  function gradeLine() {
-    if (game && game.title_by_grade) { setTitle(); }
-    if (!game || !game.grade_levels || !KA.player) { return; }
-    if (!gl) {
-      gl = KA.el('p', { 'class': 'grade-line', id: 'grade-line' });
-      hintEl.parentNode.insertBefore(gl, hintEl.nextSibling);
-    }
-    gl.textContent = '';
-    var g = KA.player.grade();
-    gl.appendChild(document.createTextNode(g ? 'Problems for ' + KA.player.gradeLabel(g) + '.' : 'Pick your grade so the problems fit you.'));
-    var b = KA.el('button', { type: 'button', text: g ? 'Change grade' : 'Pick grade' });
-    b.addEventListener('click', function () { KA.openPlayer({ needGrade: true }); });
-    gl.appendChild(b);
-  }
+  // The level this game is played at: its own saved grade (aa_grade:<slug>), else none.
+  function levelGrade() { return lv ? lv.grade() : ''; }
 
   // ---- Controls hint (from game.json: controls_hint string, else the "controls" list) ----
   function controlsHint() {
@@ -140,6 +139,8 @@
     var avail = h - top - 14;               // room left under the header, title and hint
     var narrow = h <= 560 || avail < 480;   // phone in landscape, or a small screen: the game takes the full screen height
     var target = narrow ? h - 16 : Math.min(avail, 820);
+    // Graded games: keep the play bar (with the grade badge) on screen above the game, so the badge is always easy to find.
+    if (narrow && game && game.grade_levels) { var pbar = document.querySelector('.playbar'); if (pbar) { target = h - (top - (pbar.getBoundingClientRect().top + window.pageYOffset)) - 12; } }
     root.style.setProperty('--stage-h', Math.max(280, Math.round(target)) + 'px');
     return narrow;
   }
@@ -149,6 +150,7 @@
     if (narrow && !scrolledOnce && !stage.hidden) {
       scrolledOnce = true;
       var y = stage.getBoundingClientRect().top + window.pageYOffset - 8;
+      if (game && game.grade_levels) { var pb2 = document.querySelector('.playbar'); if (pb2) { y = pb2.getBoundingClientRect().top + window.pageYOffset - 4; } }
       if (y > 0) { window.scrollTo(0, y); }
     }
   }

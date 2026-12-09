@@ -1,0 +1,55 @@
+/* Quiz Time: extra questions so every level has enough to ask (Alex's Arcade grade levels). Original wording, GPL-3.0-or-later, Kadlec IT Services.
+   Verse questions quote the King James Version (public domain). Same format as questions.js: [category, question, right answer, wrong, wrong, wrong].
+   Added to window.QUESTIONS after the original list; levels are in bands.js. */
+(function () {
+  'use strict';
+  var EXTRA = [
+  ['verses', 'Finish the verse: "God is ____." (1 John 4:8)', 'love', 'hope', 'light', 'king'],
+  ['verses', 'Finish the verse: "O give thanks unto the LORD, for he is ____." (Psalm 107:1)', 'good', 'big', 'far', 'funny'],
+  ['verses', 'Finish the verse: "The LORD is my ____ and my salvation; whom shall I fear?" (Psalm 27:1)', 'light', 'rock', 'shield', 'song'],
+  ['verses', 'Finish the verse: "Thou shalt love thy ____ as thyself." (Mark 12:31)', 'neighbour', 'teacher', 'garden', 'shadow'],
+  ['verses', 'Finish the verse: "The fear of the LORD is the beginning of ____." (Proverbs 9:10)', 'wisdom', 'riches', 'music', 'travel'],
+  ['verses', 'Finish the verse: "For by ____ are ye saved through faith." (Ephesians 2:8)', 'grace', 'chance', 'luck', 'money'],
+  ['verses', 'Finish the verse: "Thy word have I hid in mine ____, that I might not sin against thee." (Psalm 119:11)', 'heart', 'pocket', 'house', 'book'],
+  ['verses', 'Finish the verse: "Jesus Christ the same yesterday, and to day, and for ____." (Hebrews 13:8)', 'ever', 'tomorrow', 'all', 'good'],
+  ['bible', 'Which book of the Bible tells how God led His people out of Egypt?', 'Exodus', 'Genesis', 'Numbers', 'Joshua'],
+  ['bible', 'Which prophet challenged the prophets of Baal on Mount Carmel?', 'Elijah', 'Elisha', 'Isaiah', 'Jeremiah'],
+  ['bible', 'Which disciple was a tax collector before he followed Jesus?', 'Matthew', 'Peter', 'Thomas', 'Philip'],
+  ['bible', 'On the road to Damascus, who saw a bright light and heard Jesus speak?', 'Saul', 'Peter', 'Stephen', 'Barnabas'],
+  ['bible', 'How many plagues did God send on Egypt before Pharaoh let His people go?', '10', '7', '12', '3'],
+  ['nature', 'What is the process called by which plants use sunlight to make their food?', 'Photosynthesis', 'Evaporation', 'Pollination', 'Erosion'],
+  ['nature', 'What is the center of an atom called?', 'The nucleus', 'The cell', 'The orbit', 'The crust'],
+  ['nature', 'On which layer of the Earth do people live?', 'The crust', 'The mantle', 'The outer core', 'The inner core'],
+  ['nature', 'What do scientists call a best guess that can be tested?', 'A hypothesis', 'A conclusion', 'A fossil', 'A habitat'],
+  ['nature', 'Which planet is famous for its bright rings?', 'Saturn', 'Mars', 'Venus', 'Mercury'],
+  ['nature', 'At what temperature does water freeze on the Celsius scale?', '0 degrees', '32 degrees', '100 degrees', '-10 degrees'],
+  ['usa', 'Which three colors are on the American flag?', 'Red, white and blue', 'Green, white and red', 'Blue, yellow and black', 'Orange, white and blue'],
+  ['usa', 'When we say the Pledge of Allegiance, what are we saying it to?', 'The flag', 'The President', 'A map', 'The eagle'],
+  ['usa', 'In what year did the American colonies adopt the Declaration of Independence?', '1776', '1492', '1812', '1865'],
+  ['usa', 'Which President is called the Father of Our Country?', 'George Washington', 'Thomas Jefferson', 'Abraham Lincoln', 'Benjamin Franklin'],
+  ['usa', 'Which document begins with the words "We the People"?', 'The Constitution', 'The Mayflower Compact', 'The Gettysburg Address', 'The Pledge of Allegiance'],
+  ['usa', 'How many branches does the United States government have?', '3', '2', '4', '5'],
+  ['usa', 'Which President gave the famous Gettysburg Address?', 'Abraham Lincoln', 'George Washington', 'Thomas Jefferson', 'Theodore Roosevelt'],
+  ['usa', 'Which famous river flows north through Egypt?', 'The Nile', 'The Amazon', 'The Rhine', 'The Thames'],
+  ['usa', 'Which sea lies between southern Europe and northern Africa?', 'The Mediterranean Sea', 'The Red Sea', 'The Baltic Sea', 'The Black Sea'],
+  ['usa', 'How many U.S. Senators does each state have?', '2', '1', '3', '5'],
+  ['math', 'What is 15% of 200?', '30', '25', '35', '20'],
+  ['math', 'What is -3 + (-5)?', '-8', '8', '-2', '2'],
+  ['math', 'What is the area of a triangle with a base of 10 and a height of 6?', '30', '60', '16', '20'],
+  ['math', 'Solve for x: x + 7 = 15. What is x?', '8', '22', '7', '9'],
+  ['math', 'What is 2 to the power of 5?', '32', '10', '25', '64'],
+  ['math', 'What is the average of 4, 8 and 12?', '8', '6', '12', '24'],
+  ['math', 'How many degrees do the three angles of a triangle add up to?', '180', '90', '360', '100'],
+  ['math', 'What is 3/4 written as a decimal?', '0.75', '0.34', '0.5', '1.25'],
+  ['fun', 'Which word means almost the same as "happy"?', 'Joyful', 'Gloomy', 'Angry', 'Sleepy'],
+  ['fun', 'Which word means the opposite of "generous"?', 'Selfish', 'Kind', 'Giving', 'Friendly'],
+  ['fun', 'Which of these words is a noun?', 'Mountain', 'Quickly', 'Slowly', 'Beautifully'],
+  ['fun', 'What do we call a word that tells how an action is done, like "quickly"?', 'An adverb', 'A noun', 'A pronoun', 'An adjective'],
+  ['fun', 'Which sentence is a simile?', 'She ran like the wind.', 'She ran very fast.', 'The wind ran away.', 'She is a runner.'],
+  ['fun', 'Which music word means "play softly"?', 'Piano', 'Forte', 'Allegro', 'Fermata'],
+  ['fun', 'Which of these words is spelled correctly?', 'Necessary', 'Neccessary', 'Necesary', 'Neccesary'],
+  ['fun', 'What is the study of living things called?', 'Biology', 'Geology', 'Astronomy', 'Chemistry'],
+  ['fun', 'What is the opposite of "expand"?', 'Shrink', 'Grow', 'Stretch', 'Spread']
+  ];
+  if (window.QUESTIONS) { EXTRA.forEach(function (q) { window.QUESTIONS.push(q); }); }
+}());

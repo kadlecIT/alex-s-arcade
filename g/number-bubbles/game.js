@@ -4,12 +4,20 @@
   'use strict';
   var KG = window.KG, KL = window.KL, W = 640, H = 400, R = 28, LEN = 60, BASE = 8, MAXN = 14;
   // Alex's Arcade: grade from the game frame's #grade=K..8 (set by the site's play page; never sent to the server). -1 = no grade: original mix.
-  var GRADE = (function () { var m = /(?:^#|[#&])grade=(K|[1-8])(?:&|$)/.exec(window.location.hash || ''); return m ? (m[1] === 'K' ? 0 : parseInt(m[1], 10)) : -1; }());
+  var GRADE = window.AA ? window.AA.grade() : -1;   // live: the play page can raise the level while the game runs (js/aa-levels-game.js)
   // K: 5 to 8 slow bubbles; grade 1: 6 to 12; grade 2 and up count by a step (2s, 5s, 3s, 4s, 6s, 7s, 9s).
-  var STEP = GRADE < 2 ? 1 : [2, 5, 3, 4, 6, 7, 9][GRADE - 2];
-  if (GRADE === 0) { BASE = 5; MAXN = 8; } else if (GRADE === 1) { BASE = 6; MAXN = 12; }
-  var SLOW = GRADE === 0 ? 0.6 : (GRADE === 1 ? 0.8 : 1);
+  var STEP = 1, SLOW = 1;
+  // Settings for one grade; read again at the start of each new set of bubbles, so a level-up applies from the next set.
+  function applyGrade() {
+    STEP = GRADE < 2 ? 1 : [2, 5, 3, 4, 6, 7, 9][GRADE - 2];
+    BASE = 8; MAXN = 14;
+    if (GRADE === 0) { BASE = 5; MAXN = 8; } else if (GRADE === 1) { BASE = 6; MAXN = 12; }
+    SLOW = GRADE === 0 ? 0.6 : (GRADE === 1 ? 0.8 : 1);
+  }
+  applyGrade();
+  if (window.AA) { window.AA.onChange(function (g) { GRADE = g; }); }
   function mk(round) {
+    applyGrade();
     var n = Math.min(MAXN, BASE + round), out = [], sp = (30 + round * 8) * SLOW, i, tries;
     for (i = 1; i <= n; i++) {
       var b = { n: i, x: 0, y: 0, vx: 0, vy: 0, pop: 0, shake: 0, ph: Math.random() * 6 };
@@ -26,6 +34,7 @@
     var cand = s.bubbles.filter(function (b) { return !b.pop && Math.hypot(b.x - x, b.y - y) <= R + 5; });
     if (!cand.length) { return; }
     var right = cand.filter(function (b) { return b.n === s.next; })[0];
+    if (window.AA) { window.AA.answer(!!right); }
     if (right) {
       right.pop = 0.25; s.next++; s.idle = 0; var gain = 10 + (s.next - 1 === right.n ? 0 : 0); s.score += gain; s.fx.push({ x: right.x, y: right.y, t: 0.6, txt: '+' + gain });
       if (s.next > s.bubbles.length) { s.score += 40 + s.round * 5; s.msg = 0.9; s.fx.push({ x: W / 2, y: 120, t: 0.9, txt: '+' + (40 + s.round * 5) }); }
@@ -62,5 +71,5 @@
     if (s.msg > 0) { c.fillStyle = 'rgba(0,0,0,.45)'; c.fillRect(0, 170, W, 60); d.text(KG.t('cleared', 'All popped!'), W / 2, 212, 32, '#fff'); }
   }
   KL.run({ width: W, height: H, name: 'Number Bubbles', how: 'Numbered bubbles drift around the screen. Tap them in order: 1, then 2, then 3, and so on. Each pop is 10 points and clearing them all gives a bonus and a bigger sea. A wrong tap costs 5 points. You have 60 seconds.', reset: reset, update: update, draw: draw, hud: function (s) { return { score: s.score, extra: s.round + 1 }; } });
-  if (window.__kgTestHook) { window.__NB = { GRADE: GRADE, R: R, W: W, H: H, LEN: LEN, BASE: BASE, MAXN: MAXN }; }
+  if (window.__kgTestHook) { window.__NB = { get GRADE() { return GRADE; }, get STEP() { return STEP; }, R: R, W: W, H: H, LEN: LEN, BASE: BASE, MAXN: MAXN }; }
 }());

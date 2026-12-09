@@ -4,8 +4,8 @@
   var KG = window.KG, KL = window.KL, W = 640, H = 400, LANES = [130, 320, 510], TOP = 96, BOTTOM = H - 92;
   function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
   // Alex's Arcade: grade from the game frame's #grade=K..8 (set by the site's play page; never sent to the server). -1 = no grade: original mix.
-  var GRADE = (function () { var m = /(?:^#|[#&])grade=(K|[1-8])(?:&|$)/.exec(window.location.hash || ''); return m ? (m[1] === 'K' ? 0 : parseInt(m[1], 10)) : -1; }());
-  if (window.__kgTestHook) { window.__AM = { GRADE: GRADE }; }
+  var GRADE = window.AA ? window.AA.grade() : -1;   // live: the play page can raise the level while the game runs (js/aa-levels-game.js)
+  if (window.__kgTestHook) { window.__AM = { get GRADE() { return GRADE; } }; }
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
   function neg(v) { return v < 0 ? '(' + v + ')' : String(v); }
   // Grade-matched question: returns { text, ans } (K = 0 ... 8). step 0 for the first 6 questions, then 1.
@@ -60,7 +60,9 @@
     return { text: text, vals: vals, right: slots[0] };
   }
   // Seconds per question [start, fastest]: younger grades and the longer upper-grade problems get more time.
-  var PACE = GRADE < 0 ? [5.2, 2.6] : (GRADE <= 1 ? [7, 4.5] : (GRADE <= 3 ? [6, 3.4] : [6.5, 3.8]));
+  function pace() { return GRADE < 0 ? [5.2, 2.6] : (GRADE <= 1 ? [7, 4.5] : (GRADE <= 3 ? [6, 3.4] : [6.5, 3.8])); }
+  var PACE = pace();
+  if (window.AA) { window.AA.onChange(function (g) { GRADE = g; PACE = pace(); }); }
   function reset() { var s = { lane: 1, x: LANES[1], n: 0, score: 0, lives: 3, streak: 0, t: 0, dur: PACE[0], q: makeQ(0), pops: [], flash: 0, flashOk: true }; return s; }
   function update(s, dt, inp) {
     var k = inp.keys;
@@ -71,6 +73,7 @@
     s.t += dt;
     if (s.t >= s.dur) {
       var ok = s.lane === s.q.right;
+      if (window.AA) { window.AA.answer(ok); }
       if (ok) { s.streak++; var pts = 10 + Math.min(10, s.streak - 1) * 2; s.score += pts; s.pops.push({ x: s.x, y: BOTTOM - 70, t: 0.8, txt: '+' + pts }); }
       else { s.lives--; s.streak = 0; s.pops.push({ x: s.x, y: BOTTOM - 70, t: 1.0, txt: KG.t('answerWas', 'It was') + ' ' + s.q.vals[s.q.right] }); }
       s.flash = 0.5; s.flashOk = ok;

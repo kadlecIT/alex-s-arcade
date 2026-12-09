@@ -5,6 +5,24 @@
   var $ = function (id) { return document.getElementById(id); };
   var rainbow = $('rainbow'), wordEl = $('word'), keysEl = $('keys'), clueEl = $('clue'), statusEl = $('status');
   var msg = $('msg'), mtitle = $('mtitle'), mtext = $('mtext'), cats = $('cats');
+  // Alex's Arcade grade levels: when BW_GRADE_LISTS has [word, clue] pairs for the player's grade,
+  // that list is the playable pool (not filtered through the original WORDSETS). Fall back to the
+  // original themed pool and length bands only when a grade has no list. Pre-K: 3-4 letters; K-1: 3-5;
+  // 2-3: 4-6; 4-5: 5-8; 6-8: 6-12 (lists may include longer words; the board scales those tiles).
+  // No level chosen = every original word (except 1- and 2-letter forms, which are never used). Pre-K is -2; K is 0.
+  var GRADE = window.AA ? window.AA.grade() : -1;
+  if (window.AA) { window.AA.onChange(function (g) { GRADE = g; }); }
+  function gradeId() {
+    if (window.AA && typeof window.AA.gradeId === 'function') { return window.AA.gradeId(); }
+    if (GRADE === -2) { return 'PK'; }
+    if (GRADE < 0) { return ''; }
+    if (GRADE === 0) { return 'K'; }
+    return String(GRADE);
+  }
+  function lenRange(g) {
+    if (g === -2) { return [3, 4]; }
+    return g < 0 ? null : (g <= 1 ? [3, 5] : (g <= 3 ? [4, 6] : (g <= 5 ? [5, 8] : [6, 12])));
+  }
   var state = { set: 'bible', list: [], idx: 0, score: 0, secret: '', clue: '', got: {}, lost: 0, over: true, locked: true };
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) { e.className = cls; } if (text !== undefined) { e.textContent = text; } return e; }
@@ -30,6 +48,9 @@
   }
   function drawWord(revealAll) {
     wordEl.textContent = '';
+    var n = state.secret.length;
+    wordEl.style.setProperty('--n', String(n));
+    wordEl.classList.toggle('long', n > 12);
     state.secret.split('').forEach(function (ch) {
       var shown = state.got[ch] || revealAll;
       var s = el('span', 'ltr' + (revealAll && !state.got[ch] ? ' miss' : ''), shown ? ch : '');
@@ -50,6 +71,7 @@
     drawRainbow(); drawWord(false);
   }
   function endRound(won) {
+    if (window.AA) { window.AA.answer(won); }
     state.locked = true; $('hint').disabled = true;
     Array.prototype.forEach.call(keysEl.children, function (k) { k.disabled = true; });
     if (won) {
@@ -88,13 +110,29 @@
     state.lost++; drawRainbow(); guess(ch);
     statusEl.textContent = 'Hint: the letter ' + ch + ' (one band used).';
   }
-  function pickWords(set) {
-    var pool = [];
+  function playablePool(set) {
+    var id = gradeId(), lists = window.BW_GRADE_LISTS, seen, out, i, w, pool, r, fit;
+    if (id && lists && lists[id] && lists[id].length) {
+      seen = {}; out = [];
+      for (i = 0; i < lists[id].length; i++) {
+        w = lists[id][i];
+        if (!w || !w[0] || w[0].length < 3 || seen[w[0]]) { continue; }
+        seen[w[0]] = 1;
+        out.push([w[0], w[1]]);
+      }
+      if (out.length) { return out; }
+    }
+    pool = [];
     if (set === 'mixed') {
       Object.keys(window.WORDSETS).forEach(function (k) { pool = pool.concat(window.WORDSETS[k].words); });
     } else { pool = window.WORDSETS[set].words.slice(); }
-    var seen = {}; pool = pool.filter(function (w) { if (seen[w[0]]) { return false; } seen[w[0]] = 1; return true; });
-    return shuffle(pool).slice(0, ROUNDS);
+    seen = {}; pool = pool.filter(function (w) { if (seen[w[0]] || w[0].length < 3) { return false; } seen[w[0]] = 1; return true; });
+    r = lenRange(GRADE);
+    if (r) { fit = pool.filter(function (w) { return w[0].length >= r[0] && w[0].length <= r[1]; }); if (fit.length >= ROUNDS) { pool = fit; } }
+    return pool;
+  }
+  function pickWords(set) {
+    return shuffle(playablePool(set).slice()).slice(0, ROUNDS);
   }
   function begin(set) {
     state.set = set; state.list = pickWords(set); state.idx = 0; state.score = 0; state.over = false;
@@ -124,6 +162,21 @@
     if (e.ctrlKey || e.metaKey || e.altKey) { return; }
     if (/^[a-zA-Z]$/.test(e.key) && msg.hidden) { guess(e.key.toUpperCase()); }
   });
+  if (window.__kgTestHook) {
+    window.__BW = {
+      get GRADE() { return GRADE; },
+      gradeId: gradeId,
+      lenRange: lenRange,
+      pickWords: pickWords,
+      playablePool: playablePool,
+      previewWord: function (word, clue) {
+        state.secret = word; state.clue = clue || ''; state.got = {}; state.lost = 0; state.locked = true;
+        word.split('').forEach(function (ch) { state.got[ch] = ch; });
+        if (clueEl) { clueEl.textContent = clue ? ('Clue: ' + clue) : ''; }
+        drawWord(false);
+      }
+    };
+  }
   $('wordtotal').textContent = String(ROUNDS);
   buildKeys(); buildRainbow(); drawRainbow();
   $('hint').disabled = true;

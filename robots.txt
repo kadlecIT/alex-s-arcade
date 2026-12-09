@@ -9,8 +9,11 @@ User-agent: WhatsApp
 User-agent: TelegramBot
 User-agent: Discordbot
 User-agent: SkypeUriPreview
+Disallow: /dl/
 Allow: /
 
 # Everyone else, including search engines: stay out.
 User-agent: *
 Disallow: /
+# Keep /dl/ out of crawlers even if the site-wide Disallow is later relaxed.
+Disallow: /dl/

@@ -73,10 +73,9 @@
 
   // Alex's Arcade v1.1: a game can show another name at some grades (Times Table Climb is "Addition Climb" at K and 1).
   function tileTitle(g) {
-    var gr = g.title_by_grade && KA.player ? KA.player.grade() : '';
+    var gr = g.title_by_grade && KA.player ? KA.player.gradeFor(g.slug) : '';
     return (gr && Object.prototype.hasOwnProperty.call(g.title_by_grade, gr)) ? g.title_by_grade[gr] : g.title;
   }
-  document.addEventListener('ka-player', function () { render(); });
   function render() {
     var shown = games.filter(matches);
     grid.textContent = '';

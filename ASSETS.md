@@ -1,6 +1,6 @@
 # Asset inventory: Alex's Arcade
 
-Prepared Dec 9, 2026 (CT) from the live site files (v1.1, games.kadlec.tech). Sources: the site's `/credits/` page, each game's `SOURCE.txt` and `LICENSE`, and the font OFL files.
+Prepared Dec 9, 2026 (CT) from the live site files (version 0.1.3, games.kadlec.tech, which includes the grade-levels and spelling-grades work). Sources: the site's `/credits/` page, each game's `SOURCE.txt` and `LICENSE`, and the font OFL files.
 
 There are **no sound or audio files** in the site. Where a game has sound (for example Colors of Joseph and Remember the Order), it is made in code with the Web Audio API.
 
@@ -122,3 +122,25 @@ Counts are image files (SVG/PNG) inside each game folder. Each game keeps its ow
 
 - Bible verses quoted in games and pages: King James Version, public domain (per `/credits/`).
 
+## Added in version 0.1.3 (grade levels and spelling grades)
+
+| Path | Type | Source / author | License | Flag |
+|---|---|---|---|---|
+| `apple-touch-icon.png` | PNG image | Kadlec IT Services (site artwork, per /credits/) | MIT (root LICENSE) | none |
+| `img/animals/*.svg` (20 files) | SVG image | Kadlec IT Services (site artwork, per /credits/) | MIT (root LICENSE) | none |
+| `img/grades/*.svg` (10 files) | SVG image | Kadlec IT Services (site artwork, per /credits/) | MIT (root LICENSE) | none |
+
+| `icon-192.png`, `icon-512.png` | PNG image | Kadlec IT Services (site artwork, per /credits/) | MIT (root LICENSE) | none |
+
+These two icons are served by the live site and referenced by `site.webmanifest`, but they were not in the spelling-grades r3c go-live payload or in the Forgejo grades repo (its .gitignore excludes PNG). They were copied from the public live site on Dec 9, 2026.
+
+## Spelling word lists (text content, not media)
+
+Bible Words and Word Garden use grade-level spelling lists. Per `/credits/`, they are built from:
+
+- Lumi Academy spelling word lists, **CC BY 4.0** (attribution required).
+- UK Department for Education, National curriculum English Appendix 1 spelling lists, **Open Government Licence v3.0** (attribution required).
+- Dolch sight-word lists (1936, 1948): bare word lists, widely treated as public domain in U.S. education.
+- A few words added by Alex's Arcade.
+
+**Flagged:** CC BY 4.0 and OGL v3.0 are not MIT, GPL or CC0. They allow reuse with attribution, and the credits page carries that attribution. Keep `credits/index.html` with the lists.

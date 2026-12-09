@@ -1,0 +1,75 @@
+/* Alex's Arcade: level-up celebration. 2.2 s total. Skippable (tap / Esc / Enter). No sound.
+   Baseline CSS = the FINAL, STATIC picture (what reduced-motion users see). Animations only add movement on top, with fill-mode "both".
+   Every animation-delay subtracts --t, so a storyboard frame can be frozen at any time:  style="--t:0.6s" + .lu-still  */
+.lu{--t:0s;--k:1;position:fixed;inset:0;z-index:30;display:grid;place-items:center;cursor:pointer;font-family:var(--font-body);
+  animation:lu-root 2.2s linear both;animation-delay:calc(0s - var(--t))}
+@media (max-width:640px){.lu{--k:.6}.lu-pal{width:72px;height:72px;margin-bottom:14px}.lu-bot{width:132px}}
+.lu-scrim{position:absolute;inset:0;background:var(--ga-scrim,rgba(10,16,40,.8))}
+.lu-stage{position:relative;width:min(86vw,400px);padding:26px 20px 22px;text-align:center;background:#14213D;border:3px solid #FFC93C;border-radius:28px;box-shadow:0 8px 0 rgba(0,0,0,.3);
+  animation:lu-card .45s cubic-bezier(.2,1.4,.4,1) both;animation-delay:calc(.05s - var(--t))}
+.lu-row{display:flex;align-items:flex-end;justify-content:center;gap:6px;margin:0 auto 6px}
+.lu-pal{width:88px;height:88px;flex:none;margin-bottom:18px;animation:lu-bot .55s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(.28s - var(--t))}
+.lu-pal img{display:block;width:100%;height:100%;border-radius:50%}
+.lu-bot{position:relative;width:148px;margin:0}
+.lu-bot svg{display:block;width:100%;height:auto;overflow:visible;animation:lu-bot .6s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(.15s - var(--t))}
+.lu-h{margin:0;color:#FFC93C;font:700 clamp(2.5rem,11vw,3.25rem)/1.05 var(--font-head);animation:lu-pop .5s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(.55s - var(--t))}
+.lu-s{margin:8px 0 0;color:#fff;font:800 1.375rem/1.25 var(--font-body);animation:lu-up .35s ease-out both;animation-delay:calc(.85s - var(--t))}
+.lu-s b{color:#FFC93C;font-weight:800;white-space:nowrap}
+.lu-hint{margin:14px 0 0;color:#C5D0E8;font:700 1rem/1.2 var(--font-body);animation:lu-up .3s ease-out both;animation-delay:calc(1.1s - var(--t))}
+.lu-keep{display:none;margin:16px auto 0;min-height:56px;padding:0 28px;border-radius:999px;background:#FFC93C;color:#14213D;border:3px solid #fff;box-shadow:0 5px 0 #C78F00;font:700 1.25rem/1 var(--font-head);cursor:pointer}
+.lu-keep:focus-visible{outline:4px solid #fff;outline-offset:3px}
+
+/* robot parts */
+.bot-arm-l,.bot-arm-r{animation-duration:.5s;animation-timing-function:cubic-bezier(.3,1.6,.5,1);animation-fill-mode:both;animation-delay:calc(.4s - var(--t))}
+.bot-arm-l{transform-origin:44.5px 94px;animation-name:lu-arm-l}
+.bot-arm-r{transform-origin:63.5px 94px;animation-name:lu-arm-r}
+.bot-head{transform-origin:54px 83px;animation:lu-wobble .9s ease-in-out both;animation-delay:calc(.75s - var(--t))}
+.bot-ball{transform-origin:54px 32.5px;transform-box:view-box;animation:lu-ball .3s ease-in-out 4 alternate both;animation-delay:calc(.6s - var(--t))}
+
+/* ring of 6 stars around the robot */
+.lu-ring{position:absolute;left:50%;top:104px;width:0;height:0}
+.lu-rs{position:absolute;left:-13px;top:-13px;width:26px;height:26px;background:#FFC93C;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+  transform:rotate(var(--a)) translateY(calc(var(--rr) * -1));animation:lu-ring .75s ease-out both;animation-delay:calc(.35s - var(--t))}
+.lu-rs:nth-child(even){background:#5EE0B8;width:20px;height:20px;left:-10px;top:-10px}
+
+/* confetti: pieces sit at (--sx,--sy) from the stage centre when static */
+.lu-conf{position:absolute;left:50%;top:104px;width:0;height:0;pointer-events:none}
+.lu-c{position:absolute;left:calc(var(--s) * -.5);top:calc(var(--s) * -.5);width:var(--s);height:var(--s);background:var(--c);
+  transform:translate(calc(var(--sx) * var(--k)),calc(var(--sy) * var(--k))) rotate(var(--r));
+  animation:lu-conf var(--dur) cubic-bezier(.2,.7,.4,1) both;animation-delay:calc(var(--delay) - var(--t))}
+.lu-c.rect{clip-path:inset(0 15% 0 15% round 2px)} .lu-c.circle{border-radius:50%}
+.lu-c.tri{clip-path:polygon(50% 5%,100% 95%,0 95%)}
+.lu-c.star{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+
+@keyframes lu-root{0%{opacity:0}9%{opacity:1}86%{opacity:1}100%{opacity:0}}          /* in 0.2 s, hold, out 0.3 s */
+@keyframes lu-card{0%{transform:scale(.82) translateY(24px)}100%{transform:none}}
+@keyframes lu-bot{0%{transform:translateY(40px) scale(.6);opacity:0}55%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes lu-arm-l{0%{transform:rotate(-75deg)}100%{transform:rotate(0)}}
+@keyframes lu-arm-r{0%{transform:rotate(75deg)}100%{transform:rotate(0)}}
+@keyframes lu-wobble{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+@keyframes lu-ball{from{transform:scale(1)}to{transform:scale(1.35)}}
+@keyframes lu-pop{0%{transform:translateY(18px) scale(.6);opacity:0}100%{transform:none;opacity:1}}
+@keyframes lu-up{0%{transform:translateY(10px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes lu-ring{0%{transform:rotate(var(--a)) translateY(-18px) scale(.2);opacity:0}35%{opacity:1}100%{transform:rotate(var(--a)) translateY(calc(var(--rr) * -1)) scale(1);opacity:0}}
+@keyframes lu-conf{
+  0%{transform:translate(0,30px) scale(.2) rotate(0);opacity:0}
+  22%{transform:translate(calc(var(--sx) * var(--k) * .9),calc(var(--sy) * var(--k) * .9 - 26px)) scale(1) rotate(var(--r));opacity:1}
+  65%{transform:translate(calc(var(--sx) * var(--k) * 1.0),calc(var(--sy) * var(--k) + 60px * var(--k))) scale(1) rotate(calc(var(--r) * 2));opacity:1}
+  100%{transform:translate(calc(var(--sx) * var(--k) * 1.06),calc(var(--sy) * var(--k) + 150px * var(--k))) scale(1) rotate(calc(var(--r) * 3));opacity:0}}
+
+/* storyboard: pause every animation on the chosen frame */
+.lu-still,.lu-still *{animation-play-state:paused!important}
+.lu-still{position:absolute;cursor:default}
+
+/* skip: quick fade */
+.lu.is-skip{animation:lu-skip .12s linear both!important;animation-delay:0s!important}
+@keyframes lu-skip{to{opacity:0}}
+
+/* ===== REDUCED MOTION: the same picture, standing still. No auto-dismiss: a "Keep playing" button closes it. ===== */
+@media (prefers-reduced-motion:reduce){
+  .lu,.lu *{animation:none!important}
+  .lu-keep{display:inline-flex;align-items:center;justify-content:center} .lu-hint{display:none}
+}
+.lu[data-motion="reduce"],.lu[data-motion="reduce"] *{animation:none!important}
+.lu[data-motion="reduce"] .lu-keep{display:inline-flex;align-items:center;justify-content:center}
+.lu[data-motion="reduce"] .lu-hint{display:none}

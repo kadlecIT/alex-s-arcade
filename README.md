@@ -1,6 +1,6 @@
 # Alex's Arcade
 
-Static, kid-friendly web games (puzzle, memory, word and math) for grades K-8, built by Kadlec IT Services. This repo holds the game code and assets for the site at games.kadlec.tech (live version v1.1). It is a plain static site: HTML, CSS, JavaScript, JSON, SVG and a few PNG files. There is no server-side code and no build step.
+Static, kid-friendly web games (puzzle, memory, word and math) for grades K-8, built by Kadlec IT Services. This repo holds the game code and assets for the site at games.kadlec.tech (live version 0.1.3, which includes the grade-levels and spelling-grades work). It is a plain static site: HTML, CSS, JavaScript, JSON, SVG and a few PNG files. There is no server-side code and no build step.
 
 ## Layout
 

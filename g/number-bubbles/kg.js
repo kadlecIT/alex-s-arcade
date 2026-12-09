@@ -13,6 +13,12 @@
   var DEFAULT = (me && me.getAttribute('data-default')) || '';
   var ID_RE = /^[a-z0-9-]{1,32}$/;
   var KG = window.KG = { slug: SLUG, skin: '', def: {}, store: null };
+  // Asset cache-bust token, stamped from VERSION by scripts/release.sh. Do not edit by hand.
+  var AA_ASSET_VERSION = '0.1.3'; // stamped-by-release.sh
+  function assetUrl(url) {
+    if (!url || /(?:\?|&)v=/.test(url)) { return url; }
+    return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + encodeURIComponent(AA_ASSET_VERSION);
+  }
 
   /* ---- skin selection ---- */
   var q = '';
@@ -29,9 +35,9 @@
   function loadSkin(id, fallbackId) {
     if (!id) { done(); return; }
     KG.skin = id;
-    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'skins/' + id + '/skin.css';
+    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = assetUrl('skins/' + id + '/skin.css');
     document.head.appendChild(css);
-    var js = document.createElement('script'); js.src = 'skins/' + id + '/skin.js';
+    var js = document.createElement('script'); js.src = assetUrl('skins/' + id + '/skin.js');
     js.onload = done;
     js.onerror = function () { if (fallbackId && fallbackId !== id) { loadSkin(fallbackId, ''); } else { done(); } };
     document.head.appendChild(js);

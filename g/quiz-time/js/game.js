@@ -13,12 +13,34 @@
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function send(type, score) { try { if (window.parent !== window) { window.parent.postMessage({ type: type, slug: SLUG, score: score }, '*'); } } catch (e) { /* no parent */ } }
 
+  // Alex's Arcade grade levels: each question has a level band (bands.js): 1 = K-2, 2 = grades 3-5, 3 = grades 6-8. The player's level picks the band.
+  // No level chosen = every question, as before.
+  var GRADE = window.AA ? window.AA.grade() : -1;
+  if (window.AA) { window.AA.onChange(function (g) { GRADE = g; }); }
+  function bandOf(g) { return g < 0 ? 0 : (g <= 2 ? 1 : (g <= 5 ? 2 : 3)); }
+  function qBand(i) { var c = window.QBANDS ? window.QBANDS.charAt(i) : ''; return c === '1' || c === '2' || c === '3' ? +c : 2; }
+  function nearest(b) { return b === 1 ? [1, 2, 3] : (b === 3 ? [3, 2, 1] : [2, 1, 3]); }
   function pickQuestions(topic) {
     var pool = window.QUESTIONS.map(function (q, i) { return { q: q, i: i }; }).filter(function (o) { return topic === 'mixed' || o.q[0] === topic; });
-    var fresh = pool.filter(function (o) { return !used[o.i]; });
-    if (fresh.length < ROUNDS) { pool.forEach(function (o) { delete used[o.i]; }); fresh = pool.slice(); }
-    shuffle(fresh);
-    var picked = fresh.slice(0, ROUNDS);
+    var band = bandOf(GRADE), picked = [], fresh;
+    if (!band) {
+      fresh = pool.filter(function (o) { return !used[o.i]; });
+      if (fresh.length < ROUNDS) { pool.forEach(function (o) { delete used[o.i]; }); fresh = pool.slice(); }
+      picked = shuffle(fresh).slice(0, ROUNDS);
+    } else {
+      var mine = pool.filter(function (o) { return qBand(o.i) === band; });
+      if (mine.length >= ROUNDS) {
+        fresh = mine.filter(function (o) { return !used[o.i]; });
+        if (fresh.length < ROUNDS) { mine.forEach(function (o) { delete used[o.i]; }); fresh = mine.slice(); }
+        picked = shuffle(fresh).slice(0, ROUNDS);
+      } else {
+        // Not enough in this band for this topic (for example Bible Verses at K-2): fill with the nearest other bands.
+        nearest(band).forEach(function (b) {
+          if (picked.length >= ROUNDS) { return; }
+          picked = picked.concat(shuffle(pool.filter(function (o) { return qBand(o.i) === b; })).slice(0, ROUNDS - picked.length));
+        });
+      }
+    }
     picked.forEach(function (o) { used[o.i] = true; });
     return picked.map(function (o) { return o.q; });
   }
@@ -64,6 +86,7 @@
     if (state.answered || state.over) { return; }
     state.answered = true;
     var ok = btn.getAttribute('data-ok') === '1';
+    if (window.AA) { window.AA.answer(ok); }
     Array.prototype.forEach.call(answersEl.children, function (b) {
       b.disabled = true;
       if (b.getAttribute('data-ok') === '1') { b.classList.add('right'); }
@@ -107,5 +130,6 @@
     if (state.answered && (k === 'Enter' || k === ' ') && !nextBtn.hidden && document.activeElement !== nextBtn) { e.preventDefault(); next(); }
   });
 
+  if (window.__kgTestHook) { window.__QT = { get GRADE() { return GRADE; }, pickQuestions: pickQuestions, qBand: qBand, bandOf: bandOf }; }
   buildCats(); showMenu('Quiz Time', 'Ten questions. Pick a topic! Press 1 to 4 or A to D to answer.');
 })();

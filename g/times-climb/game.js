@@ -5,7 +5,7 @@
   var keyq = [], listening = false;
   function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
   // Alex's Arcade: grade from the game frame's #grade=K..8 (set by the site's play page; never sent to the server). -1 = no grade: original mix.
-  var GRADE = (function () { var m = /(?:^#|[#&])grade=(K|[1-8])(?:&|$)/.exec(window.location.hash || ''); return m ? (m[1] === 'K' ? 0 : parseInt(m[1], 10)) : -1; }());
+  var GRADE = window.AA ? window.AA.grade() : -1;   // live: the play page can raise the level while the game runs (js/aa-levels-game.js)
   function gradeQ(g, n) {
     var a, b, c, x = Math.random();
     if (g === 0) { a = rint(0, 5); b = rint(0, Math.min(5, 10 - a)); return { a: a, b: b, text: a + ' + ' + b + ' = ?', ans: a + b }; }
@@ -48,6 +48,7 @@
   function reset() { keyq.length = 0; return { t: 0, n: 0, right: 0, wrong: 0, streak: 0, score: 0, bonus: 0, q: makeQ(0), pops: [], flash: 0, flashOk: true, pick: -1, end: 0, topped: false, shown: 0 }; }
   function answer(s, i) {
     var ok = i === s.q.right;
+    if (window.AA) { window.AA.answer(ok); }
     if (ok) { s.right++; s.streak++; var pts = 10 + Math.min(10, s.streak - 1) * 2; s.score += pts; s.pops.push({ x: 440, y: 130, t: 0.8, txt: '+' + pts }); }
     else { s.wrong++; s.streak = 0; s.t += 3; s.pops.push({ x: 440, y: 130, t: 1.1, txt: KG.t('itWas', 'It was') + ' ' + s.q.vals[s.q.right] }); }
     s.flash = 0.4; s.flashOk = ok; s.n++; s.q = makeQ(s.n, s.q);
@@ -83,7 +84,8 @@
     s.pops.forEach(function (p) { c.globalAlpha = Math.min(1, p.t * 2); d.text(p.txt, p.x, p.y - (0.8 - p.t) * 24, 24, '#fff'); c.globalAlpha = 1; });
   }
   // Alex's Arcade v1.1: at K and 1 the questions are adding (and grade 1 taking away), so the game is called "Addition Climb".
-  var EARLY = GRADE === 0 || GRADE === 1;
+  var EARLY = GRADE === 0 || GRADE === 1;   // the title is chosen when the game opens; a later level-up changes the questions, not this title
+  if (window.AA) { window.AA.onChange(function (g) { GRADE = g; }); }
   if (EARLY) {
     KG.ready(function () {
       var s = KG.def.strings = KG.def.strings || {};
@@ -93,5 +95,5 @@
   }
   if (!listening) { listening = true; window.addEventListener('keydown', function (e) { if (e.key >= '1' && e.key <= '4') { keyq.push(e.key); } }); }
   KL.run({ width: W, height: H, name: EARLY ? 'Addition Climb' : 'Times Table Climb', how: (EARLY ? 'Pick the right answer to each math question.' : 'Pick the right answer to each times-table question.') + ' Tap a box, or press 1, 2, 3 or 4. Each right answer lifts Zacchaeus up the tree. A wrong answer costs 3 seconds. You have one minute, and 16 right answers reach the top for a bonus!', reset: reset, update: update, draw: draw, hud: function (s) { return { score: s.score, extra: s.right }; } });
-  if (window.__kgTestHook) { window.__TC = { GRADE: GRADE, CX: CX, CY: CY, BW: BW, BH: BH, LEN: LEN, TOP_AT: TOP_AT }; }
+  if (window.__kgTestHook) { window.__TC = { get GRADE() { return GRADE; }, CX: CX, CY: CY, BW: BW, BH: BH, LEN: LEN, TOP_AT: TOP_AT }; }
 }());

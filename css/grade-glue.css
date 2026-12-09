@@ -1,0 +1,61 @@
+/* Glue between Betsy's grade.css / levelup.css and the live play page. Nothing here changes her look; it only replaces what her mockups did with inline style
+ * (the site's CSP does not allow style attributes), lifts her layers above the site's sticky header (z-index 50), and places the badge in the play bar. */
+.ga-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.ga-sprite[hidden], [data-aa][hidden], .ga-picker[hidden], .ga-scrim[hidden], .lu[hidden], .ga-tricky[hidden] { display: none !important; }
+.ga-scrim { z-index: 60; }
+.ga-picker { z-index: 61; }
+.ga-tricky { z-index: 65; }
+.lu { z-index: 70; }
+.ga-easy-t, .ga-easy-s { display: block; }
+.ga-picker-top .ga-game { margin-left: auto; }
+.ga-picker[data-mode="change"] .ga-picker-top .ga-game { margin-left: 8px; margin-right: auto; }
+.ga-picker[data-mode="change"] .ga-x { margin-left: 0; }
+/* the page behind a modal picker does not scroll */
+html.ga-lock, html.ga-lock body { overflow: hidden; }
+/* badge in the play bar: right side, next to Full screen */
+.playbar .ga-player { margin-left: auto; }
+.playbar .ga-player + #fs { margin-left: 0; }
+/* tile grid with an odd number of tiles on a phone */
+.ga-tile[hidden] { display: none; }
+
+/* Betsy must-fix 1 and 2 (4 Dec 2026): keep the heading below the top bar, and keep every
+ * animal tile (names included) fully visible and tappable above the confirm bar on a phone.
+ * Heading and subtitle sit outside the scrolling body. The top bar has a solid background so
+ * nothing can show through it. Empty confirm is a little tighter so five animal rows fit. */
+.ga-picker-top { flex-shrink: 0; background: var(--ga-panel); position: relative; z-index: 2; }
+.ga-picker > .ga-head, .ga-picker > .ga-sub { flex-shrink: 0; padding-left: 16px; padding-right: 16px; }
+.ga-picker > .ga-head { margin: 4px 0 6px; }
+.ga-picker-body { min-height: 0; }
+
+/* Betsy nice-to-have: "Now" stays inside its tile and is centered on an animal tile
+ * (this overrides .ga-tile.is-current .ga-now { left: 12px } which was winning). */
+.ga-atile-label { display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0; }
+.ga-atile.ga-tile.is-current { padding-bottom: 6px; }
+.ga-atile.ga-tile.is-current .ga-now { position: static; left: auto; right: auto; bottom: auto; transform: none; flex: none; }
+
+@media (max-width: 719px) {
+  .ga-confirm:has(.ga-pick-ico.empty) { padding-top: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom)); gap: 6px; }
+  .ga-confirm:has(.ga-pick-ico.empty) .ga-store { margin: 0 0 2px; }
+  .ga-confirm:has(.ga-pick-ico.empty) .ga-pick { min-height: 0; align-items: center; }
+  .ga-confirm:has(.ga-pick-ico.empty) .ga-pick-ico { width: 24px; height: 24px; }
+  .ga-confirm:has(.ga-pick-ico.empty) .ga-go { min-height: 48px; }
+  .ga-picker[data-kind="animal"] .ga-picker-body { padding: 4px 16px 4px; }
+  .ga-picker[data-kind="animal"] .ga-agrid { padding-bottom: 0; gap: 4px; }
+  .ga-picker[data-kind="animal"] .ga-atile.is-current { margin-bottom: 0; }
+  .ga-picker[data-kind="animal"] .ga-atile { min-height: 78px; }
+  .ga-picker[data-kind="animal"] .ga-atile .ga-tile-ico { width: 48px; height: 48px; }
+  .ga-atile.ga-tile.is-current { padding-bottom: 6px; }
+  .ga-atile.ga-tile.is-current .ga-now { position: static; transform: none; left: auto; bottom: auto; }
+  .ga-tile.is-current:not(.ga-atile) { padding-bottom: 28px; margin-bottom: 0; }
+  .ga-tile.is-current:not(.ga-atile) .ga-tile-sub { margin-bottom: 2px; }
+  .ga-tile.is-current:not(.ga-atile) .ga-now { left: 50%; right: auto; transform: translateX(-50%); bottom: 3px; }
+}
+
+
+@media (min-width: 720px) {
+  .ga-picker > .ga-head, .ga-picker > .ga-sub { padding-left: 32px; padding-right: 32px; }
+  /* desktop change-grade: room for "Now" under the sublabel, still inside the tile */
+  .ga-tile.is-current:not(.ga-atile) { padding-bottom: 30px; }
+  .ga-tile.is-current:not(.ga-atile) .ga-tile-txt { margin-bottom: 0; }
+  .ga-tile.is-current:not(.ga-atile) .ga-now { left: 50%; transform: translateX(-50%); bottom: 6px; }
+}

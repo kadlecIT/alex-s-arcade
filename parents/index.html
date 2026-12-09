@@ -22,24 +22,26 @@
 <meta name="twitter:image" content="https://games.kadlec.tech/img/og-arcade-1200x630.png">
 <meta name="twitter:image:alt" content="Kadlec Arcade logo with Bleep the robot and colorful game tiles">
 <title>For parents - Alex&#39;s Arcade</title>
-<link rel="apple-touch-icon" href="../img/favicon-180.png?v=20261030">
-<link rel="icon" href="../favicon.svg?v=20261030" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/favicon-180.png?v=0.1.3">
+<link rel="icon" href="../favicon.ico?v=0.1.3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=0.1.3" type="image/svg+xml">
+<link rel="manifest" href="../site.webmanifest?v=0.1.3">
 <link rel="preload" href="../fonts/Fredoka-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/Nunito-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/arcade.css">
-<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/arcade.css?v=0.1.3">
+<link rel="stylesheet" href="../css/site.css?v=0.1.3">
 </head>
 <body data-root="../" data-page="parents">
 <a class="skip-link" href="#main">Skip to the content</a>
 <header id="site-header" class="site-header">
 <div class="stripe" aria-hidden="true"></div>
-<div class="wrap"><a class="brand" href="../"><img src="../img/logo-horizontal.svg?v=20261030" alt="Alex's Arcade home" width="224" height="50"></a><nav aria-label="Main"><ul class="site-nav"><li><a href="../">Games</a></li><li><a href="../parents/" aria-current="page">For parents</a></li><li><a href="../credits/">Credits</a></li></ul></nav><span id="ticket-slot" class="ticket-counter" role="status" aria-label="Your tickets" hidden><span class="ticket-counter__body"><span class="ticket-counter__label">Tickets</span><span id="ticket-count" class="ticket-counter__count">0</span></span></span></div>
+<div class="wrap"><a class="brand" href="../"><img src="../img/logo-horizontal.svg?v=0.1.3" alt="Alex's Arcade home" width="224" height="50"></a><nav aria-label="Main"><ul class="site-nav"><li><a href="../">Games</a></li><li><a href="../parents/" aria-current="page">For parents</a></li><li><a href="../credits/">Credits</a></li></ul></nav><span id="ticket-slot" class="ticket-counter" role="status" aria-label="Your tickets" hidden><span class="ticket-counter__body"><span class="ticket-counter__label">Tickets</span><span id="ticket-count" class="ticket-counter__count">0</span></span></span></div>
 </header>
 <main id="main" class="page" tabindex="-1">
 <div class="wrap">
   <h1>For parents</h1>
   <div class="panel on-light">
-    <p>Welcome! Alex's Arcade is a free place for kids K-8 to play and laugh. It is free to play. Our pages and games have no ads, no accounts, no sign-ups, and no trackers or analytics. There is no chat and no comments, so there is no way to message other players here.</p>
+    <p>Welcome! Alex's Arcade is a place for kids K-8 to play and laugh, at no cost. There's nothing to buy. Our pages and games have no ads, no accounts, no sign-ups, and no trackers or analytics. There is no chat and no comments, so there is no way to message other players here.</p>
     <p>We do not ask for or store personal information in the games or on this site. Nobody needs to enter a name, email, or birthday to play. Like any website, our web host keeps ordinary server logs (see Privacy below).</p>
     <p>Every game opens in its own sandboxed frame (a walled-off box), separate from the rest of the site. Our team looks over each game for kid-friendly content before we add it. Some games have Bible-story skins, like Noah&#39;s Ark, and you can switch them off with the Bible skin / Classic skin buttons at the top of the Games page.</p>
     <p>If a link ever leads off our site, you will see a plain &quot;you are leaving&quot; page written for grown-ups first.</p>
@@ -49,25 +51,39 @@
   <div class="panel">
     <p>We do not ask for or store personal information in the games or on this site, so you can play without telling us anything. There are no accounts, no sign-ups, no ads, and no chat on our pages, so there is no way for anyone to write to you here. The games and pages on this site don&#39;t use advertising cookies, analytics cookies or trackers. Your settings (such as your Bible or Classic choice) are kept in your browser&#39;s own storage (called localStorage) and are never sent to us. Like most websites, our web host keeps ordinary server logs that can include IP addresses. Our team does not use them to identify or track children. If a link goes to another website, you will first see a notice page for parents.</p>
   </div>
+  <h2 class="section-title" id="on-this-device">On this device</h2>
+  <div class="panel on-light" id="aa-clear-panel">
+    <p>The animal icon and grade choices stay on your child&#39;s device. We never ask for a name or age.</p>
+    <p>You can remove them from this browser. That also clears the recent right-or-wrong counts used to level up. Nothing is changed on our servers, because those choices were never sent to us.</p>
+    <p class="btn-row"><button type="button" class="btn-secondary" data-aa="clear">Clear animal and grades</button></p>
+    <div data-aa="clear-confirm" hidden>
+      <p>Clear the animal, the grades, and the answer counts on this device? This cannot be undone.</p>
+      <p class="btn-row"><button type="button" class="btn" data-aa="clear-yes">Yes, clear them</button> <button type="button" class="btn-secondary" data-aa="clear-no">Cancel</button></p>
+    </div>
+    <p data-aa="clear-done" hidden role="status">Cleared. This browser no longer has a saved animal or grade.</p>
+  </div>
   <h2 class="section-title" id="teachers">For teachers and schools</h2>
   <div class="panel on-light">
     <p>Alex's Arcade runs in a current web browser (we have tested it in Chrome), so it can be used in a computer lab. A short test on one lab computer first is a good idea. Students can start playing right away. There are no logins to manage, no accounts to set up, and no passwords to forget. We do not ask for or store personal information, so there is no student roster to upload.</p>
     <p>Games run in a web browser. They are made for kids K-8, with a friendly look, and some games have Bible-story skins.</p>
-    <p>The public Alex's Arcade site is free to play for everyone, schools included.</p>
+    <p>Anyone can use the public Alex's Arcade site at no cost, schools included.</p>
     <p>Ask us about help setting this up in your lab: <a data-contact="schools" href="../parents/">our schools email</a>. We would love to hear what your students enjoy.</p>
     <p><a class="btn" href="../teachers/pilot/">School Lab Pilot</a></p>
   </div>
   <h2 class="section-title" id="about">About</h2>
   <div class="panel">
-    <p>Alex's Arcade is a free arcade for kids, built by Kadlec IT Services in Beeville, Texas. We made it because we wanted a cheerful place where kids can play games without ads, accounts, or strangers. Some games wear Bible-story skins, and you can switch them off. Come on in and have fun!</p>
+    <p>Alex's Arcade is an arcade for kids, built by Kadlec IT Services in Beeville, Texas. We made it because we wanted a cheerful place where kids can play games without ads, accounts, or strangers. Some games wear Bible-story skins, and you can switch them off. Come on in and have fun!</p>
     <p>Questions? Email <a data-contact href="../parents/">our contact email</a>.</p>
   </div>
 </div>
 </main>
 <footer id="site-footer" class="site-footer">
-<div class="wrap"><p>★ Alex's Arcade is free to play. Our pages and games have no ads, accounts, trackers or analytics. Built in Texas by Kadlec IT Services.</p><nav aria-label="Footer"><ul><li><a href="../credits/">Credits</a></li><li><a href="../parents/">For parents</a></li></ul></nav></div>
+<div class="wrap"><p>★ Alex's Arcade costs nothing to play. Our pages and games have no ads, accounts, trackers or analytics. Built in Texas by Kadlec IT Services.</p>
+<p class="site-version">Version 0.1.3</p><nav aria-label="Footer"><ul><li><a href="../credits/">Credits</a></li><li><a href="../parents/">For parents</a></li></ul></nav></div>
 </footer>
-<script src="../js/common.js" defer></script>
+<script src="../js/common.js?v=0.1.3" defer></script>
+<script src="../js/aa-levels-core.js?v=0.1.3" defer></script>
+<script src="../js/aa-clear.js?v=0.1.3" defer></script>
 
 </body>
 </html>
